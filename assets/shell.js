@@ -1,4 +1,4 @@
-/* Copied from music-shell c594b806ab, body 8bb5f29212. Do not edit here: edit Sites/music-shell and run sync.py. */
+/* Copied from music-shell 5d72d77001, body 8bb5f29212. Do not edit here: edit Sites/music-shell and run sync.py. */
 /* The shared shell's only script. Every page works without it: a recording's
    name is a link to the recording, a cue time is a link to that second, a tick
    lasts the visit. This adds five things.

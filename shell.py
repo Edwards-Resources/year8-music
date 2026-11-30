@@ -1,4 +1,4 @@
-# Copied from music-shell c594b806ab, body 8d68eda29b. Do not edit here: edit Sites/music-shell and run sync.py.
+# Copied from music-shell 5d72d77001, body c53ec731f8. Do not edit here: edit Sites/music-shell and run sync.py.
 """The shared page shell for the music sites (Years 8, 9, 10 and 11).
 
 One look, one accent per year group: direction B, Stage Card, chosen 19 October
@@ -19,7 +19,9 @@ What lives here:
                      worked, check, reveal, rubric, help, further, exit_ticket,
                      keep
 - hub pieces         schedule, assessment, upto, card_grid, fold, words_goals
-- the wall's data     wall_live, wall_unit, wall_json (assets/wall/units.json)
+- the wall's data     wall_live, wall_unit, wall_json (assets/wall/units.json),
+                     wall_cues and wall_cues_live (a lesson's bump cues),
+                     wall_today (the "On the wall today" strip)
 - escape hatches     section() and side_card(), for a site's own furniture
 
 Rules the functions hold so the sites cannot break them:
@@ -255,12 +257,13 @@ def intent(text, *, by_end=None, criteria=(), outcomes=(), side=""):
                    f'<p class="intent-text">{rich(text)}</p>{sub}{outs}', side=card + side)
 
 
-def lesson(head_html, intent_html, sections, end=()):
-    """The lesson body: head card, intention, the sections in order, then the
-    end cards (Need a hand, Go further, Check yourself, Exit ticket, Worth
+def lesson(head_html, intent_html, sections, end=(), *, today=""):
+    """The lesson body: head card, the "On the wall today" strip (wall_today)
+    when the lesson has cues, intention, the sections in order, then the end
+    cards (Need a hand, Go further, Check yourself, Exit ticket, Worth
     keeping), which pair up on a laptop."""
     end_html = f'<div class="end">{"".join(end)}</div>' if end else ""
-    return f'{head_html}<div class="layout">{intent_html}<div class="body">{"".join(sections)}</div>{end_html}</div>'
+    return f'{head_html}<div class="layout">{today}{intent_html}<div class="body">{"".join(sections)}</div>{end_html}</div>'
 
 
 # ------------------------------------------------------- escape hatches
@@ -660,12 +663,19 @@ def wall_live(wall):
     return wall
 
 
-def wall_unit(uid, name, wall):
+def wall_unit(uid, name, wall, *, lessons=None):
     """One unit for units.json. uid is stable for the life of the site (the
     site key and the term or topic id), and every item gets an id built from
     it and the item's own words, so loading the file into a class file twice
     matches what is already there instead of adding it again. An item can
-    carry its own id, which keeps its marks when its wording is changed."""
+    carry its own id, which keeps its marks when its wording is changed.
+
+    lessons, when the unit's cues are live (wall_cues_live), is every lesson
+    of the unit in order as (number, title, cues from wall_cues), so the
+    teacher window can offer a lesson picker. Lessons with no cues are kept,
+    so the picker lists the whole unit, but a unit with no cues
+    written at all carries no lessons, so it shows no empty picker. The teacher window reads them fresh
+    from units.json each time and never stores them in a class file."""
     out = {"id": uid, "name": name, "words": [], "goals": []}
     seen = set()
     for kind, tag, extra in (("words", "w", ("element", "definition", "listen")), ("goals", "g", ("detail",))):
@@ -681,14 +691,98 @@ def wall_unit(uid, name, wall):
             for k in extra:
                 row[k] = (it.get(k) or "").strip()
             out[kind].append(row)
+    if lessons and any(cues for _, _, cues in lessons):
+        out["lessons"] = [{"n": n, "title": title, "cues": [{"id": c["id"], "to": c["to"]} for c in cues]}
+                          for n, title, cues in lessons]
     return out
 
 
-def wall_json(key, units):
+def wall_json(key, units, *, current=None):
     """The whole of units.json. Only units with something in them are listed.
-    No build date, so the file changes only when a list does."""
+    No build date, so the file changes only when a list does. current is
+    {"unit": uid, "lesson": n}, where the class is up to, which the teacher
+    window's lesson picker starts on; leave it out when the site cannot say."""
     units = [u for u in units if u["words"] or u["goals"]]
-    return json.dumps({"version": 1, "site": key, "units": units}, indent=1, ensure_ascii=False) + "\n"
+    out = {"version": 1, "site": key, "units": units}
+    if current and any(u["id"] == current.get("unit") for u in units):
+        out["current"] = current
+    return json.dumps(out, indent=1, ensure_ascii=False) + "\n"
+
+
+# A lesson's bump cues: which words and goals the lesson moves up the wall,
+# and to which level. Written on the lesson as a `wall` list,
+#   [{"item": "Syncopation", "to": "hear_it"}, {"item": "keep-time", "to": "met_it"}]
+# naming a word by its text and a goal by its fixed id. The level keys are the
+# wall's stored keys (masteryLevels.js), so one cue reads in the ladder of the
+# list it is on. The student names of each level below are copied from
+# LADDERS in masteryLevels.js; change them in both places or not at all.
+
+CUE_LEVELS = ("met_it", "hear_it", "explain_it", "own_it")
+CUE_NAMES = {
+    "words": {"met_it": "Met it", "hear_it": "Hear it", "explain_it": "Explain it", "own_it": "Own it"},
+    "goals": {"met_it": "Started", "hear_it": "With help", "explain_it": "On my own", "own_it": "Can show someone"},
+}
+CUE_TIER = {"met_it": "C", "hear_it": "B", "explain_it": "A", "own_it": "S"}
+
+
+def wall_cues(uid, wall, cues, *, where=""):
+    """Checks a lesson's cues against its unit's list and resolves each one to
+    {kind, id, text, to, level}. The build stops on a cue naming a word or
+    goal the list does not hold, so rewording a word cannot leave a dead cue
+    behind. Check against the unit's full wall block, draft or not, so a
+    draft list is held to the same rule."""
+    words = {(w.get("text") or "").strip().lower(): w for w in (wall or {}).get("words") or []}
+    goals = {g.get("id"): g for g in (wall or {}).get("goals") or [] if g.get("id")}
+    at = f"{uid} {where}".strip()
+    out, seen = [], set()
+    for c in cues or []:
+        name = (c.get("item") or "").strip()
+        to = c.get("to")
+        if to not in CUE_LEVELS:
+            raise SystemExit(f'{at}: the cue for "{name}" aims at "{to}". Use one of {", ".join(CUE_LEVELS)}.')
+        w, g = words.get(name.lower()), goals.get(name)
+        if w and g:
+            raise SystemExit(f'{at}: the cue "{name}" names both a word and a goal. Rename the goal\'s id.')
+        if not w and not g:
+            raise SystemExit(f'{at}: the cue "{name}" names no word or goal id on the unit\'s list. '
+                             "Words are named by their text, goals by their id.")
+        kind, it = ("words", w) if w else ("goals", g)
+        tag = "w" if w else "g"
+        iid = f'{uid}.{tag}.{it.get("id") or _slug(it["text"])}'
+        if iid in seen:
+            raise SystemExit(f'{at}: "{name}" is cued twice. One cue a lesson for each word or goal.')
+        seen.add(iid)
+        out.append({"kind": kind, "id": iid, "text": it["text"].strip(), "to": to,
+                    "level": CUE_NAMES[kind][to]})
+    return out
+
+
+def wall_cues_live(wall):
+    """Whether a unit's cues should be built. They are gated twice: by the
+    list's own draft flag (no list, no cues) and by "cuesDraft": true on the
+    wall block, which holds cues Matthew has not approved yet. WALL_DRAFTS=1
+    shows both for a local preview. Approving the cues is deleting the flag."""
+    if not wall_live(wall):
+        return False
+    return not wall.get("cuesDraft") or os.environ.get("WALL_DRAFTS") == "1"
+
+
+def wall_today(cues):
+    """The "On the wall today" strip near the top of a lesson: each word or
+    goal the lesson bumps and the level the class is aiming for, in the
+    student ladder's words. It holds no class progress, which lives only on
+    the board in the room. Returns "" for a lesson with no cues. The letter
+    is the board's row for that level, so the strip and the wall agree."""
+    if not cues:
+        return ""
+    lis = []
+    for c in cues:
+        t = CUE_TIER[c["to"]]
+        lis.append(f'<li class="today-item today-{e(c["kind"])}"><span class="today-t">{e(c["text"])}</span>'
+                   f'<span class="today-to"><span class="today-tier tier-{t}" aria-hidden="true">{t}</span>'
+                   f'{e(c["level"])}</span></li>')
+    return (f'<section class="today" aria-label="On the wall today"><h2 class="today-h">{icon("target")}'
+            f'<span>On the wall today</span></h2><ul class="today-list">{"".join(lis)}</ul></section>')
 
 
 def words_goals(wall, *, title=None, label="Words and goals", brief=""):

@@ -76,6 +76,22 @@
   .switch { display: inline-flex; border: 1px solid var(--line); border-radius: 999px; overflow: hidden; margin-left: auto; }
   main .switch button { border: none; border-radius: 0; padding: 0.45rem 1.1rem; font-weight: 700; }
   main .switch button[aria-pressed="true"] { background: var(--acc); color: #fff; }
+  #lessonSelect { font: inherit; font-size: 1rem; padding: 0.45rem 0.6rem; border-radius: var(--r-sm); border: 1px solid var(--line); background: var(--card); max-width: 22rem; }
+  /* This lesson's cues: what the lesson aims to bump, from the site's data.
+     A suggestion only; the teacher still taps every bump. */
+  #lessonCues { flex: 1 1 100%; display: flex; flex-wrap: wrap; align-items: center; gap: 0.4rem; }
+  #lessonCues .cue-lede { color: var(--soft); font-size: 0.9rem; margin-right: 0.2rem; }
+  main #lessonCues button { display: inline-flex; align-items: center; gap: 0.4rem; padding: 0.35rem 0.7rem; background: var(--well); }
+  main #lessonCues button.on { border-color: var(--acc); box-shadow: inset 0 0 0 1px var(--acc); }
+  .cue-kind { font-size: 0.7rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.06em; color: var(--soft); }
+  .cue-to { font-weight: 700; color: var(--acc); }
+  /* A cued item in the list, and the whole-class button for the level it aims at. */
+  main .term-chip.cued { border: 2px dashed var(--acc); }
+  main .term-chip.cued.selected { border-style: solid; }
+  .term-chip .chip-aim { font-size: 0.8rem; font-weight: 700; opacity: 0.85; }
+  main .bulk-row button.aim { border: 2px solid var(--acc); font-weight: 700; }
+  #aimLine { margin-top: 0.3rem; color: var(--acc); font-weight: 700; }
+  #aimLine:empty { display: none; }
   .empty { color: var(--soft); font-style: italic; margin: 0.25rem 0 0; }
   .lede { color: var(--soft); font-size: 0.85rem; margin: 0.2rem 0 0; }
   h2.small { font-size: 1rem; margin: 0 0 0.3rem; }
@@ -104,10 +120,13 @@
 <section id="unitBar" hidden>
   <label for="unitSelect">Unit</label>
   <select id="unitSelect"></select>
+  <label for="lessonSelect" id="lessonLabel" hidden>Lesson</label>
+  <select id="lessonSelect" hidden></select>
   <div class="switch" role="group" aria-label="What the board shows">
     <button type="button" data-kind="words" aria-pressed="true">Words</button>
     <button type="button" data-kind="goals" aria-pressed="false">Goals</button>
   </div>
+  <div id="lessonCues" hidden></div>
 </section>
 
 <section id="termSection" hidden>
@@ -116,6 +135,7 @@
   <p class="empty" id="emptyList" hidden></p>
   <div id="definition"></div>
   <div id="tierLine"></div>
+  <div id="aimLine"></div>
 
   <div class="bulk-row" id="bulkRow"></div>
 
@@ -168,6 +188,7 @@
   import { uniqueId } from "./src/core/slug.js";
   import { parseTermList } from "./src/core/importParsing.js";
   import { LEVELS, LADDERS } from "./src/core/masteryLevels.js";
+  import { unitLessons, defaultLesson, cuesFor, cueFor, resolveCues } from "./src/core/lessonCues.js";
   import { deriveTermTier, studentsNeededForNextTier } from "./src/core/tierDerivation.js";
   import {
     isFileSystemAccessSupported,
@@ -190,6 +211,8 @@
   let unitId = null;
   let kind = "words";
   let selectedItemId = null;
+  let lessonN = null;      // the lesson picked, whose cues are highlighted
+  let siteData = null;     // this site's units.json, read fresh on every load
   let boardChannel = null;
   const history = [];
   const MAX_HISTORY = 50;
@@ -199,6 +222,7 @@
   const btnOpenBoard = $("btnOpenBoard");
   const btnUndo = $("btnUndo");
   const unitSelectEl = $("unitSelect");
+  const lessonSelectEl = $("lessonSelect");
 
   onSaveError((err) => {
     statusEl.textContent = `Not saving to disk: ${err.message} Your marks are still held in this window.`;
@@ -219,6 +243,7 @@
   }
 
   function ladder() { return LADDERS[kind]; }
+  function cues() { return cuesFor(siteData, unitId, lessonN); }
   function items() { return itemsOf(classFile, unitId, kind); }
   function selectedItem() { return items().find((i) => i.id === selectedItemId) ?? null; }
 
@@ -234,7 +259,10 @@
 
   function commit(next) {
     classFile = next;
-    if (!findUnit(classFile, unitId)) unitId = classFile.units.at(-1)?.id ?? null;
+    if (!findUnit(classFile, unitId)) {
+      unitId = classFile.units.at(-1)?.id ?? null;
+      lessonN = defaultLesson(siteData, unitId);
+    }
     if (!selectedItem()) selectedItemId = items()[0]?.id ?? null;
     scheduleAutosave(classFile);
     sendToBoard();
@@ -242,6 +270,7 @@
   }
 
   function choose(nextUnitId, nextKind) {
+    if (nextUnitId !== unitId) lessonN = defaultLesson(siteData, nextUnitId);
     unitId = nextUnitId;
     kind = nextKind;
     selectedItemId = items()[0]?.id ?? null;
@@ -276,8 +305,11 @@
       btn.setAttribute("aria-pressed", String(btn.dataset.kind === kind));
     }
 
+    renderLesson();
+
     const L = ladder();
     const { thresholdProportion } = classFile.settings;
+    const todays = cues();
     $("itemHeading").textContent = kind === "words" ? "Words" : "Goals";
 
     const list = items();
@@ -291,6 +323,14 @@
       badge.className = `tier-badge tier-${tier}`;
       badge.textContent = tier === "tray" ? "-" : tier;
       chip.append(badge, document.createTextNode(item.text));
+      const cue = cueFor(todays, item.id);
+      if (cue) {
+        chip.classList.add("cued");
+        const aim = document.createElement("span");
+        aim.className = "chip-aim";
+        aim.textContent = `\u2192 ${L.levels[cue.to]}`;
+        chip.append(aim);
+      }
       chip.addEventListener("click", () => { selectedItemId = item.id; render(); });
       listEl.appendChild(chip);
     }
@@ -304,7 +344,7 @@
 
     const item = selectedItem();
     if (!item) {
-      for (const id of ["definition", "tierLine", "progress"]) $(id).textContent = "";
+      for (const id of ["definition", "tierLine", "aimLine", "progress"]) $(id).textContent = "";
       $("bulkRow").innerHTML = "";
       $("studentGrid").innerHTML = "";
       return;
@@ -313,12 +353,15 @@
     $("definition").textContent = item.definition || "";
     const { tier } = deriveTermTier(item.id, classFile.students, classFile.mastery, thresholdProportion);
     $("tierLine").textContent = `On the wall at: ${tier === "tray" ? "the tray" : tier}, ${L.tiers[tier].name.toLowerCase()}`;
+    const aim = cueFor(todays, item.id);
+    $("aimLine").textContent = aim ? `This lesson aims at: ${L.levels[aim.to]}. Tap each student who gets there.` : "";
 
     const bulkEl = $("bulkRow");
     bulkEl.innerHTML = "";
     for (const level of LEVELS.slice(1)) {
       const btn = document.createElement("button");
       btn.textContent = `Whole class \u2192 ${L.levels[level]}`;
+      if (aim?.to === level) btn.classList.add("aim");
       btn.addEventListener("click", () => {
         pushHistory();
         let next = classFile;
@@ -351,6 +394,69 @@
     $("progress").textContent = needed
       ? `${needed.remaining} more student${needed.remaining === 1 ? "" : "s"} needed to reach ${needed.nextTier}, ${L.tiers[needed.nextTier].name.toLowerCase()}`
       : "Already at the top of the wall.";
+  }
+
+  // The lesson picker and this lesson's cues. Only shown when the site has
+  // written cues for the unit. Each cue is a button that jumps to its item,
+  // switching between words and goals if it has to.
+  function renderLesson() {
+    const lessons = unitLessons(siteData, unitId);
+    const has = lessons.length > 0;
+    $("lessonLabel").hidden = !has;
+    lessonSelectEl.hidden = !has;
+    const cuesEl = $("lessonCues");
+    cuesEl.innerHTML = "";
+    cuesEl.hidden = !has || lessonN == null;
+    if (!has) return;
+
+    lessonSelectEl.innerHTML = "";
+    const none = document.createElement("option");
+    none.value = "";
+    none.textContent = "No lesson";
+    lessonSelectEl.appendChild(none);
+    const cur = defaultLesson(siteData, unitId);
+    for (const l of lessons) {
+      const opt = document.createElement("option");
+      opt.value = String(l.n);
+      const n = String(l.n).padStart(2, "0");
+      opt.textContent = `${n} ${l.title}${l.n === cur ? " (up to here)" : ""}${l.cues.length ? "" : " (no cues)"}`;
+      opt.selected = l.n === lessonN;
+      lessonSelectEl.appendChild(opt);
+    }
+    if (lessonN == null) return;
+
+    const unit = findUnit(classFile, unitId);
+    const resolved = resolveCues(cues(), unit);
+    const lede = document.createElement("span");
+    lede.className = "cue-lede";
+    lede.textContent = resolved.length ? "This lesson aims at:" : "Nothing to bump this lesson.";
+    cuesEl.appendChild(lede);
+    let missing = 0;
+    for (const c of resolved) {
+      if (!c.item) { missing++; continue; }
+      const btn = document.createElement("button");
+      btn.type = "button";
+      if (c.item.id === selectedItemId && c.kind === kind) btn.classList.add("on");
+      const k = document.createElement("span");
+      k.className = "cue-kind";
+      k.textContent = LADDERS[c.kind].noun;
+      const to = document.createElement("span");
+      to.className = "cue-to";
+      to.textContent = LADDERS[c.kind].levels[c.to];
+      btn.append(k, document.createTextNode(c.item.text), to);
+      btn.addEventListener("click", () => {
+        if (c.kind !== kind) { kind = c.kind; saveView(); sendToBoard(); }
+        selectedItemId = c.item.id;
+        render();
+      });
+      cuesEl.appendChild(btn);
+    }
+    if (missing) {
+      const m = document.createElement("span");
+      m.className = "cue-lede";
+      m.textContent = `${missing} more ${missing === 1 ? "is" : "are"} not in this class file. Add this site's units under Manage.`;
+      cuesEl.appendChild(m);
+    }
   }
 
   // The manage lists re-render on every commit, but the add inputs live in
@@ -438,6 +544,7 @@
     const id = uniqueId("unit", name, allIds(classFile));
     const next = addUnit(classFile, { id, name });
     unitId = id;
+    lessonN = null;
     selectedItemId = null;
     commit(next);
     saveView();
@@ -447,12 +554,17 @@
 
   // The site's own unit lists, built from the course data into units.json
   // beside this page. Ids are stable, so loading again never doubles up.
+  async function fetchSiteData() {
+    const res = await fetch("units.json", { cache: "no-store" });
+    if (!res.ok) throw new Error(String(res.status));
+    return res.json();
+  }
+
   async function handleSiteUnits() {
     let data;
     try {
-      const res = await fetch("units.json", { cache: "no-store" });
-      if (!res.ok) throw new Error(String(res.status));
-      data = await res.json();
+      data = await fetchSiteData();
+      siteData = data;
     } catch {
       statusEl.textContent = "Couldn't load this site's units. Open the wall from the course site, not a saved copy of the page.";
       return;
@@ -464,6 +576,7 @@
     const { classFile: next, counts } = mergeSiteUnits(classFile, data.units);
     if (next === classFile) {
       statusEl.textContent = "Already up to date with this site's units.";
+      render();
       return;
     }
     pushHistory();
@@ -488,6 +601,10 @@
   onEnter("newUnitName", handleAddUnit);
 
   unitSelectEl.addEventListener("change", () => choose(unitSelectEl.value, kind));
+  lessonSelectEl.addEventListener("change", () => {
+    lessonN = lessonSelectEl.value === "" ? null : Number(lessonSelectEl.value);
+    render();
+  });
   for (const btn of document.querySelectorAll(".switch button")) {
     btn.addEventListener("click", () => choose(unitId, btn.dataset.kind));
   }
@@ -495,10 +612,14 @@
   $("btnOpen").addEventListener("click", async () => {
     try {
       classFile = await openClassFile();
+      // The site's lessons and cues, read fresh. Without them (a saved copy of
+      // the page, no network) the wall works as before, with no lesson picker.
+      siteData = await fetchSiteData().catch(() => null);
       const view = loadView();
       const remembered = view && findUnit(classFile, view.unitId);
       unitId = remembered ? view.unitId : classFile.units.at(-1)?.id ?? null;
       kind = remembered && LADDERS[view.kind] ? view.kind : "words";
+      lessonN = defaultLesson(siteData, unitId);
       selectedItemId = items()[0]?.id ?? null;
       history.length = 0;
       btnUndo.disabled = true;
@@ -520,7 +641,10 @@
     if (history.length === 0) return;
     classFile = history.pop();
     btnUndo.disabled = history.length === 0;
-    if (!findUnit(classFile, unitId)) unitId = classFile.units.at(-1)?.id ?? null;
+    if (!findUnit(classFile, unitId)) {
+      unitId = classFile.units.at(-1)?.id ?? null;
+      lessonN = defaultLesson(siteData, unitId);
+    }
     if (!selectedItem()) selectedItemId = items()[0]?.id ?? null;
     scheduleAutosave(classFile);
     sendToBoard();
