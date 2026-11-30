@@ -1,5 +1,233 @@
 {
  "version": 1,
  "site": "y8",
- "units": []
+ "units": [
+  {
+   "id": "y8.keyboard",
+   "name": "Keyboard",
+   "words": [
+    {
+     "id": "y8.keyboard.w.beat",
+     "text": "Beat",
+     "element": "Duration",
+     "definition": "The steady pulse of the music.",
+     "listen": ""
+    },
+    {
+     "id": "y8.keyboard.w.rhythm",
+     "text": "Rhythm",
+     "element": "Duration",
+     "definition": "The pattern of long and short sounds and silences.",
+     "listen": ""
+    },
+    {
+     "id": "y8.keyboard.w.crotchet",
+     "text": "Crotchet",
+     "element": "Duration",
+     "definition": "One beat.",
+     "listen": ""
+    },
+    {
+     "id": "y8.keyboard.w.quaver",
+     "text": "Quaver",
+     "element": "Duration",
+     "definition": "Half a beat.",
+     "listen": ""
+    },
+    {
+     "id": "y8.keyboard.w.minim",
+     "text": "Minim",
+     "element": "Duration",
+     "definition": "Two beats.",
+     "listen": ""
+    },
+    {
+     "id": "y8.keyboard.w.semibreve",
+     "text": "Semibreve",
+     "element": "Duration",
+     "definition": "Four beats.",
+     "listen": ""
+    },
+    {
+     "id": "y8.keyboard.w.rest",
+     "text": "Rest",
+     "element": "Duration",
+     "definition": "Silence in music.",
+     "listen": ""
+    },
+    {
+     "id": "y8.keyboard.w.time-signature",
+     "text": "Time signature",
+     "element": "Duration",
+     "definition": "Tells how many beats per bar and what type of beat.",
+     "listen": ""
+    },
+    {
+     "id": "y8.keyboard.w.pitch",
+     "text": "Pitch",
+     "element": "Pitch",
+     "definition": "The highness or lowness of a sound.",
+     "listen": ""
+    },
+    {
+     "id": "y8.keyboard.w.step",
+     "text": "Step",
+     "element": "Pitch",
+     "definition": "Movement to the next note in the scale.",
+     "listen": ""
+    },
+    {
+     "id": "y8.keyboard.w.leap",
+     "text": "Leap",
+     "element": "Pitch",
+     "definition": "Movement skipping notes in between.",
+     "listen": ""
+    },
+    {
+     "id": "y8.keyboard.w.repeat",
+     "text": "Repeat",
+     "element": "Pitch",
+     "definition": "Same pitch repeated.",
+     "listen": ""
+    },
+    {
+     "id": "y8.keyboard.w.contour",
+     "text": "Contour",
+     "element": "Pitch",
+     "definition": "The shape of a melody (ascending, descending, repeating).",
+     "listen": ""
+    },
+    {
+     "id": "y8.keyboard.w.melody",
+     "text": "Melody",
+     "element": "Pitch",
+     "definition": "A sequence of pitches forming a tune.",
+     "listen": ""
+    },
+    {
+     "id": "y8.keyboard.w.scale",
+     "text": "Scale",
+     "element": "Pitch",
+     "definition": "A sequence of notes in order of pitch (e.g. C major scale).",
+     "listen": ""
+    },
+    {
+     "id": "y8.keyboard.w.pentatonic",
+     "text": "Pentatonic",
+     "element": "Pitch",
+     "definition": "A five-note scale; the black keys of the keyboard form one.",
+     "listen": ""
+    },
+    {
+     "id": "y8.keyboard.w.accompaniment",
+     "text": "Accompaniment",
+     "element": "Texture",
+     "definition": "Supporting part (e.g. chords, drones, LH patterns).",
+     "listen": ""
+    },
+    {
+     "id": "y8.keyboard.w.dynamics",
+     "text": "Dynamics",
+     "element": "Dynamics and expression",
+     "definition": "Louds and softs in music (piano, forte, crescendo, diminuendo).",
+     "listen": ""
+    },
+    {
+     "id": "y8.keyboard.w.expression",
+     "text": "Expression",
+     "element": "Dynamics and expression",
+     "definition": "The detail that shapes style and mood.",
+     "listen": ""
+    },
+    {
+     "id": "y8.keyboard.w.staff-stave",
+     "text": "Staff/stave",
+     "element": "Reading music",
+     "definition": "The five lines used for writing music.",
+     "listen": ""
+    },
+    {
+     "id": "y8.keyboard.w.treble-clef",
+     "text": "Treble clef",
+     "element": "Reading music",
+     "definition": "Symbol for higher notes on the staff.",
+     "listen": ""
+    },
+    {
+     "id": "y8.keyboard.w.bass-clef",
+     "text": "Bass clef",
+     "element": "Reading music",
+     "definition": "Symbol for lower notes on the staff.",
+     "listen": ""
+    },
+    {
+     "id": "y8.keyboard.w.middle-c",
+     "text": "Middle C",
+     "element": "Reading music",
+     "definition": "Note at the centre of the keyboard and staff system.",
+     "listen": ""
+    },
+    {
+     "id": "y8.keyboard.w.leger-lines",
+     "text": "Leger lines",
+     "element": "Reading music",
+     "definition": "Small lines used to extend the staff above or below.",
+     "listen": ""
+    },
+    {
+     "id": "y8.keyboard.w.bar-line",
+     "text": "Bar line",
+     "element": "Reading music",
+     "definition": "Divides the music into equal groups of beats.",
+     "listen": ""
+    },
+    {
+     "id": "y8.keyboard.w.technique",
+     "text": "Technique",
+     "element": "Playing the keyboard",
+     "definition": "Correct posture, hand position, fingering.",
+     "listen": ""
+    },
+    {
+     "id": "y8.keyboard.w.improvise",
+     "text": "Improvise",
+     "element": "Playing the keyboard",
+     "definition": "To make up music in the moment, while playing.",
+     "listen": ""
+    }
+   ],
+   "goals": [
+    {
+     "id": "y8.keyboard.g.right-hand-melody",
+     "text": "I can play a right-hand melody with the right notes and rhythm.",
+     "detail": "Pitch and rhythm stay accurate from start to finish."
+    },
+    {
+     "id": "y8.keyboard.g.left-hand-part",
+     "text": "I can play a left-hand part under the melody.",
+     "detail": "A drone, simple chords or an ostinato, then both hands together."
+    },
+    {
+     "id": "y8.keyboard.g.c-major-scale",
+     "text": "I can play a C major scale.",
+     "detail": "One octave, hands separate, with the right fingering."
+    },
+    {
+     "id": "y8.keyboard.g.step-leap-repeat",
+     "text": "I can hear whether a melody steps, leaps or repeats.",
+     "detail": "You name the pitch movement by ear."
+    },
+    {
+     "id": "y8.keyboard.g.rhythm-dictation",
+     "text": "I can write down a short rhythm I hear.",
+     "detail": "Crotchets, quavers and rests, written correctly."
+    },
+    {
+     "id": "y8.keyboard.g.four-bar-rhythm",
+     "text": "I can write my own four-bar rhythm.",
+     "detail": "Using the note values from this unit, and you can play it."
+    }
+   ]
+  }
+ ]
 }
