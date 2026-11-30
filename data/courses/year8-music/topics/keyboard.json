@@ -3,7 +3,7 @@
   "name": "Keyboard",
   "subtitle": "The Keys to Success",
   "term": "Term 1",
-  "blurb": "This term you start at the keyboard and learn to read music from scratch. Pitch, rhythm, notation and technique, building towards a Keyboard Skills Test where you perform a melody, an accompaniment, a scale, and a piece you choose yourself.",
+  "blurb": "This term you start at the keyboard and learn to read music from scratch. You'll work on pitch, rhythm, notation and technique, building towards a Keyboard Skills Test where you perform a melody, an accompaniment, a scale, and a piece you choose yourself.",
   "question": "How do pitch and rhythm combine to create melody?",
   "outcomes": [
     [
@@ -335,7 +335,7 @@
             {
               "type": "prose",
               "title": "Welcome to the keyboard room.",
-              "text": "Everything this term happens at a keyboard. Before you play a note you need one idea: pitch. Pitch is how high or low a sound is, and every piece of music you have ever heard is built out of it."
+              "text": "Everything this term happens at a keyboard. Before you play a note, you need to know what pitch is. Pitch is how high or low a sound is, and all music is built out of it."
             },
             {
               "type": "table",
@@ -492,7 +492,7 @@
             {
               "type": "support",
               "title": "Need a hand? Start from one note",
-              "text": "You do not have to know all nine at once. Learn where middle C sits, then count up or down from it, one line and space at a time. Every other note is a short count away from something you already know.",
+              "text": "You don't have to know all nine at once. Learn where middle C sits, then count up or down from it, one line and space at a time.",
               "items": []
             },
             {
@@ -518,12 +518,12 @@
             {
               "type": "media",
               "embed": "Pbsvz1hFCxI",
-              "brief": "The black keys come in groups of two and three. That pattern is the map, and it repeats all the way along the keyboard."
+              "brief": "The black keys come in groups of two and three. You can find any note from that pattern, and it repeats all the way along the keyboard."
             },
             {
               "type": "prose",
               "title": "The pattern repeats.",
-              "text": "A keyboard looks like eighty eight different keys. It is really one pattern of twelve, printed over and over. Find the group of two black keys and C is the white key immediately to its left, every single time."
+              "text": "A keyboard looks like eighty eight different keys, but it's one pattern of twelve repeated over and over. Find the group of two black keys, and C is the white key just to its left."
             },
             {
               "type": "table",
@@ -566,7 +566,7 @@
             {
               "type": "support",
               "title": "Need a hand? Two and three",
-              "text": "Ignore the white keys for a moment and look only at the black ones. Two, three, two, three, all the way along. Once you can see that pattern, C and F find themselves.",
+              "text": "Ignore the white keys for a moment and look only at the black ones. They go two, three, two, three all the way along. Once you can see that pattern, C and F are easy to find.",
               "items": []
             },
             {
@@ -593,7 +593,7 @@
             {
               "type": "prose",
               "title": "Every black key fits.",
-              "text": "You already know the black keys come in groups of two and three. Today your teacher holds down one low black key as a drone, and you improvise on the other black keys over the top. Try it before you think about it: every black key you play will sound like it belongs, because they are all part of the same five-note set. That set has a name, pentatonic, but you hear it works before you learn what to call it."
+              "text": "You already know the black keys come in groups of two and three. Today your teacher holds down one low black key as a drone, and you improvise on the other black keys over the top. Just try it. Every black key you play will fit, because they're all part of the same five-note set. That set is called pentatonic, but you don't need the name yet."
             },
             {
               "type": "list",
@@ -649,7 +649,7 @@
             {
               "type": "media",
               "embed": "0iUA3EHJSuw",
-              "brief": "Hot Cross Buns with the right hand. Watch the fingers before you watch the keys."
+              "brief": "Learn Hot Cross Buns with your right hand. Watch the fingers first, then the keys."
             },
             {
               "type": "prose",
@@ -663,7 +663,7 @@
                 "Put finger 3 on E, finger 2 on D, finger 1 on C. Do not move your hand after that.",
                 "Say the note names out loud, slowly: E D C, E D C.",
                 "Play it once at a speed where you make no mistakes at all.",
-                "Only then speed up. Fast and wrong takes longer to fix than slow and right."
+                "Only then speed up. Mistakes you practise at speed take longer to fix."
               ],
               "text": ""
             },
@@ -742,7 +742,7 @@
             {
               "type": "prose",
               "title": "Three notes can be enough.",
-              "text": "Beethoven repeats one note three times and then drops. Williams uses two notes a semitone apart and nothing else. Over the Rainbow opens by leaping a full octave on the first word. None of these needed to be complicated to become unforgettable."
+              "text": "Beethoven repeats one note three times and then drops. Williams uses two notes a semitone apart and nothing else. Over the Rainbow opens by leaping a full octave on the first word. None of them is complicated, and everyone knows them."
             },
             {
               "type": "table",
@@ -850,8 +850,8 @@
             },
             {
               "type": "prose",
-              "title": "The beat is the floor.",
-              "text": "The beat is the steady pulse underneath, the thing you tap your foot to. It never changes. Rhythm is the pattern of long and short sounds you play on top of it. One is the floor, the other is what you do standing on it."
+              "title": "Beat and rhythm.",
+              "text": "The beat is the steady pulse underneath. It's what you tap your foot to, and it never changes. Rhythm is the pattern of long and short sounds you play on top of it."
             },
             {
               "type": "table",
@@ -898,12 +898,12 @@
             {
               "type": "support",
               "title": "Need a hand? Walk it",
-              "text": "Walk on the spot for the beat. Say the rhythm out loud while you walk: ta for a crotchet, ti ti for two quavers, shh for a rest. Your feet keep the beat honest while your mouth handles the rhythm.",
+              "text": "Walk on the spot for the beat. Say the rhythm out loud while you walk: ta for a crotchet, ti ti for two quavers, shh for a rest. Your feet keep the beat steady while you say the rhythm.",
               "items": []
             },
             {
               "type": "extension",
-              "text": "Clap a rhythm that includes a syncopation, where a note lands off the beat rather than on it. Show your partner exactly where the surprise is.",
+              "text": "Clap a rhythm that includes a syncopation, where a note lands off the beat. Show your partner where it is.",
               "items": []
             },
             {
@@ -923,8 +923,8 @@
           "blocks": [
             {
               "type": "prose",
-              "title": "Dictation is not a trick.",
-              "text": "Your teacher claps, you write it down. It feels impossible the first time and it stops feeling that way quickly, because the skill is really just counting. Four beats in a bar, and each beat holds one sound, two sounds or silence."
+              "title": "Rhythm dictation.",
+              "text": "Your teacher claps a rhythm and you write it down. It feels impossible the first time, but that passes quickly because it's mostly counting. There are four beats in a bar, and each beat holds one sound, two sounds or silence."
             },
             {
               "type": "table",
@@ -953,7 +953,7 @@
                 "Listen once and write nothing. Just find the beat.",
                 "Listen again, tapping the beat with your foot while the rhythm plays.",
                 "On the third listen, mark which beats have one sound, two sounds or no sound.",
-                "Write the note values in last. The counting is the hard part, not the drawing."
+                "Write the note values in last. Getting the counting right is the hard part."
               ],
               "text": ""
             },
@@ -1049,18 +1049,18 @@
             },
             {
               "type": "prose",
-              "title": "One note, held, changes everything.",
+              "title": "The drone.",
               "text": "A drone is a single note that keeps sounding while the melody moves above it. Bagpipes have pipes that do nothing else. The didgeridoo works the same way. It is the simplest accompaniment there is, and it is the one your left hand learns first."
             },
             {
               "type": "prose",
               "title": "The bass clef.",
-              "text": "Your left hand plays lower notes, so they are written on their own staff with a different symbol at the front. Same idea as the treble clef, different set of note names to learn."
+              "text": "Your left hand plays lower notes, so they are written on their own staff with a different symbol at the front. It works the same way as the treble clef, but the note names are different."
             },
             {
               "type": "activity",
               "title": "Your task",
-              "text": "Left hand only. Put finger 5 on the C below middle C and play it on every beat while your teacher counts. Then play it on beats one and three only. Then two quavers on each beat. Same note the whole time, three different accompaniments.",
+              "text": "Left hand only. Put finger 5 on the C below middle C and play it on every beat while your teacher counts. Then play it on beats one and three only. Then two quavers on each beat.",
               "items": []
             },
             {
@@ -1075,7 +1075,7 @@
             {
               "type": "support",
               "title": "Need a hand? One finger, one key",
-              "text": "You need one finger on one key. Everything else here is timing. If keeping the beat is the hard part, play along with your teacher counting out loud until it locks in.",
+              "text": "You only need one finger on one key, so this is all about timing. If keeping the beat is the hard part, play along with your teacher counting out loud until it locks in.",
               "items": []
             },
             {
@@ -1101,11 +1101,11 @@
             {
               "type": "prose",
               "title": "The hardest thing so far.",
-              "text": "Two hands, doing different jobs, at the same time. Everyone finds this hard and everyone gets there. The trick is not practising harder, it is practising smaller."
+              "text": "Today your two hands do different jobs at the same time. Everyone finds it hard at first and everyone gets there. The trick is to practise a small bit at a time."
             },
             {
               "type": "list",
-              "title": "Chunking: how to actually get this",
+              "title": "Chunking",
               "items": [
                 "Play the left hand alone until you no longer have to think about it.",
                 "Play the right hand alone until the same is true.",
@@ -1117,7 +1117,7 @@
             {
               "type": "activity",
               "title": "Your task",
-              "text": "Hot Cross Buns, right hand melody, left hand drone on C. Use the chunking steps in order. Aim to get two bars solid rather than four bars messy.",
+              "text": "Play Hot Cross Buns with the melody in your right hand and a drone on C in your left. Use the chunking steps in order. Aim to get two bars solid rather than four bars messy.",
               "items": []
             },
             {
@@ -1166,12 +1166,12 @@
             {
               "type": "support",
               "title": "Need a hand? Split the job",
-              "text": "Play the melody while your partner plays the drone, then swap. Hearing the two parts together while you are only responsible for one of them makes the coordination much easier when you take both on.",
+              "text": "Play the melody while your partner plays the drone, then swap. Hearing both parts while you only play one makes it much easier when you play both yourself.",
               "items": []
             },
             {
               "type": "extension",
-              "text": "Change the rhythm of your drone so it is not just on every beat. Keep the melody exactly as it is, and listen to how different the whole piece becomes.",
+              "text": "Change the rhythm of your drone so it is not just on every beat. Keep the melody the same and listen to how the whole piece changes.",
               "items": []
             },
             {
@@ -1199,7 +1199,7 @@
           "blocks": [
             {
               "type": "prose",
-              "title": "Practice is a skill you can be bad at.",
+              "title": "How to practise.",
               "text": "Playing a piece from start to finish over and over is close to the least useful thing you can do. Good practice finds the two bars that keep going wrong and works only on those."
             },
             {
@@ -1255,7 +1255,7 @@
             {
               "type": "support",
               "title": "Need a hand? Pick the smallest thing",
-              "text": "Do not write down get better at keyboard. Write down bar three, left hand, keeps coming in late. A problem that small is a problem you can actually solve in ten minutes.",
+              "text": "Do not write down get better at keyboard. Write down bar three, left hand, keeps coming in late. You can fix a problem that small in ten minutes.",
               "items": []
             },
             {
@@ -1296,17 +1296,17 @@
             {
               "type": "media",
               "embed": "Y5DJjfJf8PQ",
-              "brief": "The same tune, at a size and a speed you can play this term."
+              "brief": "This is the same tune, made simpler and slower so you can play it this term."
             },
             {
               "type": "prose",
               "title": "Why this tune.",
-              "text": "Ode to Joy is almost entirely steps. It barely leaps anywhere. That is exactly why it works as your first real piece: your hand stays in one position, so your brain can spend its effort on the left hand instead."
+              "text": "Ode to Joy moves almost entirely by step and hardly leaps at all. That makes it a good first piece, because your hand stays in one position and you can think about the left hand instead."
             },
             {
               "type": "activity",
               "title": "Your task",
-              "text": "Learn the first four bars of Ode to Joy with your right hand, then add a left hand drone on C. Use chunking. This is one of the pieces available to you in the skills test, so the work you do today counts twice.",
+              "text": "Learn the first four bars of Ode to Joy with your right hand, then add a left hand drone on C. Use chunking. This is one of the pieces you can choose for the skills test, so today's work is practice for that too.",
               "items": []
             },
             {
@@ -1345,7 +1345,7 @@
             {
               "type": "media",
               "embed": "i-buhBdqwtY",
-              "brief": "The thumb tuck is the whole trick. Watch for it at the fourth note."
+              "brief": "Watch for the thumb tuck at the fourth note."
             },
             {
               "type": "prose",
@@ -1436,12 +1436,12 @@
             {
               "type": "media",
               "embed": "0Hphvu_hJRQ",
-              "brief": "One octave, each hand on its own. The left hand fingering is a mirror of the right, not a copy of it."
+              "brief": "One octave, one hand at a time. The left hand fingering mirrors the right hand."
             },
             {
               "type": "prose",
               "title": "The mirror.",
-              "text": "The left hand starts on finger 5 and works down to the thumb, then the third finger crosses over the top of it. Same idea as the right hand thumb tuck, running the other way. Expect it to feel wrong for about ten minutes."
+              "text": "The left hand starts on finger 5 and works down to the thumb, then the third finger crosses over the top of it. It's the same idea as the right hand thumb tuck, going the other way. Expect it to feel wrong for about ten minutes."
             },
             {
               "type": "table",
@@ -1524,7 +1524,7 @@
             {
               "type": "prose",
               "title": "The two thumbs never land together.",
-              "text": "That is what makes this hard. The right thumb tucks at F while the left hand is still descending, and the left hand crosses at A while the right is doing nothing unusual. If you try to feel both, you lose both. Listen instead: if the scale sounds even, it is even."
+              "text": "That's what makes this hard. The right thumb tucks at F while the left hand is still descending, and the left hand crosses at A while the right is doing nothing unusual. Trying to feel both hands at once doesn't work. Listen instead, and check that the scale sounds even."
             },
             {
               "type": "list",
@@ -1546,7 +1546,7 @@
             {
               "type": "support",
               "title": "Need a hand? Hands separately is a valid result",
-              "text": "Hands together is the extension, not the requirement. The skills test accepts the scale hands separately. Get each hand genuinely solid, then try them together with whatever time is left.",
+              "text": "Hands together is an extension, and the skills test accepts the scale hands separately. Get each hand solid first, then try them together with whatever time is left.",
               "items": []
             },
             {
@@ -1580,7 +1580,7 @@
             {
               "type": "prose",
               "title": "Your turn to write.",
-              "text": "You have been reading other people's rhythms all term. Now you write one. Four bars of 4/4, using crotchets, quavers and rests only. It has to be playable, and you have to be the one who plays it."
+              "text": "You have been reading other people's rhythms all term. Now you write one. It's four bars of 4/4, using only crotchets, quavers and rests. It has to be playable, and you have to play it yourself."
             },
             {
               "type": "list",
@@ -1627,7 +1627,7 @@
             {
               "type": "activity",
               "title": "Your task",
-              "text": "Write your four bars, count the beats in each one, then perform it. Clap it first, then play it on a single note on the keyboard so it becomes music rather than clapping.",
+              "text": "Write your four bars, count the beats in each one, then perform it. Clap it first, then play it on a single note on the keyboard.",
               "items": []
             },
             {
@@ -1670,7 +1670,7 @@
             {
               "type": "support",
               "title": "Need a hand? Steal a rhythm",
-              "text": "Clap the rhythm of a sentence you say often, or of your own name repeated four times. Write down what you clapped. That is a composition and it is yours.",
+              "text": "Clap the rhythm of a sentence you say often, or of your own name repeated four times. Write down what you clapped as your own composition.",
               "items": []
             },
             {
@@ -1711,7 +1711,7 @@
             {
               "type": "media",
               "embed": "LNVBi1DN-mw",
-              "brief": "The keyboard version. Slower and smaller, same tune."
+              "brief": "This is the keyboard version. It's the same tune, but slower and simpler."
             },
             {
               "type": "prose",
@@ -1801,8 +1801,8 @@
           "blocks": [
             {
               "type": "prose",
-              "title": "A rehearsal, not the real thing.",
-              "text": "Today you do the whole sequence in order, in front of one other person, marked against the same rubric your teacher will use. Nothing counts. That is the point: find out now what falls apart."
+              "title": "Practice run.",
+              "text": "Today you do the whole sequence in order, in front of one other person, marked against the same rubric your teacher will use. It doesn't count. The point is to find out now what falls apart."
             },
             {
               "type": "list",
@@ -1887,11 +1887,11 @@
             {
               "type": "prose",
               "title": "What the quiz asks you to do.",
-              "text": "Two things, both of which you have done all term. Hear a melody and say whether it moves by step, leap or repeat. Hear a rhythm and write it down. There is nothing new in it."
+              "text": "There are two parts, and you've done both all term. You hear a melody and say whether it moves by step, leap or repeat. You hear a rhythm and write it down. There's nothing new in it."
             },
             {
               "type": "list",
-              "title": "Contour, in one listen",
+              "title": "Contour in one listen",
               "items": [
                 "Is the last note higher or lower than the first?",
                 "Does it move in small moves or big jumps?",
@@ -1976,7 +1976,7 @@
             {
               "type": "prose",
               "title": "Full run, no stopping.",
-              "text": "Everything, in order, without going back to fix anything. In the test you get one go at each skill, so today you practise carrying on after a mistake rather than restarting."
+              "text": "Today you play everything in order without going back to fix anything. In the test you get one go at each skill, so today you practise carrying on after a mistake."
             },
             {
               "type": "list",
@@ -2028,7 +2028,7 @@
             {
               "type": "support",
               "title": "Need a hand? Shorten the run",
-              "text": "A shortened sequence is a valid submission. Talk to your teacher before the test about which skills you are presenting and in what form, so that it is agreed rather than decided on the day.",
+              "text": "A shortened sequence is a valid submission. Talk to your teacher before the test about which skills you're presenting and in what form, so it's agreed before the day.",
               "items": []
             },
             {
@@ -2146,7 +2146,7 @@
             {
               "type": "prose",
               "title": "The test is done.",
-              "text": "Three lessons left and no assessment in any of them. Today is skill games: the same things you have been practising all term, played against a clock and against each other."
+              "text": "There are three lessons left and none of them is assessed. Today is skill games. You play the things you've practised all term against the clock and against each other."
             },
             {
               "type": "list",
@@ -2168,7 +2168,7 @@
             {
               "type": "support",
               "title": "Need a hand? Accuracy beats speed",
-              "text": "Every one of these gives the point to the clean answer, not the fast one. Playing at half speed with no mistakes wins more rounds than rushing does.",
+              "text": "Every one of these gives the point to the clean answer. Playing at half speed with no mistakes wins more rounds than rushing does.",
               "items": []
             },
             {
@@ -2193,7 +2193,7 @@
           "blocks": [
             {
               "type": "prose",
-              "title": "Four bars, one group.",
+              "title": "Group jingle.",
               "text": "In groups, write a jingle. Four bars long, with a melody and an accompaniment, and memorable enough that another group can hum it back after hearing it once."
             },
             {
@@ -2273,7 +2273,7 @@
             {
               "type": "prose",
               "title": "Ten weeks ago.",
-              "text": "In Lesson 1 you were working out which sounds were high and which were low. By Lesson 21 you performed a melody, an accompaniment, both hands together and a scale, for a mark. That is a term."
+              "text": "In Lesson 1 you were working out which sounds were high and which were low. By Lesson 21 you performed a melody, an accompaniment, both hands together and a scale, for a mark."
             },
             {
               "type": "table",
@@ -2423,7 +2423,7 @@
             {
               "type": "prose",
               "title": "Next term:",
-              "text": "Guitar. Different instrument, same three jobs: read it, play it, listen to it. The notation and rhythm work you did this term carries straight across."
+              "text": "Guitar. It's a different instrument, but you'll still read music, play it and listen to it. The notation and rhythm work from this term carries straight across."
             }
           ]
         }

@@ -22,7 +22,7 @@
   "assessment": {
     "name": "Film Soundtrack",
     "when": "Weeks 3 and 6",
-    "detail": "Two parts. Part A: in a small group, re-score a muted film scene with dialogue, foley and original underscoring. Part B: a listening quiz on film and game music. Which part comes first depends on your class's run."
+    "detail": "The task has two parts. In Part A, your small group re-scores a muted film scene with dialogue, foley and original underscoring. Part B is a listening quiz on film and game music. Which part comes first depends on your class's run."
   },
   "sections": [
     {
@@ -42,7 +42,7 @@
           "blocks": [
             {
               "type": "listen",
-              "heading": "Start here: one scene, watched twice",
+              "heading": "Start here: watch one scene twice",
               "tracks": [
                 {
                   "title": "Star Wars: A New Hope - The Throne Room (as released)",
@@ -61,7 +61,7 @@
             },
             {
               "type": "listen",
-              "heading": "Three scenes, three soundtracks",
+              "heading": "Three scenes to sort",
               "tracks": [
                 {
                   "title": "Weasleys' Wizard Wheezes - Harry Potter and the Half-Blood Prince",
@@ -104,13 +104,13 @@
             },
             {
               "type": "prose",
-              "title": "Same toolkit, new job.",
-              "text": "Term 3 you built a track from the elements of music. This term you use the same skills - rhythm, harmony, texture, dynamics - to serve a picture instead of a song. Nothing new to learn, a new job for what you already know."
+              "title": "Using what you already know.",
+              "text": "In Term 3 you built a track from the elements of music. This term you use the same skills - rhythm, harmony, texture, dynamics - for a picture instead of a song, so there's nothing new to learn."
             },
             {
               "type": "activity",
               "title": "Your task",
-              "text": "Listen like a sound designer. Every scene is built from three kinds of sound, and today you sort them.",
+              "text": "Every scene is built from three kinds of sound. Today you listen like a sound designer and sort them.",
               "items": [
                 "Write the three definitions below into your book: diegetic sound, non-diegetic sound and foley.",
                 "Rule up a table with three columns headed Diegetic, Non-diegetic and Foley.",
@@ -140,7 +140,7 @@
             },
             {
               "type": "exit",
-              "text": "Name one sound from today that only the audience could hear, not the characters."
+              "text": "Name one sound from today that the audience could hear but the characters couldn't."
             }
           ]
         },
@@ -168,9 +168,9 @@
             },
             {
               "type": "explain",
-              "call": "There is no sad instrument. There is only what a composer does with it.",
+              "call": "No instrument is sad on its own. It depends on what the composer does with it.",
               "paras": [
-                "A cello can open a funeral or a comedy. Ask most people why a scene feels tense and they will point at the instrument, but the instrument is close to the last thing that decides it. Emotion in a score comes from a small set of choices, and you already know all of them, because they are the same elements you used to build your track last term. What changes this term is the job they are doing. Last term they served a song. This term they serve a picture.",
+                "A cello can play at a funeral or in a comedy. Ask most people why a scene feels tense and they'll point at the instrument, but the instrument is almost the last thing that decides it. The emotion in a score comes from a few choices, and you already know them all. They're the same elements you used to build your track last term. This term you use them for a picture instead of a song.",
                 "Four controls do most of the work. They are the four words you will use every time you describe a score this term.",
                 [
                   "Tempo sets whether you are pushed forward or held still.",
@@ -178,14 +178,14 @@
                   "Timbre is the sound of the instruments and how they are played. A cello bowed low and slow sounds dark, the same cello plucked high sounds playful, and a synthesiser sounds like no instrument anyone is holding.",
                   "Texture is how many layers are sounding at once. One voice alone is exposed, a full orchestra is overwhelming, and music that starts thin and keeps adding layers feels like something is coming."
                 ],
-                "Two more sharpen them. Register is how high or low the music sits, which is why a piccolo and a double bass playing the same tune feel nothing alike. Harmony settles you or unsettles you: major tends to resolve, minor tends not to, and notes that clash refuse to.",
-                "The controls stack, and that is where the real work happens. High and soft is fragile. High and loud is alarm. Slow and minor reads as grief, while slow and major can be peace or dread depending entirely on what is on the screen. That last one matters most, because the picture carries half the meaning. The same thirty seconds of music under a wedding and under an empty road are not the same cue."
+                "Two more sharpen them. Register is how high or low the music sits, which is why a piccolo and a double bass playing the same tune feel nothing alike. Harmony can settle you or unsettle you. Major tends to resolve and minor tends not to. Notes that clash don't resolve at all.",
+                "The controls work together. High and soft sounds fragile. High and loud sounds like an alarm. Slow and minor sounds like grief, but slow and major can feel like peace or dread depending on what's on the screen. That matters, because the picture carries half the meaning. The same thirty seconds of music feels different under a wedding than under an empty road."
               ]
             },
             {
               "type": "activity",
               "title": "Your task - Screen off",
-              "text": "Your teacher blanks the screen and plays about a minute of each piece. No titles, no pictures, just the music.",
+              "text": "Your teacher blanks the screen and plays about a minute of each piece. There are no titles or pictures, only the music.",
               "items": [
                 "For each piece, write one or two sentences: what is happening in the film playing in your head?",
                 "Then name one of the four elements (tempo, dynamics, timbre or texture) that put that picture in your head.",
@@ -260,7 +260,7 @@
             {
               "type": "prose",
               "title": "Why everyone imagines the same film.",
-              "text": "Classes hearing the same minute of music very often imagine nearly the same scene, and students have been giving the same answers for years. That is not a coincidence. Composers use tempo, dynamics, timbre and texture in ways an audience has learnt to read, so the music tells you the story before a single picture appears."
+              "text": "Classes who hear the same minute of music often imagine nearly the same scene, and students have given the same answers for years. That's because composers use tempo, dynamics, timbre and texture in ways an audience has learnt to read. The music tells you the story before you see a single picture."
             },
             {
               "type": "support",
@@ -355,11 +355,11 @@
             {
               "type": "prose",
               "title": "Why it still matters",
-              "text": "Even in a world of digital sound libraries, foley is usually recorded by a person performing to picture, because a real performance moves and breathes in time with the image in a way a library file never quite does."
+              "text": "There are huge digital sound libraries now, but foley is still usually recorded by a person performing to the picture. A real performance moves in time with the image in a way a library file can't quite match."
             },
             {
               "type": "activity",
-              "title": "Your task - Act it out, sound it out",
+              "title": "Your task - Act out a story with sound effects",
               "text": "In your group, make up a short story you can act out in about 30 seconds. One person performs every sound effect live on the keyboard while the others act.",
               "items": [
                 "Plan a story with at least four moments that need a sound: footsteps, a door, a crash, the weather, anything.",
@@ -378,7 +378,7 @@
             {
               "type": "support",
               "title": "Need a hand? Start with one sound",
-              "text": "Start with footsteps or a door, the easiest sounds to time. Try the same sound in a low and a high register: lower usually sounds bigger and heavier, higher sounds smaller and lighter.",
+              "text": "Start with footsteps or a door, the easiest sounds to time. Try the same sound in a low and a high register. Lower usually sounds bigger and heavier, and higher sounds smaller and lighter.",
               "items": []
             },
             {
@@ -403,7 +403,7 @@
           "blocks": [
             {
               "type": "listen",
-              "heading": "Two orchestral worlds",
+              "heading": "Two orchestral pieces",
               "tracks": [
                 {
                   "title": "Holst: The Planets - Mars, the Bringer of War // Danish National Symphony Orchestra (LIVE)",
@@ -482,7 +482,7 @@
             {
               "type": "prose",
               "title": "What is spotting?",
-              "text": "Spotting is the planning stage of film scoring, where a director and composer watch a scene together and decide exactly where music starts, where it stops, and where silence does the work instead. Every soundtrack starts here, before a single note is written."
+              "text": "Spotting is the planning stage of film scoring. The director and composer watch a scene together and decide where the music starts, where it stops and where to leave silence. Every soundtrack goes through this before any music is written."
             },
             {
               "type": "activity",
@@ -570,7 +570,7 @@
             {
               "type": "prose",
               "title": "Next:",
-              "text": "Lessons 6-10 - A History of Scoring. You will hear how film and game music got here, from a lone pianist to an adaptive game engine."
+              "text": "Lessons 6-10 - A History of Scoring. You'll hear how film and game music developed, from one pianist in a cinema to game music that adapts as you play."
             }
           ]
         }
@@ -598,7 +598,7 @@
             },
             {
               "type": "prose",
-              "title": "No dialogue, no effects, just the pianist.",
+              "title": "Music for silent films.",
               "text": "Before synchronised sound, cinemas hired a pianist or organist to improvise music live under every screening. The same film could feel completely different from one cinema to the next, depending on who was playing."
             },
             {
@@ -617,7 +617,7 @@
             {
               "type": "support",
               "title": "Need a hand? Follow a simple rule",
-              "text": "Play softly and slowly for calm moments, faster and louder for excitement or danger. That's the whole job a silent-film pianist was doing, most of the time.",
+              "text": "Play softly and slowly for calm moments, faster and louder for excitement or danger. Most of the time, that's all a silent-film pianist was doing.",
               "items": []
             },
             {
@@ -642,7 +642,7 @@
           "blocks": [
             {
               "type": "listen",
-              "heading": "From Kong to Skywalker",
+              "heading": "From King Kong to Star Wars",
               "tracks": [
                 {
                   "title": "King Kong (1933) - Max Steiner, Main Theme"
@@ -656,7 +656,7 @@
             {
               "type": "prose",
               "title": "The first great movie score.",
-              "text": "King Kong (1933) is usually credited as the first film built on a full symphonic score made from recurring themes - one for Kong, another for the ship, another for danger. Four decades later, Star Wars did the same thing for Vader, the rebels and the Force, using the same trick Max Steiner pioneered."
+              "text": "King Kong (1933) is usually credited as the first film built on a full symphonic score made from recurring themes - one for Kong, another for the ship, another for danger. Four decades later, Star Wars used Max Steiner's idea for Vader, the rebels and the Force."
             },
             {
               "type": "table",
@@ -710,7 +710,7 @@
           "blocks": [
             {
               "type": "listen",
-              "heading": "Two synthesiser scores, a decade apart",
+              "heading": "Two synthesiser scores ten years apart",
               "tracks": [
                 {
                   "title": "Main Titles - Blade Runner (Vangelis)",
@@ -764,7 +764,7 @@
             },
             {
               "type": "extension",
-              "text": "Explore how MIDI and sequencing let a single composer build a full electronic score alone, without an orchestra in the room.",
+              "text": "Explore how MIDI and sequencing let one composer build a full electronic score without an orchestra.",
               "items": []
             },
             {
@@ -799,13 +799,13 @@
             },
             {
               "type": "prose",
-              "title": "Three channels, one chip.",
-              "text": "Early game consoles could often only play two or three notes at once, on a dedicated sound chip with no room for a full recording. Composers wrote short, tightly looped melodies because that was the only music the hardware could produce - and because a player might hear the same 8 bars hundreds of times in one sitting."
+              "title": "Music on early game consoles.",
+              "text": "Early game consoles could often only play two or three notes at once, on a dedicated sound chip with no room for a full recording. Composers wrote short melodies that looped tightly, because the hardware couldn't play much else. A player might also hear the same 8 bars hundreds of times in one sitting."
             },
             {
               "type": "activity",
               "title": "Your task - Compose an 8-bar loop",
-              "text": "Listen to the Super Mario Bros. Ground Theme (Koji Kondo, 1985). Count how many different sounds you can hear at once. Then compose an 8-bar loop inspired by early game music on a keyboard, or in GarageBand if you have it: simple, catchy, and built to repeat without getting old.",
+              "text": "Listen to the Super Mario Bros. Ground Theme (Koji Kondo, 1985). Count how many different sounds you can hear at once. Then compose an 8-bar loop inspired by early game music on a keyboard, or in GarageBand if you have it. Keep it simple and catchy so it can repeat without getting old.",
               "items": []
             },
             {
@@ -947,7 +947,7 @@
           "blocks": [
             {
               "type": "listen",
-              "heading": "Fear, built from almost nothing",
+              "heading": "Building fear with very little",
               "tracks": [
                 {
                   "title": "Main Theme | From the Soundtrack to \"Jaws\" by John Williams",
@@ -957,8 +957,8 @@
             },
             {
               "type": "prose",
-              "title": "Two notes is enough.",
-              "text": "The Jaws theme is famously just two alternating notes, getting faster and louder. Tension in film music usually comes from restraint and repetition, not complexity - a simple idea, tightened."
+              "title": "The Jaws theme.",
+              "text": "The Jaws theme is famously just two notes alternating and getting faster and louder. Tension in film music usually comes from a simple idea that repeats and keeps tightening."
             },
             {
               "type": "table",
@@ -1015,7 +1015,7 @@
             {
               "type": "support",
               "title": "Need a hand? Follow the checklist",
-              "text": "High pitch, played softly, followed by one sudden loud sound. That is a complete, working suspense idea on its own.",
+              "text": "Play something high and soft, then add one sudden loud sound. That's a complete suspense idea on its own.",
               "items": []
             },
             {
@@ -1111,7 +1111,7 @@
               "title": "Record your dialogue and foley",
               "items": [
                 "Rehearse the original lines against the karaoke version of the scene until every line lands on the characters' mouths.",
-                "Record it on iPad, in as quiet a space as you can find.",
+                "Record it on iPad in the quietest space you can find.",
                 "Record your foley separately, close to the microphone, one sound at a time.",
                 "Import everything into your GarageBand or iMovie project.",
                 "Name every file clearly - what it's for, not just “Recording 1”.",
@@ -1122,12 +1122,12 @@
             {
               "type": "prose",
               "title": "Quiet on set.",
-              "text": "Background noise recorded now is very hard to remove later. A slightly imperfect line recorded in silence beats a perfect line recorded next to a noisy hallway."
+              "text": "Background noise is very hard to remove later, so it's better to record a slightly imperfect line somewhere quiet than a perfect one next to a noisy hallway."
             },
             {
               "type": "support",
               "title": "Need a hand? One line, one sound",
-              "text": "If your group is short on time, record one clear line of dialogue and one clear foley sound properly, rather than several done roughly. Quality over quantity is marked, not just how much you attempted.",
+              "text": "If your group is short on time, record one clear line of dialogue and one clear foley sound properly instead of several rough ones. You're marked on quality as well as how much you get done.",
               "items": []
             },
             {
@@ -1165,7 +1165,7 @@
             {
               "type": "prose",
               "title": "Reuse what you already know.",
-              "text": "Drums, chords, bass, a riff, texture, effects - every skill from your Term 3 composition applies here. The difference is that the picture sets the timing now, not a repeating 8-bar loop."
+              "text": "You can use every skill from your Term 3 composition here, including drums, chords, bass, a riff, texture and effects. The difference is that now the picture sets the timing instead of a repeating 8-bar loop."
             },
             {
               "type": "definition",
@@ -1177,7 +1177,7 @@
             {
               "type": "support",
               "title": "Need a hand? Use a pre-labelled loop bank",
-              "text": "Choose from loops sorted by mood - tense, calm, triumphant - and place them under the matching moment in your scene. Choosing the right loop for the right moment is still a real composing decision.",
+              "text": "Choose from loops sorted by mood - tense, calm, triumphant - and place them under the matching moment in your scene. Picking the right loop for each moment still counts as composing.",
               "items": []
             },
             {
@@ -1206,7 +1206,7 @@
               "items": [
                 "Import your scene and audio layers into iMovie.",
                 "Drag each layer so it starts at the exact moment it belongs.",
-                "Nudge in small steps until it lands precisely - a frame or two matters.",
+                "Nudge it in small steps until it lands precisely. Even a frame or two makes a difference.",
                 "Play back at full speed and check every layer together.",
                 "Get feedback from another group on one thing that's out of sync.",
                 "Save."
@@ -1236,8 +1236,8 @@
             },
             {
               "type": "prose",
-              "title": "Close enough is not synced.",
-              "text": "A sound effect that lands even half a second late reads as a mistake to an audience, even one that can't say why. Small adjustments matter more here than almost anywhere else in the project."
+              "title": "Why timing matters.",
+              "text": "An audience notices a sound effect that's even half a second late. They might not know why, but it sounds like a mistake. Small adjustments matter more in this step than almost anywhere else in the project."
             },
             {
               "type": "table",
@@ -1264,7 +1264,7 @@
             {
               "type": "support",
               "title": "Need a hand? One layer at a time",
-              "text": "Sync only the dialogue first and check it fully before touching foley. Sync only the foley and check it before touching music. Trying to fix all three at once is where sync work goes wrong.",
+              "text": "Sync only the dialogue first and check it fully before touching foley. Sync only the foley and check it before touching music. If you try to fix all three at once, it usually goes wrong.",
               "items": []
             },
             {
@@ -1361,7 +1361,7 @@
             {
               "type": "prose",
               "title": "This lesson is assessed.",
-              "text": "Your group finalises edits and exports your re-scored scene. Marked against the rubric for composing and listening."
+              "text": "Your group finalises edits and exports your re-scored scene. It's marked against the rubric for composing and listening."
             },
             {
               "type": "prose",
@@ -1514,8 +1514,8 @@
             },
             {
               "type": "prose",
-              "title": "Reflection builds musicians.",
-              "text": "The habit of asking what worked and what didn't is what turns one project into a skill you carry to the next one."
+              "title": "Why we reflect.",
+              "text": "Asking what worked and what didn't is how you take what you learnt from one project into the next."
             },
             {
               "type": "table",
@@ -1599,7 +1599,7 @@
             {
               "type": "support",
               "title": "Need a hand? Compare two things only",
-              "text": "Compare just the number of instruments, and how the music changes over time. That's enough for a real comparison.",
+              "text": "Compare just the number of instruments and how the music changes over time. Those two are enough.",
               "items": []
             },
             {
@@ -1614,7 +1614,7 @@
             {
               "type": "prose",
               "title": "Next:",
-              "text": "Lessons 21-25 - Reflect and Extend. Deeper listening, and one last creative task before the year wraps up."
+              "text": "Lessons 21-25 - Reflect and Extend. You'll do some deeper listening and one last creative task before the year ends."
             }
           ]
         }
@@ -1642,13 +1642,13 @@
             },
             {
               "type": "prose",
-              "title": "One scene is a sample. A whole film is a system.",
-              "text": "Everything you've studied this term - diegetic sound, leitmotif, spotting, dynamics - works together across an entire film, not just one excerpt. A feature score returns to its ideas, develops them, and times its silences across two hours, not two minutes."
+              "title": "Music across a whole film.",
+              "text": "Everything you've studied this term - diegetic sound, leitmotif, spotting, dynamics - works together across a whole film. A feature score comes back to its ideas, develops them and places its silences over two hours instead of two minutes."
             },
             {
               "type": "prose",
-              "title": "Every deep dive opens with jazz.",
-              "text": "Before you pick your film, the whole class hears the same noir cue: Henry Mancini's Peter Gunn theme, a swung, syncopated bass riff under blaring horns. Jazz has scored film and television since sound arrived, from a muted trumpet under a detective's footsteps to entire scores built on improvisation. Naming it here means you meet the mandatory jazz repertoire area no matter which film gets picked for the deep dive."
+              "title": "We start with jazz.",
+              "text": "Before you pick your film, the whole class hears the same noir cue, Henry Mancini's Peter Gunn theme. It's a swung, syncopated bass riff under blaring horns. Jazz has been used in film and television since sound arrived, from a muted trumpet under a detective's footsteps to whole scores built on improvisation. We start with it so that everyone meets the mandatory jazz repertoire area no matter which film gets picked for the deep dive."
             },
             {
               "type": "table",
@@ -1713,7 +1713,7 @@
           "blocks": [
             {
               "type": "listen",
-              "heading": "Four worlds, four sounds",
+              "heading": "Music from four games",
               "tracks": [
                 {
                   "title": "Super Mario Bros. - Overworld Theme"
@@ -1810,7 +1810,7 @@
             {
               "type": "support",
               "title": "Need a hand? Change one loop",
-              "text": "Take one loop from your Term 3 or Term 4 project and swap it under a new muted clip. That's a complete, real rescoring decision.",
+              "text": "Take one loop from your Term 3 or Term 4 project and swap it under a new muted clip. That counts as a rescoring decision.",
               "items": []
             },
             {
@@ -1840,8 +1840,8 @@
             },
             {
               "type": "prose",
-              "title": "Silence is a choice, not an absence.",
-              "text": "A film built around near-total silence still has a soundtrack - it's just made almost entirely of the sounds a character can't afford to make. Removing music is as deliberate a decision as adding it."
+              "title": "Choosing silence.",
+              "text": "A film that's almost completely silent still has a soundtrack. It's made mostly of the sounds a character can't afford to make. Taking music out is as much a decision as putting it in."
             },
             {
               "type": "activity",
@@ -1896,13 +1896,13 @@
           "assessed": false,
           "intention": "We are learning to reflect on our growth across Year 8 Music.",
           "criteria": [
-            "I can describe what I improved in and set a target for next year."
+            "I can describe what I improved in this year and set a target for next year."
           ],
           "blocks": [
             {
               "type": "prose",
               "title": "Look back over the whole year.",
-              "text": "From your first keyboard piece in Term 1 to a fully synced, re-scored film scene in Term 4 - four different projects, and the same elements of music underneath every one of them."
+              "text": "You started with a keyboard piece in Term 1 and finished with a fully synced, re-scored film scene in Term 4. All four projects were built on the same elements of music."
             },
             {
               "type": "table",
@@ -1928,7 +1928,7 @@
             {
               "type": "prose",
               "title": "Playback session.",
-              "text": "We finish by watching the best projects from the term again, properly, as an audience rather than as markers."
+              "text": "We finish by watching the best projects from the term again, this time as an audience instead of as markers."
             },
             {
               "type": "table",

@@ -3,7 +3,7 @@
   "name": "Guitar",
   "subtitle": "Striking the Right Chord",
   "term": "Term 2",
-  "blurb": "This term you build practical guitar skills, from your first riff to your first open chords, alongside timbre: the element that makes every instrument, orchestral or from anywhere in the world, sound like itself. It finishes with three weeks in a band, putting riffs, chords and listening together in a real ensemble.",
+  "blurb": "This term you build practical guitar skills, from your first riff to your first open chords. You also learn about timbre, which is what makes each instrument sound like itself, whether it's from the orchestra or from somewhere else in the world. The term finishes with three weeks in a band, where you put riffs, chords and listening together.",
   "question": "How can riffs, chords and strumming patterns be combined to create music?",
   "outcomes": [
     [
@@ -44,12 +44,12 @@
             {
               "type": "media",
               "embed": "X2EmpWr9vUc",
-              "brief": "Six strings, six pegs. Watch how each one is turned to bring a string up or down to pitch."
+              "brief": "The guitar has six strings and six pegs. Watch how each peg is turned to bring a string up or down to pitch."
             },
             {
               "type": "prose",
-              "title": "Six strings, one map.",
-              "text": "Every guitar has the same six parts doing the same six jobs, acoustic or electric. Learn the map once and it works on any guitar you ever pick up."
+              "title": "The parts of the guitar",
+              "text": "Every guitar, acoustic or electric, has the same six parts doing the same jobs. Once you learn them you can find your way around any guitar."
             },
             {
               "type": "table",
@@ -98,7 +98,7 @@
             {
               "type": "support",
               "title": "Need a hand? Point before you name",
-              "text": "Point to each part on your own guitar before you write its name down. If you can point to it, the label is easy; if you can't find it, ask before guessing.",
+              "text": "Point to each part on your own guitar before you write its name down. If you can't find a part, ask instead of guessing.",
               "items": []
             },
             {
@@ -125,7 +125,7 @@
             {
               "type": "prose",
               "title": "Eddie Ate Dynamite.",
-              "text": "Six strings, six names, from the thickest string to the thinnest: E A D G B E. The mnemonic Eddie Ate Dynamite, Good Bye Eddie gives you the first letter of each one in order."
+              "text": "The six strings are named E A D G B E, from the thickest string to the thinnest. The mnemonic Eddie Ate Dynamite, Good Bye Eddie gives you the first letter of each one in order."
             },
             {
               "type": "table",
@@ -211,12 +211,12 @@
             {
               "type": "media",
               "embed": "GR31wpNrc8Q",
-              "brief": "Smoke on the Water, on one string only. Watch the frets before you watch the fingers."
+              "brief": "This is Smoke on the Water, played on one string. Watch the frets before you watch the fingers."
             },
             {
               "type": "prose",
-              "title": "One string is enough.",
-              "text": "A riff is a short pattern of notes, played over and over, that is instantly recognisable. Some of the most famous riffs in rock use only one string, because the pattern is what matters, not how many strings it crosses."
+              "title": "What is a riff?",
+              "text": "A riff is a short pattern of notes, played over and over, that is instantly recognisable. Some of the most famous riffs in rock use only one string, because the pattern matters more than how many strings it uses."
             },
             {
               "type": "list",
@@ -245,7 +245,7 @@
             {
               "type": "support",
               "title": "Need a hand? One fret at a time",
-              "text": "Play just the first two notes until they are solid, then add one more note at a time. A riff you have chunked into pairs is much easier than one you are trying to play whole.",
+              "text": "Play just the first two notes until they're solid, then add one more note at a time. It's much easier to learn a riff in pairs of notes than to play it all at once.",
               "items": []
             },
             {
@@ -271,7 +271,7 @@
           "blocks": [
             {
               "type": "listen",
-              "heading": "Four instruments, four families",
+              "heading": "One instrument from each family",
               "tracks": [
                 {
                   "title": "Violin - the string family",
@@ -293,8 +293,8 @@
             },
             {
               "type": "prose",
-              "title": "Same job, different family.",
-              "text": "Every orchestral instrument makes its sound one of four ways: a vibrating string, air blown across or into a reed, buzzing lips down a metal tube, or something struck, shaken or scraped. That method of sound production is what puts an instrument into its family."
+              "title": "The four orchestral families",
+              "text": "Every orchestral instrument makes its sound one of four ways: a vibrating string, air blown across or into a reed, buzzing lips down a metal tube, or something struck, shaken or scraped. The way an instrument makes its sound decides which family it's in."
             },
             {
               "type": "table",
@@ -340,7 +340,7 @@
             {
               "type": "support",
               "title": "Need a hand? How is the sound made?",
-              "text": "Ignore what the instrument looks like and ask one question: how does it actually make its sound? Blown, bowed, buzzed or hit. That question sorts every instrument into its family.",
+              "text": "Ignore what the instrument looks like and ask how it makes its sound. Is it blown, bowed, buzzed or hit? The answer tells you its family.",
               "items": []
             },
             {
@@ -366,8 +366,8 @@
           "blocks": [
             {
               "type": "prose",
-              "title": "Your turn in the circle.",
-              "text": "Every riff you have learned this week gets its audience today. Performing for two or three classmates is real performance: an audience, a start, an end, and applause."
+              "title": "Performing your riff",
+              "text": "Today you play the riffs you've learned this week for two or three classmates. That still counts as a real performance."
             },
             {
               "type": "listen",
@@ -441,7 +441,7 @@
             {
               "type": "support",
               "title": "Need a hand? Perform to one person",
-              "text": "If the circle feels big, ask to perform to one partner first. The riff does not get easier by avoiding an audience, but a smaller one is a real place to start.",
+              "text": "If the circle feels big, ask to perform to one partner first. Putting it off won't make the riff any easier, but a smaller audience is a good place to start.",
               "items": []
             },
             {
@@ -476,12 +476,12 @@
             {
               "type": "media",
               "embed": "XT7UGxGAkc0",
-              "brief": "Come As You Are, on two strings. Watch which string each note falls on before you watch the rhythm."
+              "brief": "This is Come As You Are, played on two strings. Watch which string each note falls on before you watch the rhythm."
             },
             {
               "type": "prose",
-              "title": "One more string changes everything.",
-              "text": "A riff on two strings asks a new question: which string is this note on? Your fretting hand has to move between strings as well as along the neck, and that takes rehearsal your first riff didn't need."
+              "title": "Riffs on two strings",
+              "text": "With a riff on two strings you also have to know which string each note is on. Your fretting hand moves between strings as well as along the neck, so it takes more practice than your first riff did."
             },
             {
               "type": "activity",
@@ -544,8 +544,8 @@
           "blocks": [
             {
               "type": "prose",
-              "title": "One minute, on repeat.",
-              "text": "Fluency means the riff holds together without you having to think about each note. The only way there is repetition with attention: playing the same four bars until they stop needing your attention."
+              "title": "Playing fluently",
+              "text": "Fluency means you can play the riff without thinking about each note. To get there, play the same four bars over and over, paying attention each time, until you don't have to think about them."
             },
             {
               "type": "list",
@@ -561,7 +561,7 @@
             {
               "type": "activity",
               "title": "Your task",
-              "text": "Run the fluency drill on your riff from Lesson 6. Record two clips, ten minutes apart, and compare them: is the second clip actually more accurate, or just more confident?",
+              "text": "Run the fluency drill on your riff from Lesson 6. Record two clips, ten minutes apart, and compare them. Is the second clip more accurate, or just more confident?",
               "items": []
             },
             {
@@ -593,7 +593,7 @@
             {
               "type": "support",
               "title": "Need a hand? Half speed counts",
-              "text": "A riff played at half speed with no mistakes is more fluent than the same riff at full speed with three mistakes. Slow down before you speed up.",
+              "text": "Playing the riff at half speed with no mistakes is more fluent than playing it at full speed with three mistakes. Get it right slowly, then speed up.",
               "items": []
             },
             {
@@ -619,7 +619,7 @@
           "blocks": [
             {
               "type": "listen",
-              "heading": "Five instruments, five timbres",
+              "heading": "Five instruments to identify",
               "tracks": [
                 {
                   "title": "Violin",
@@ -645,20 +645,20 @@
             },
             {
               "type": "prose",
-              "title": "Ears first.",
-              "text": "Play each clip without watching it. Turn away from the screen or close your eyes, and decide what the sound is before you look. That is closer to how you actually meet timbre in real listening: on the radio, in a film score, in a recording, with no visual clue at all. Watch them afterwards to check yourself against what you heard."
+              "title": "Listen before you look",
+              "text": "Play each clip without watching it. Turn away from the screen or close your eyes, and decide what the sound is before you look. That's how you usually hear instruments anyway, on the radio, in a film score or in a recording, where you can't see who's playing. Watch them afterwards to check yourself against what you heard."
             },
             {
               "type": "explain",
-              "call": "Naming the instrument is the easy half. Describing its timbre is the half that earns the mark.",
+              "call": "Naming the instrument is the easy part. You earn the mark by describing its timbre.",
               "paras": [
-                "In the assessment you will not see the player, so the sound is the only evidence you have. That works in your favour, because the sound carries more than a picture does. An answer that says only \"flute\" has identified something without describing anything, and in the listening assessment it is the description that shows you were actually listening. The table below asks you for the one word. The test in Week 7 asks you for the sentence, and it is built from three parts.",
+                "In the assessment you won't see the player, so the sound is all you have to go on. That helps you, because the sound tells you more than a picture would. An answer that just says \"flute\" names the instrument but doesn't describe it, and in the listening assessment the description is what shows you were listening. The table below only asks for one word. The test in Week 7 asks for a sentence, and that sentence has three parts.",
                 [
                   "Name it. The instrument, or the family if you cannot get closer than that. \"A brass instrument, probably trumpet\" is a better answer than a confident wrong guess.",
                   "Describe it. Use a timbre word: bright, mellow, percussive, resonant, thin, warm, harsh, breathy.",
                   "Say what makes it sound that way. Bright because it sits high in its range, or buzzy because the sound starts at the player's lips."
                 ],
-                "One trap is worth naming now, because it costs marks every year. Timbre words are not emotion words. \"Sad\" describes what the music made you feel, and nobody can mark that. \"Mellow\" describes what the sound is, and anybody can check it against the recording. When you are stuck, describe the sound first and let the feeling follow."
+                "Here's a mistake that costs marks every year. Timbre words aren't emotion words. \"Sad\" describes how the music made you feel, and nobody can mark that. \"Mellow\" describes the sound itself, and anybody can check it against the recording. If you're stuck, describe the sound first and leave the feeling until after."
               ]
             },
             {
@@ -720,7 +720,7 @@
           "blocks": [
             {
               "type": "prose",
-              "title": "The guitar isn't one sound.",
+              "title": "Changing the guitar's timbre",
               "text": "Where you pluck a string and how hard you press change its timbre more than the note itself does. Play near the bridge and the sound turns bright and thin; play over the sound hole and it turns warm and full."
             },
             {
@@ -749,7 +749,7 @@
                   ""
                 ]
               ],
-              "heading": "Same riff, three timbres"
+              "heading": "Your riff played three ways"
             },
             {
               "type": "definition",
@@ -787,8 +787,8 @@
           "blocks": [
             {
               "type": "prose",
-              "title": "A practice run, not the real thing.",
-              "text": "Today's quiz is exactly the shape of the one in Week 7: short excerpts, no visuals, name the instrument and describe its timbre. Nothing here counts towards your mark, so use it to find out what you actually know."
+              "title": "Practice quiz",
+              "text": "Today's quiz works the same way as the one in Week 7. You hear short excerpts with no visuals, name the instrument and describe its timbre. It doesn't count towards your mark, so use it to find out what you know."
             },
             {
               "type": "table",
@@ -904,12 +904,12 @@
             {
               "type": "media",
               "embed": "HtJ08n97X2c",
-              "brief": "E minor and A minor, the first two chords most guitarists ever learn. Watch the finger shapes before you watch the strumming."
+              "brief": "E minor and A minor are the first two chords most guitarists learn. Watch the finger shapes before you watch the strumming."
             },
             {
               "type": "prose",
-              "title": "Six strings, one shape.",
-              "text": "A chord is a group of notes played together, usually three or more. An open chord uses at least one string played open, not fretted, which is what makes these first shapes so much easier than the ones that come later."
+              "title": "What is a chord?",
+              "text": "A chord is a group of notes played together, usually three or more. An open chord has at least one string played open instead of fretted. That's why these first shapes are much easier than the ones you'll learn later."
             },
             {
               "type": "table",
@@ -972,12 +972,12 @@
             {
               "type": "media",
               "embed": "skJR_8nvDQw",
-              "brief": "Down, down, up, up, down. Watch the strumming arm, not the fretting hand."
+              "brief": "The pattern is down, down, up, up, down. Watch the strumming arm, not the fretting hand."
             },
             {
               "type": "prose",
-              "title": "The arm never stops.",
-              "text": "Good strumming keeps your arm moving up and down on every beat, whether or not you actually hit the strings. That constant motion is what keeps a strumming pattern locked to the beat instead of drifting."
+              "title": "Keep your arm moving",
+              "text": "When you strum, keep your arm moving up and down on every beat, even when you don't hit the strings. Keeping it moving stops the pattern drifting away from the beat."
             },
             {
               "type": "list",
@@ -1033,12 +1033,12 @@
             {
               "type": "media",
               "embed": "JOsMVwp2KSQ",
-              "brief": "G, C and D, and ten songs that use them. You only need G and C today."
+              "brief": "This video covers G, C and D, and ten songs that use them. You only need G and C today."
             },
             {
               "type": "prose",
-              "title": "A progression is a path.",
-              "text": "A chord progression is a sequence of chords played one after another, and it's the structural backbone of most songs you know. G to C to D is one of the most common paths in guitar music, in any style."
+              "title": "Chord progressions",
+              "text": "A chord progression is a sequence of chords played one after another, and most songs you know are built on one. G to C to D is one of the most common progressions in guitar music, whatever the style."
             },
             {
               "type": "list",
@@ -1082,7 +1082,7 @@
             {
               "type": "support",
               "title": "Need a hand? Move one finger at a time",
-              "text": "If G and C share no fingers in common, that's normal; look for the single easiest finger to place first each time and let the rest follow it into shape.",
+              "text": "Don't worry if G and C don't share any fingers. Each time you change, put the easiest finger down first and let the others follow it into shape.",
               "items": []
             },
             {
@@ -1108,7 +1108,7 @@
           "blocks": [
             {
               "type": "listen",
-              "heading": "Five instruments, five origins",
+              "heading": "Five world instruments",
               "tracks": [
                 {
                   "title": "Djembe - a West African hand drum",
@@ -1134,7 +1134,7 @@
             },
             {
               "type": "prose",
-              "title": "Every culture, its own instruments.",
+              "title": "Instruments from other cultures",
               "text": "Guitar and violin are not the only string instruments in the world, and drums are not the only percussion. Every culture has built instruments suited to its own music, and each one has a timbre as distinctive as any orchestral instrument's."
             },
             {
@@ -1183,7 +1183,7 @@
             },
             {
               "type": "support",
-              "title": "Need a hand? Two families, one ear",
+              "title": "Need a hand? Use the families you know",
               "text": "The djembe and balafon are both percussion, like timpani. The sitar and shamisen are both strings, like guitar and violin. Use the families you already know as a starting point.",
               "items": []
             },
@@ -1210,7 +1210,7 @@
           "blocks": [
             {
               "type": "prose",
-              "title": "Rhythm, then melody, then swap.",
+              "title": "Rhythm and melody",
               "text": "In small groups, rehearse your chord progression while one person strums rhythm and another picks out a simple melody over the top. Swap roles partway through so everyone plays both."
             },
             {
@@ -1274,7 +1274,7 @@
             {
               "type": "support",
               "title": "Need a hand? One clear sentence",
-              "text": "If comparing feels big, aim for one sentence: 'The guitar sounds ___ and the [instrument] sounds ___ because ___.' That sentence is the whole task.",
+              "text": "If comparing feels like a lot, just write one sentence: 'The guitar sounds ___ and the [instrument] sounds ___ because ___.' That's all the task needs.",
               "items": []
             },
             {
@@ -1308,8 +1308,8 @@
           "blocks": [
             {
               "type": "prose",
-              "title": "Choose your path.",
-              "text": "From Week 7 you can perform a riff, a chord progression, or a short song excerpt for your assessment. Today you consolidate whichever one you're leaning towards, with a rehearsal log to track what's actually improving."
+              "title": "Choosing what to perform",
+              "text": "From Week 7 you can perform a riff, a chord progression, or a short song excerpt for your assessment. Today you practise whichever one you're leaning towards and keep a rehearsal log of what's improving."
             },
             {
               "type": "list",
@@ -1379,8 +1379,8 @@
           "blocks": [
             {
               "type": "prose",
-              "title": "Presentation is part of performance.",
-              "text": "Walking to the front, tuning up, counting yourself in and acknowledging the audience are all part of a performance, not just the playing itself. Today you rehearse the whole package, not only the notes."
+              "title": "Presenting your performance",
+              "text": "Walking to the front, tuning up, counting yourself in and acknowledging the audience are all part of a performance. Today you rehearse all of that as well as the notes."
             },
             {
               "type": "list",
@@ -1420,7 +1420,7 @@
             {
               "type": "support",
               "title": "Need a hand? Perform to one person",
-              "text": "If an audience is the hard part rather than the playing, ask to perform to your teacher alone first. Do the run-through either way; skipping it does not make the real thing easier.",
+              "text": "If playing in front of people is the hard part, ask to perform to your teacher first. Do the run-through either way, because skipping it won't make the real thing any easier.",
               "items": []
             },
             {
@@ -1446,7 +1446,7 @@
           "blocks": [
             {
               "type": "prose",
-              "title": "Orchestral and world, mixed together.",
+              "title": "Orchestral and world instruments together",
               "text": "The real listening quiz won't separate orchestral instruments from world instruments, so today's mock doesn't either. Expect the excerpts to arrive in any order."
             },
             {
@@ -1525,8 +1525,8 @@
           "blocks": [
             {
               "type": "prose",
-              "title": "Half and half.",
-              "text": "Half of today is rehearsal, with your teacher checking in on run-throughs. The other half is a short practice quiz, modelled exactly on the real listening assessment: three questions, timed."
+              "title": "Rehearsal and a practice quiz",
+              "text": "Half of today is rehearsal, with your teacher checking in on run-throughs. The other half is a short timed practice quiz with three questions, set out the same way as the real listening assessment."
             },
             {
               "type": "activity",
@@ -1586,7 +1586,7 @@
             {
               "type": "prose",
               "title": "One more week.",
-              "text": "Today is a structured run-through, not new content. Perform what you've prepared, then run a speed round of instrument identification to finish your listening revision."
+              "text": "There's no new content today, just a structured run-through. Perform what you've prepared, then run a speed round of instrument identification to finish your listening revision."
             },
             {
               "type": "list",
@@ -1642,7 +1642,7 @@
             {
               "type": "support",
               "title": "Need a hand? Talk to your teacher first",
-              "text": "A shortened performance or a simplified quiz format are both valid options. Arrange it with your teacher before the assessment lesson, not on the day.",
+              "text": "You can do a shorter performance or a simpler version of the quiz. Arrange it with your teacher before the assessment lesson instead of on the day.",
               "items": []
             },
             {
@@ -1760,7 +1760,7 @@
           "blocks": [
             {
               "type": "prose",
-              "title": "Three weeks, one song.",
+              "title": "The band project",
               "text": "The assessment is done. For the rest of the term you work in a group of three to five, choose a class-approved song, and rehearse it as a band."
             },
             {
@@ -1814,7 +1814,7 @@
             {
               "type": "support",
               "title": "Need a hand? Take a supportive role",
-              "text": "Percussion or a repeated drone note is a real contribution to a band, not a lesser one. Take the role you can do well rather than the loudest one.",
+              "text": "Playing percussion or a repeated drone note is a real contribution to a band. Take the role you can do well, even if it isn't the loudest one.",
               "items": []
             },
             {
@@ -1840,8 +1840,8 @@
           "blocks": [
             {
               "type": "prose",
-              "title": "Balance is a decision, not an accident.",
-              "text": "A band sounds good when every part can be heard, not just when everyone plays their best. Today's rehearsal is about balance and timbre choices as much as accuracy."
+              "title": "Balance and timbre",
+              "text": "A band only sounds good when every part can be heard, so playing your own part well isn't enough. Today's rehearsal is about balance and timbre choices as well as accuracy."
             },
             {
               "type": "list",
@@ -1885,7 +1885,7 @@
             {
               "type": "support",
               "title": "Need a hand? One decision is enough",
-              "text": "You don't need to solve the whole song today. One clear decision, made and agreed on by the group, is a real result.",
+              "text": "You don't need to sort out the whole song today. If your group makes and agrees on one clear decision, that's a good result.",
               "items": []
             },
             {
@@ -1911,8 +1911,8 @@
           "blocks": [
             {
               "type": "prose",
-              "title": "From one string to a whole band.",
-              "text": "In Lesson 3 you were learning a riff on a single string. Today you perform as part of a band. That's a term."
+              "title": "Looking back on the term",
+              "text": "In Lesson 3 you were learning a riff on a single string. Today you perform as part of a band."
             },
             {
               "type": "prose",
@@ -2045,13 +2045,13 @@
             },
             {
               "type": "extension",
-              "text": "Evaluate your own development critically. What is the ceiling on your current guitar skills, what would you need to learn to get past it, and what's an ambitious but real goal for next term?",
+              "text": "Be honest about where your guitar playing is up to. What's holding you back right now, what would you need to learn to get past it, and what's an ambitious but realistic goal for next term?",
               "items": []
             },
             {
               "type": "prose",
               "title": "Next term:",
-              "text": "Popular Music. You'll write and produce your own track using GarageBand, and the timbre vocabulary from this term carries straight across to describing synths and mixed audio."
+              "text": "Popular Music. You'll write and produce your own track in GarageBand, and you'll use this term's timbre vocabulary to describe synths and mixed audio."
             }
           ]
         }

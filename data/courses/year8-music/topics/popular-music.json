@@ -258,7 +258,7 @@
             },
             {
               "type": "prose",
-              "title": "Save it properly, once",
+              "title": "Save it in the right place",
               "text": "This is the project you build on all term and submit in Week 8. If it lives on the desktop of a shared machine, you will lose it."
             },
             {
@@ -344,16 +344,16 @@
           "blocks": [
             {
               "type": "explain",
-              "call": "Chord numerals are not chord names. They are seat numbers in a scale.",
+              "call": "A chord numeral isn't the name of a chord. It's more like a seat number in a scale.",
               "paras": [
-                "Look down the table below and the same progression turns up twice, once as C - G - Am - F and once as G - D - Em - C. Different letters, same progression. That is the whole reason musicians write chords as numerals instead of letters: the numeral describes the shape, and the shape is what songs actually share. Two bands playing in different keys are playing the same four chords in the sense that matters.",
+                "Look down the table below and you'll see the same progression twice, once as C - G - Am - F and once as G - D - Em - C. The letters are different but the progression is the same. That's why musicians write chords as numerals instead of letters. The numeral describes the shape of the progression, and that's what songs share. Two bands playing it in different keys are still playing the same progression.",
                 "Number the notes of a scale from one to seven. In C major that is C, D, E, F, G, A, B. A chord numeral tells you which of those notes the chord is built on, so I is the chord on note one, V is the chord on note five, and vi is the chord on note six. Change key and every letter moves, but the seats stay where they are.",
-                "The case of the numeral carries one more piece of information, and it is easy to miss.",
+                "Capital or lowercase tells you one more thing, and it's easy to miss.",
                 [
                   "A capital numeral is a major chord: I, IV and V.",
                   "A lowercase numeral is a minor chord: ii, iii and vi."
                 ],
-                "That is why the pop progression is written I-V-vi-IV rather than I-V-VI-IV. The third chord is the minor one, and it is the reason a progression built from three bright chords still has some shadow in it."
+                "That's why the pop progression is written I-V-vi-IV and not I-V-VI-IV. The third chord is the minor one. It gives the progression a darker moment, even though the other three chords are major and bright."
               ]
             },
             {
@@ -453,7 +453,7 @@
             {
               "type": "activity",
               "title": "Your task",
-              "text": "Play I-V-vi-IV on keyboard or guitar as a whole-class jam, then practise it on your own instrument. Four beats per chord, round and round.",
+              "text": "Play I-V-vi-IV on keyboard or guitar as a whole-class jam, then practise it on your own instrument. Play four beats on each chord and keep looping it.",
               "items": []
             },
             {
@@ -518,7 +518,7 @@
             {
               "type": "support",
               "title": "Need a hand? Use Smart Instruments",
-              "text": "Switch the track to Smart Piano or Smart Guitar. Tap a chord strip and it plays the whole chord in rhythm for you, in time. You choose the chords and when they change; GarageBand handles the fingers.",
+              "text": "Switch the track to Smart Piano or Smart Guitar. Tap a chord strip and it plays the whole chord in rhythm and in time for you. You pick the chords and when they change.",
               "items": []
             },
             {
@@ -727,12 +727,12 @@
             {
               "type": "support",
               "title": "Need a hand? Use a ready-made drum track",
-              "text": "If your drum loop is not working, ask for the teacher drum track and layer your chords over that instead. The skill being practised today is combining layers, not rebuilding the drums.",
+              "text": "If your drum loop is not working, ask for the teacher drum track and layer your chords over that instead. Today is about combining layers, so you don't need to rebuild the drums.",
               "items": []
             },
             {
               "type": "extension",
-              "text": "Add a second 8-bar section with a different progression, so your track has contrast. Or vary the harmony the second time through - same chords, different voicing or rhythm.",
+              "text": "Add a second 8-bar section with a different progression, so your track has contrast. Or vary the harmony the second time through by keeping the same chords and changing the voicing or rhythm.",
               "items": []
             },
             {
@@ -816,7 +816,7 @@
             {
               "type": "prose",
               "title": "Next:",
-              "text": "Lessons 11-15 - Bass & Hooks. You will add the bass line that ties your drums and chords together, then write the riff that makes the track yours."
+              "text": "Lessons 11-15 - Bass & Hooks. You will add a bass line that ties your drums and chords together, then write your own riff."
             }
           ]
         },
@@ -955,7 +955,7 @@
                 "Add a Software Instrument track and choose a bass sound.",
                 "Work out your root notes. For I-V-vi-IV in C, that is C - G - A - F.",
                 "Play one long note per chord to start. Four beats each.",
-                "Play it back with the drums. Does the bass land with the kick? That is the target.",
+                "Play it back with the drums. You want the bass to land with the kick.",
                 "Once it locks, try playing the root note on every beat instead of holding it.",
                 "Save."
               ],
@@ -983,7 +983,7 @@
             {
               "type": "prose",
               "title": "",
-              "text": "The bass note is the letter the chord is named after. That is the rule, and it works for every chord in the table."
+              "text": "The bass note is the letter the chord is named after. This works for every chord in the table."
             },
             {
               "type": "support",
@@ -993,7 +993,7 @@
             },
             {
               "type": "extension",
-              "text": "Add syncopated fills - notes that land off the beat - or write a walking bass line that steps between chords instead of jumping. Both make the bass a part people listen to rather than just feel.",
+              "text": "Add syncopated fills - notes that land off the beat - or write a walking bass line that steps between chords instead of jumping. Both make the bass stand out as a part people listen to.",
               "items": []
             },
             {
@@ -1028,8 +1028,8 @@
             },
             {
               "type": "prose",
-              "title": "Same beat, different feel.",
-              "text": "Your drum part in Lesson 4 played straight, even quavers. Jazz drummers swing them instead, splitting each pair long-short rather than evenly, so the beat rolls rather than ticks. Your bass in Lesson 11 held one root note per chord. A jazz bass line walks: it steps between the root notes of the chords, one note per beat, connecting one chord to the next instead of sitting still under it."
+              "title": "How jazz is different",
+              "text": "Your drum part in Lesson 4 played straight, even quavers. Jazz drummers swing them instead. They play each pair long-short, which makes the beat roll along. Your bass in Lesson 11 held one root note per chord. A jazz bass line walks. It steps between the root notes of the chords, one note per beat, so it moves from one chord to the next."
             },
             {
               "type": "table",
@@ -1055,8 +1055,8 @@
               "type": "explain",
               "call": "Jazz has a form too: head, solos, head.",
               "paras": [
-                "A jazz performance usually plays the tune once at the start, called the head, so everyone knows what the song is. Then one or more musicians improvise over the same chords, taking turns, called the solos. The band closes by playing the head again, so the tune arrives and leaves in the same shape.",
-                "That is a section structure, the same idea as verse and chorus in the pop songs you have been recording, just built from three parts instead of several. Improvising in the solos section is not random: every note still has to fit the chords underneath, the same rule you followed programming your own bass and chords."
+                "A jazz performance usually plays the tune once at the start, called the head, so everyone knows what the song is. Then one or more musicians take turns improvising over the same chords. These are the solos. The band finishes by playing the head again.",
+                "That's a section structure, like verse and chorus in the pop songs you've been recording, but with only three parts. Improvising in the solos isn't random. Every note still has to fit the chords underneath. You followed the same rule when you programmed your own bass and chords."
               ]
             },
             {
@@ -1082,7 +1082,7 @@
             {
               "type": "support",
               "title": "Need a hand? Tap it first",
-              "text": "Before you try to hear swing, tap it. Tap four even beats, then tap the same four beats long-short, long-short. That physical difference is what your ear is listening for.",
+              "text": "Before you try to hear swing, tap it. Tap four even beats, then tap the same four beats long-short, long-short. The difference you feel in your hands is what you're listening for.",
               "items": []
             },
             {
@@ -1139,18 +1139,18 @@
             },
             {
               "type": "explain",
-              "call": "Every riff can become a hook. Not every hook is a riff.",
+              "call": "A riff can also be a hook, but a hook isn't always a riff.",
               "paras": [
                 "A riff is a short instrumental pattern, usually two to four bars long, that repeats through a song. Three things make it a riff: it is short, it is played rather than sung, and it comes back. It is built from the notes of the chords underneath it, and it usually sits under or between the vocals rather than on top of them. The guitar figure that opens AC/DC's T.N.T. is a riff. It is under the singing for most of the song, and it is still the first thing you would play if someone asked you to play that song.",
-                "A hook is any part of a song written to catch the listener and stay in their head. It is named for the job it does, not for what plays it, so a hook can be sung, played, sampled or purely rhythmic. That is the real difference. A riff is described by what it is; a hook is described by what it achieves. A riff also repeats constantly, while a hook is often saved for the moment that matters most, usually the chorus, so that it lands instead of turning into wallpaper.",
+                "A hook is any part of a song written to catch the listener and stay in their head. It's named for the job it does, not for the instrument that plays it, so a hook can be sung, played, sampled or purely rhythmic. The real difference is that a riff is named for what it is, and a hook for what it does. A riff also repeats all the way through, while a hook is often saved for the most important moment, usually the chorus, so it doesn't get old.",
                 "Hooks come in three kinds, and a song often runs more than one at once.",
                 [
                   "Melodic hook: a catchy tune, like the string line that drives The Veronicas' Untouched.",
                   "Rhythmic hook: a catchy pattern of long and short sounds, even on one note. The stomp-stomp-clap of Queen's We Will Rock You is a hook with no melody at all.",
                   "Lyrical hook: a catchy phrase, very often the song title. \"Friday on my mind\" lands at the end of the chorus every time."
                 ],
-                "The two overlap constantly, and that is not a fault in the words. When the riff is the most memorable thing in a song, the riff is also the hook. Down Under is the clearest case on this page: the flute figure is a riff by description, because it is short, played and repeated, and it is the hook by job, because it is the thing everyone remembers. What you cannot do is run it backwards. The sung title line in Gotye's chorus is a hook and it is not a riff, because it is sung and it does not repeat underneath the song the way a riff does.",
-                "What makes either one stick is the same short list: short enough to hold in your head, repeated often enough to learn, and simple enough to sing back after one hearing. Complicated ideas are rarely memorable. Notice that the five songs above carry their idea on five different things, guitar, voice, strings, flute and a xylophone sound. A hook is an idea, not an instrument."
+                "The two often overlap, and that's fine. When the riff is the most memorable thing in a song, the riff is also the hook. Down Under is the clearest example on this page. The flute figure is a riff because it's short, played and repeated, and it's also the hook because it's the thing everyone remembers. It doesn't work the other way round. The sung title line in Gotye's chorus is a hook but not a riff, because it's sung and it doesn't repeat underneath the song the way a riff does.",
+                "Riffs and hooks stick for the same reasons. They're short enough to hold in your head, repeated often enough to learn, and simple enough to sing back after one hearing. Notice that the five songs above use five different sounds for their idea: guitar, voice, strings, flute and a xylophone sound. Any instrument can carry a hook."
               ]
             },
             {
@@ -1270,7 +1270,7 @@
             },
             {
               "type": "extension",
-              "text": "Take your riff and flip it into another genre - play a rock guitar riff as an EDM synth line, or a synth hook on distorted guitar. Same notes, different world. What has to change besides the sound?",
+              "text": "Take your riff and flip it into another genre - play a rock guitar riff as an EDM synth line, or a synth hook on distorted guitar. Keep the notes the same. What has to change besides the sound?",
               "items": []
             },
             {
@@ -1296,13 +1296,13 @@
             },
             {
               "type": "explain",
-              "call": "A riff has to survive fifty repeats. That is a very different job from playing something once.",
+              "call": "A riff has to survive fifty repeats.",
               "paras": [
-                "This is the fourth and last of the required layers, and it is the one a listener hears most often. At a typical pop tempo of 120 beats per minute, a two-bar riff running through a three-minute track repeats about forty-five times. Anything slightly annoying on the first repeat is unbearable by the fortieth. That is why the plan in Lesson 13 asked for three or four notes. The fewer moving parts a riff has, the longer it survives.",
-                "Quantise means snapping the notes you played onto the nearest line of the beat grid. It does not change which notes you played or how hard you hit them, only when each one starts, so a take with the right feel and loose timing can be rescued instead of rerecorded. Set the quantise value to match the fastest note in your riff. If your riff moves in eighth notes, quantise to 1/8. Quantise that same riff to 1/4 and half your notes get dragged onto beats they were never meant to land on.",
-                "Once one take is right, stop playing it. Tap the region, choose Loop, and GarageBand repeats it for you for as far as you drag it. Copying a take that is right is not cheating. It is how nearly every record you listen to is made, and one loop that is exactly in time beats eight live takes that are nearly in time.",
-                "If you can hear your riff on its own but it vanishes once all four layers are playing, the problem is almost never volume. It is register, meaning how high or low the part sits. Your bass is at the bottom, your chords fill the middle, and a riff written in the middle of that is fighting the chords for the same space. Move the riff up an octave and it will appear without you touching a single fader. Turn it up only if moving it did not work.",
-                "Repetition is what makes a riff memorable and it is also what makes a track boring, which sounds like a contradiction and is not. The professional fix is variation, not novelty. Keep the shape and change one thing: shift the rhythm, alter one note, or drop the riff out altogether for four bars. Bringing something back only works if you took it away."
+                "This is the fourth and last of the required layers, and it is the one a listener hears most often. At a typical pop tempo of 120 beats per minute, a two-bar riff running through a three-minute track repeats about forty-five times. Anything slightly annoying on the first repeat is unbearable by the fortieth. That's why the plan in Lesson 13 asked for only three or four notes.",
+                "Quantise means snapping the notes you played onto the nearest line of the beat grid. It doesn't change which notes you played or how hard you hit them. It only changes when each one starts, so you can fix a take with the right feel and loose timing without recording it again. Set the quantise value to match the fastest note in your riff. If your riff moves in eighth notes, quantise to 1/8. Quantise that same riff to 1/4 and half your notes get dragged onto beats they were never meant to land on.",
+                "Once one take is right, stop playing it. Tap the region, choose Loop, and GarageBand repeats it for you for as far as you drag it. Copying a take that's right isn't cheating. Nearly every record you listen to is made this way, because one loop that's exactly in time sounds better than eight live takes that are nearly in time.",
+                "If you can hear your riff on its own but it vanishes once all four layers are playing, the problem is usually register, not volume. Register means how high or low the part sits. Your bass is at the bottom, your chords fill the middle, and a riff written in the middle of that is fighting the chords for the same space. Move the riff up an octave and you'll hear it without touching a fader. Only turn it up if that doesn't work.",
+                "Repetition makes a riff memorable, but too much of it makes a track boring. The fix is to vary the riff instead of writing a new one. Keep the shape and change one thing. You could shift the rhythm, alter one note, or drop the riff out for four bars and bring it back."
               ]
             },
             {
@@ -1344,12 +1344,12 @@
             {
               "type": "support",
               "title": "Need a hand? Record it one note at a time",
-              "text": "You do not have to play it live. Draw the notes onto the grid one at a time, in the piano roll. The result sounds identical and you control exactly where each note lands.",
+              "text": "You do not have to play it live. Draw the notes one at a time onto the grid in the piano roll. It sounds the same, and you control exactly where each note lands.",
               "items": []
             },
             {
               "type": "extension",
-              "text": "Write a variation of your riff for the second half of the track - same shape, one or two notes changed, or the rhythm displaced. Then try dropping the riff out entirely for four bars before it returns, and listen to what its absence does.",
+              "text": "Write a variation of your riff for the second half of the track - same shape, one or two notes changed, or the rhythm displaced. Then try dropping the riff out for four bars before it comes back, and listen to the difference.",
               "items": []
             },
             {
@@ -1377,17 +1377,17 @@
             {
               "type": "prose",
               "title": "Audience job.",
-              "text": "Listen properly, then give one thing that worked and one thing to work on. Name which of the three you are talking about. \"The timing in the chorus was solid\" is accuracy, and it is useful. \"It was good\" names nothing and helps nobody."
+              "text": "Listen properly, then give one thing that worked and one thing to work on. Name which of the three you are talking about. \"The timing in the chorus was solid\" is accuracy, and it is useful. \"It was good\" doesn't tell the performer anything."
             },
             {
               "type": "explain",
-              "call": "You are not marked on how hard the song is. You are marked on three things, and a simple song can meet all three.",
+              "call": "You're marked on three things, not on how hard the song is. A simple song can meet all three.",
               "paras": [
-                "Lesson 19 is the assessment and this lesson is the rehearsal for it, so today is the last cheap chance to find out what is not working. The rubric has three parts and they are marked separately, which means a performance can be strong in one and weak in another. Knowing which is which is what turns practising into improving.",
+                "Lesson 19 is the assessment and today is the rehearsal, so this is your last easy chance to find out what isn't working. The rubric has three parts and each one is marked separately, so a performance can be good in one and weak in another. Once you know which part needs work, you know what to practise.",
                 "Accuracy is the mechanical part: the right notes, the right rhythm, and a tempo that does not creep up. It is the easiest of the three to fix, because the fix is always the same one. Slow the passage down until you can play it perfectly, then bring the speed back up a little at a time.",
                 "Stylistic awareness is whether it sounds like the genre it came from. The same four chords played as a clean strum, a distorted riff or a soft arpeggio are three different styles, and only one of them is your song. Go back to the recording and copy how the original attacks the notes, not only which notes it plays.",
-                "Expression is what you do on top of correct: getting louder into the chorus, easing off in the verse, holding the last note instead of clipping it. It is the part students skip because it is not written in the notes, and it is the part that most changes how a performance lands on an audience.",
-                "None of the three needs a difficult song. A shortened, simplified version played accurately, in style and with dynamics marks better than an ambitious version played nervously. Pick the version you can actually perform, then make that one good."
+                "Expression is what you add once the notes are right, like getting louder into the chorus, easing off in the verse, or holding the last note instead of clipping it. Students often skip it because it isn't written in the notes, but it makes the biggest difference to how the audience hears your performance.",
+                "You don't need a difficult song for any of the three. A shortened, simplified version played accurately, in style and with dynamics gets better marks than a hard version played nervously. Pick a version you can perform and make it good."
               ]
             },
             {
@@ -1491,7 +1491,7 @@
             },
             {
               "type": "exit",
-              "text": "What is the single thing you will improve before the assessment?"
+              "text": "What's the one thing you'll improve before the assessment?"
             },
             {
               "type": "prose",
@@ -1658,7 +1658,7 @@
             },
             {
               "type": "prose",
-              "title": "Contrast is the point.",
+              "title": "Use contrast",
               "text": "A track where everything plays all the time is exhausting. Take layers away in the verse and add them in the chorus, and the chorus feels bigger without being louder."
             },
             {
@@ -1703,7 +1703,7 @@
             },
             {
               "type": "extension",
-              "text": "Try polyphonic layering - two independent melodies running at once that both work on their own and together. Harder than it sounds, and it is what separates a stack of loops from an arrangement.",
+              "text": "Try polyphonic layering - two independent melodies running at once that each work on their own and together. It's harder than it sounds.",
               "items": []
             },
             {
@@ -1759,12 +1759,12 @@
             {
               "type": "activity",
               "title": "Your task",
-              "text": "Apply at least two effects to parts of your composition. Listen before and after each one so you can hear what it actually changed.",
+              "text": "Apply at least two effects to parts of your composition. Listen before and after each one so you can hear what it changed.",
               "items": []
             },
             {
               "type": "prose",
-              "title": "Less is more",
+              "title": "Don't overdo reverb",
               "text": "Reverb on everything turns a track to mush. Pick one or two parts that need it and leave the rest dry."
             },
             {
@@ -1778,12 +1778,12 @@
             {
               "type": "support",
               "title": "Need a hand? Use a preset",
-              "text": "Ask for the preset effect chains. Pick one, apply it to a track, and listen to what changed. You still meet the criteria - the skill is hearing the difference, not building the chain from scratch.",
+              "text": "Ask for the preset effect chains. Pick one, apply it to a track, and listen to what changed. You still meet the criteria, because the skill is hearing the difference. You don't have to build the chain yourself.",
               "items": []
             },
             {
               "type": "extension",
-              "text": "Automate an effect so it changes over time - a filter sweep building into a chorus, or a reverb throw on the last word of a phrase. Automation is what makes a track sound produced rather than assembled.",
+              "text": "Automate an effect so it changes over time - a filter sweep building into a chorus, or a reverb throw on the last word of a phrase.",
               "items": []
             },
             {
@@ -1813,7 +1813,7 @@
                 "Turn on arrangement markers in GarageBand.",
                 "Label your sections: Intro, Verse, Chorus, Bridge, Outro.",
                 "Make at least two contrasting sections - they must differ in which layers play, not just repeat.",
-                "Strip the intro back. Drums alone, or riff alone, is a strong opening.",
+                "Strip the intro back. Drums alone or the riff alone makes a good opening.",
                 "Play it start to finish. Does it go somewhere, or just repeat?",
                 "Save."
               ],
@@ -1907,7 +1907,7 @@
             {
               "type": "prose",
               "title": "This lesson is assessed.",
-              "text": "You perform your chosen Australian popular song as a soloist or in a small ensemble. Marked against the rubric."
+              "text": "You perform your chosen Australian popular song as a soloist or in a small ensemble. It's marked against the rubric."
             },
             {
               "type": "list",
@@ -1948,7 +1948,7 @@
             {
               "type": "prose",
               "title": "Submit two files.",
-              "text": "An audio export (so it can be played) and the .band project file (so your work on the layers can be seen). Missing either one is an incomplete submission."
+              "text": "You need an audio export (so it can be played) and the .band project file (so your work on the layers can be seen). If either one is missing, your submission is incomplete."
             },
             {
               "type": "prose",
@@ -2018,7 +2018,7 @@
             {
               "type": "prose",
               "title": "Next:",
-              "text": "Lessons 21-25 - Showcase & Reflection. You will hear everyone's tracks and look back at what Australian popular music is actually saying."
+              "text": "Lessons 21-25 - Showcase & Reflection. You will hear everyone's tracks and look back at what Australian popular music is saying."
             }
           ]
         }
@@ -2042,7 +2042,7 @@
             {
               "type": "activity",
               "title": "Your task",
-              "text": "Everyone plays their track. For each one you hear, note how the composer used the concepts of music. Use the proper vocabulary - that is the skill being practised.",
+              "text": "Everyone plays their track. For each one you hear, note how the composer used the concepts of music. Use the proper vocabulary, because that's the skill we're practising.",
               "items": []
             },
             {
@@ -2088,17 +2088,17 @@
             {
               "type": "prose",
               "title": "Feedback rule.",
-              "text": "Everyone in this room made something from nothing. Comment on the music, not the person, and find something real to praise before you suggest a change."
+              "text": "Everyone in this room made a track from scratch. Comment on the music, not the person, and find something real to praise before you suggest a change."
             },
             {
               "type": "support",
               "title": "Need a hand? Sentence starters",
-              "text": "“I liked the use of …”    “The texture was thick or thin because …”    “The loudest part was …” Listen to one or two tracks closely rather than trying to cover everyone.",
+              "text": "“I liked the use of …”    “The texture was thick or thin because …”    “The loudest part was …” Just listen closely to one or two tracks. You don't have to cover everyone.",
               "items": []
             },
             {
               "type": "extension",
-              "text": "Lead the feedback discussion for a track. Identify specific production techniques the composer used - not just what you heard, but how you think they made it happen.",
+              "text": "Lead the feedback discussion for a track. Identify specific production techniques the composer used. Say what you heard and how you think they made it happen.",
               "items": []
             },
             {
@@ -2129,8 +2129,8 @@
             },
             {
               "type": "prose",
-              "title": "Track what the Yolŋu Matha does, and where.",
-              "text": "You met Baker Boy in Lesson 1. Listen again, and this time follow the Yolŋu Matha specifically: where in the track it appears, what it sits alongside, and what changes when the English verses hand over to it. That shift is a deliberate choice about identity, made inside a genre, hip hop, that came from somewhere else entirely."
+              "title": "Follow the Yolŋu Matha",
+              "text": "You met Baker Boy in Lesson 1. Listen again, and this time follow the Yolŋu Matha. Listen for where in the track it appears, what it sits alongside, and what changes when the English verses hand over to it. Switching languages is a deliberate choice about identity. He's making it inside hip hop, a genre that came from somewhere else."
             },
             {
               "type": "activity",
@@ -2148,7 +2148,7 @@
             },
             {
               "type": "table",
-              "heading": "Ethical use, and what it is not",
+              "heading": "Ethical and unethical use",
               "headers": [
                 "Ethical use",
                 "Not ethical use"
@@ -2170,8 +2170,8 @@
             },
             {
               "type": "support",
-              "title": "Your own track, the same rule",
-              "text": "The cover and GarageBand track you have built this term sit under the same protocols. This unit does not ask you to compose using Aboriginal or Torres Strait Islander Language, Songlines or Dreaming stories, because that needs a Community's collaboration and permission arranged in advance, not something built alone in a classroom.",
+              "title": "The same rule applies to your track",
+              "text": "The cover and GarageBand track you have built this term sit under the same protocols. This unit does not ask you to compose using Aboriginal or Torres Strait Islander Language, Songlines or Dreaming stories. That needs a Community's collaboration and permission arranged in advance, so it can't be done alone in a classroom.",
               "items": []
             },
             {
@@ -2296,7 +2296,7 @@
               "rows": [
                 [
                   "Remix",
-                  "Take your track and rebuild it in a different genre. Same riff, new world"
+                  "Take your track and rebuild it in a different genre, keeping the same riff"
                 ],
                 [
                   "Perform a cover",
@@ -2311,7 +2311,7 @@
             {
               "type": "support",
               "title": "Need a hand? Remix a short section",
-              "text": "Take one loop from your track and change the instrument sounds and the tempo. That is a remix, and it is a genuine creative decision.",
+              "text": "Take one loop from your track and change the instrument sounds and the tempo. That counts as a remix.",
               "items": []
             },
             {
@@ -2367,7 +2367,7 @@
             {
               "type": "prose",
               "title": "Playback session.",
-              "text": "We finish by listening to the tracks again, properly, as an audience rather than as markers."
+              "text": "We finish by listening to the tracks again, this time as an audience and not as markers."
             },
             {
               "type": "table",

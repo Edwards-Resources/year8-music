@@ -529,7 +529,7 @@ def build_lesson(site, sh, course, topic, lesson, prev_l, next_l):
 
 def build_home(site, sh, course, topics):
     hd = S.head(site["title"], meta="Everything we do in class, lesson by lesson. "
-                                    "Miss one and you can pick up exactly what the class did.")
+                                    "If you miss a lesson, you can see what the class did.")
     cards = [{"title": t["name"], "href": topic_path(course, t), "kicker": t["term"],
               "text": t["subtitle"], "meta": f"{len(flat_lessons(t))} lessons",
               "open": i == len(topics) - 1} for i, t in enumerate(topics)]
