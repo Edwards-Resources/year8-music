@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="robots" content="noindex, nofollow" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Bump It Up Wall: new class file</title>
+<script src="year.js"></script>
+<link rel="stylesheet" href="wall.css" />
+<style>
+  body { font-family: var(--body); color: var(--ink); background: var(--ground); max-width: 760px; margin: 2rem auto; padding: 0 1rem; line-height: 1.45; }
+  h1 { font-family: var(--display); font-weight: 800; background: var(--acc); color: #fff; padding: 1rem 1.25rem; border-radius: var(--r-lg); margin: 0 0 1rem; }
+  button { font-family: inherit; padding: 0.5rem 1rem; border-radius: var(--r-sm); border: 1px solid var(--line); background: var(--card); cursor: pointer; }
+  #btnCreate { background: var(--acc); border-color: var(--acc); color: #fff; font-weight: 700; }
+  label { display: block; font-weight: 600; margin-top: 1.25rem; }
+  .hint { font-weight: 400; color: var(--soft); font-size: 0.9em; margin-top: 0.15rem; }
+  input[type="text"], textarea { width: 100%; box-sizing: border-box; font-family: inherit; font-size: 14px; padding: 0.4rem; }
+  textarea { height: 180px; font-family: ui-monospace, monospace; font-size: 13px; }
+  button { margin-top: 1rem; }
+  #status { white-space: pre-wrap; background: var(--well); border: 1px solid var(--line); padding: 0.75rem; border-radius: var(--r-sm); min-height: 1.5em; margin-top: 1rem; }
+  #preview { margin-top: 1rem; }
+  #preview table { border-collapse: collapse; width: 100%; }
+  #preview th, #preview td { border: 1px solid var(--line); padding: 0.3rem 0.5rem; text-align: left; font-size: 0.9em; }
+</style>
+</head>
+<body>
+<h1>New class file</h1>
+<p>Makes one class file for the whole year. Paste in the class list and, if you have them, the first unit's words and goals. More units can be added later in the teacher window. The file is saved on this computer, wherever you choose. Nothing here is sent anywhere. <a href="teacher.html">Back to the teacher window</a></p>
+
+<label for="className">Class
+  <div class="hint">How you know the class, e.g. "8MUS1". Shown on your screen only, never on the board.</div>
+</label>
+<input type="text" id="className" />
+
+<label for="roster">Class list
+  <div class="hint">One student name per line.</div>
+</label>
+<textarea id="roster" placeholder="Ari Nguyen
+Jamie Cole"></textarea>
+
+<label for="unitName">First unit (optional)
+  <div class="hint">e.g. "Like a Version"</div>
+</label>
+<input type="text" id="unitName" />
+
+<label for="words">Its words (optional)
+  <div class="hint">One per line: <code>Word | what it means, in student language | listening example (optional)</code>.
+  Blank lines and lines starting with # are skipped.</div>
+</label>
+<textarea id="words" placeholder="Beat | The steady pulse you could tap your foot to.
+Tempo | How fast or slow the beat is going."></textarea>
+
+<label for="goals">Its goals (optional)
+  <div class="hint">One per line: <code>Goal | what it looks like when you can do it</code>.</div>
+</label>
+<textarea id="goals" placeholder="Keep time with the backing track | You stay with the click all the way through"></textarea>
+
+<button id="btnPreview">Preview</button>
+<button id="btnCreate">Create class file&hellip;</button>
+
+<div id="status">Paste in the class list, then Preview before creating the file.</div>
+<div id="preview"></div>
+
+<script type="module">
+  import { createClassFile, addStudent, addUnit, addItem, allIds } from "./src/core/classFile.js";
+  import { parseTermList, parseRoster } from "./src/core/importParsing.js";
+  import { uniqueId } from "./src/core/slug.js";
+  import { isFileSystemAccessSupported, createClassFileOnDisk, currentFileName } from "./src/io/persistence.js";
+
+  const $ = (id) => document.getElementById(id);
+  const statusEl = $("status");
+  const previewEl = $("preview");
+
+  if (!isFileSystemAccessSupported()) {
+    statusEl.textContent = "This browser can't save a class file. Open this page in Chrome or Edge.";
+  }
+
+  function buildClassFile() {
+    const className = $("className").value.trim();
+    let cf = createClassFile({ className });
+    for (const student of parseRoster($("roster").value)) cf = addStudent(cf, student);
+
+    const unitName = $("unitName").value.trim();
+    const words = $("words").value;
+    const goals = $("goals").value;
+    if (unitName || words.trim() || goals.trim()) {
+      const name = unitName || "Unit 1";
+      const unitId = uniqueId("unit", name, allIds(cf));
+      cf = addUnit(cf, { id: unitId, name });
+      for (const item of parseTermList(words, { prefix: "w", usedIds: allIds(cf) })) cf = addItem(cf, unitId, "words", item);
+      for (const item of parseTermList(goals, { prefix: "g", usedIds: allIds(cf) })) cf = addItem(cf, unitId, "goals", item);
+    }
+    return cf;
+  }
+
+  function el(tag, text) {
+    const node = document.createElement(tag);
+    if (text !== undefined) node.textContent = text;
+    return node;
+  }
+
+  function table(rows, head) {
+    const t = el("table");
+    const tr = el("tr");
+    for (const h of head) tr.appendChild(el("th", h));
+    const thead = el("thead");
+    thead.appendChild(tr);
+    t.appendChild(thead);
+    const tbody = el("tbody");
+    for (const row of rows) {
+      const r = el("tr");
+      for (const cell of row) r.appendChild(el("td", cell));
+      tbody.appendChild(r);
+    }
+    t.appendChild(tbody);
+    return t;
+  }
+
+  function renderPreview(cf) {
+    previewEl.replaceChildren();
+    const unit = cf.units[0];
+    const n = (count, one) => `${count} ${one}${count === 1 ? "" : "s"}`;
+    previewEl.appendChild(el("p", n(cf.students.length, "student") + (unit ? `, one unit: ${unit.name} (${n(unit.words.length, "word")}, ${n(unit.goals.length, "goal")}).` : ", no units yet.")));
+    if (unit?.words.length) previewEl.appendChild(table(unit.words.map((w) => [w.text, w.definition || "(no definition)"]), ["Word", "Meaning"]));
+    if (unit?.goals.length) previewEl.appendChild(table(unit.goals.map((g) => [g.text, g.definition || ""]), ["Goal", "What it looks like"]));
+    previewEl.appendChild(el("p", "Class list: " + (cf.students.map((s) => s.name).join(", ") || "(none)")));
+  }
+
+  $("btnPreview").addEventListener("click", () => {
+    renderPreview(buildClassFile());
+    statusEl.textContent = "Preview only. Nothing saved yet.";
+  });
+
+  $("btnCreate").addEventListener("click", async () => {
+    try {
+      const cf = buildClassFile();
+      if (cf.students.length === 0) {
+        statusEl.textContent = "Add at least one student before creating the file.";
+        return;
+      }
+      renderPreview(cf);
+      const fileName = (cf.className || "class").replace(/[^A-Za-z0-9 _-]+/g, "").trim() + " wall.json";
+      await createClassFileOnDisk(fileName, cf);
+      statusEl.textContent = `Created and saved ${currentFileName()}. Now open the teacher window and open this file to start marking.`;
+    } catch (err) {
+      if (err.name !== "AbortError") statusEl.textContent = `Error: ${err.message}`;
+    }
+  });
+</script>
+</body>
+</html>

@@ -1,0 +1,659 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="robots" content="noindex, nofollow" />
+<title>Bump It Up Wall: board</title>
+<script src="year.js"></script>
+<link rel="stylesheet" href="wall.css" />
+<style>
+  /* Dark board, strongly saturated tier colours. Spec §6: projectors wash out
+     pale colours, so nothing here relies on a light tint reading correctly, and
+     every colour is picked to still separate after a projector flattens it. */
+  :root {
+    --bg: #0c0d12;
+    --chip-bg: #f6f7fb;
+    --chip-ink: #14161f;
+    --tier-s: #f5b301;
+    --tier-s-ink: #1a1400;
+    --tier-a: #8b3ff0;
+    --tier-b: #0ea371;
+    --tier-c: #2563eb;
+    --tier-tray: #565d6d;
+  }
+
+  * { box-sizing: border-box; }
+
+  html, body {
+    height: 100%;
+    margin: 0;
+    background: var(--bg);
+    color: #fff;
+    font-family: var(--body);
+    overflow: hidden;
+  }
+  /* Display type for everything read as a title or a word on the wall. */
+  h1, .tier-label .letter, .term-chip .text, #definition .word { font-family: var(--display); }
+
+  body { display: flex; flex-direction: column; padding: 1.2vh 1vw; gap: 1vh; }
+
+  header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    padding: 0.9vh 1.1vw;
+    flex: 0 0 auto;
+    /* The shell's title card: the year accent, solid. */
+    background: var(--acc);
+    border-radius: 0.9vh;
+  }
+  header h1 { margin-right: auto; }
+  h1 { font-size: clamp(1.1rem, 2.6vh, 2rem); font-weight: 800; margin: 0; }
+  #setName { font-weight: 700; font-size: clamp(0.85rem, 2vh, 1.4rem); }
+  /* The unit's arc in one quiet figure: how much of the wall the class owns. */
+  #tally { font-size: clamp(0.85rem, 2vh, 1.4rem); font-weight: 700; opacity: 0.92; }
+  #tally strong { font-weight: 800; }
+
+  #board {
+    flex: 1 1 auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    gap: 0.9vh;
+    min-height: 0;
+    overflow: hidden;
+  }
+
+  /* Rows size to their contents rather than splitting the height evenly: at the
+     start of a unit every term is in the tray, and equal rows gave four empty
+     tiers the same space as the one row actually holding all thirteen chips,
+     which clipped half of them. --fit is the auto-shrink set after render. */
+  .tier-row {
+    display: flex;
+    align-items: stretch;
+    gap: 0.8vw;
+    /* Grow into spare height so the board always fills the screen, but never
+       shrink below the chips a row is actually holding — fitToScreen handles
+       the overflow case instead, by making the chips smaller. */
+    flex: 1 0 auto;
+    min-height: calc(clamp(5rem, 12.5vh, 11rem) * var(--fit, 1));
+  }
+
+  .tier-label {
+    flex: 0 0 clamp(8rem, 11vw, 15rem);
+    border-radius: 0.9vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 0.5vh 0.4vw;
+    color: #fff;
+  }
+  .tier-label .letter {
+    font-size: clamp(1.8rem, 6vh, 4.5rem);
+    font-weight: 900;
+    line-height: 0.95;
+  }
+  /* The label carries the success criterion (spec §3): the letter is the
+     game-like reading, the words stop anyone reading S–C as grades. */
+  .tier-label .name {
+    font-size: clamp(0.8rem, 2.1vh, 1.5rem);
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+  }
+  /* The criterion line answers "what does this level ask of me" from mid-room.
+     Sentence case against the uppercase name so it reads as a task, not a title. */
+  .tier-label .criterion {
+    font-size: clamp(0.65rem, 1.5vh, 1.05rem);
+    font-weight: 500;
+    line-height: 1.25;
+    margin-top: 0.4vh;
+    opacity: 0.85;
+  }
+  .tier-S .tier-label { background: var(--tier-s); color: var(--tier-s-ink); }
+  .tier-A .tier-label { background: var(--tier-a); }
+  .tier-B .tier-label { background: var(--tier-b); }
+  .tier-C .tier-label { background: var(--tier-c); }
+  .tier-tray .tier-label { background: var(--tier-tray); }
+  .tier-tray .tier-label .letter { font-size: clamp(1.2rem, 3.4vh, 2.4rem); }
+
+  /* Each row's well takes a faint wash of its own tier colour, so the ladder
+     reads as a ladder even before you can read the labels. Kept under 12% —
+     the projector flattens it further and the chips must stay the loud thing. */
+  .tier-S .tier-terms { background: color-mix(in srgb, var(--tier-s) 9%, #171a24); }
+  .tier-A .tier-terms { background: color-mix(in srgb, var(--tier-a) 10%, #171a24); }
+  .tier-B .tier-terms { background: color-mix(in srgb, var(--tier-b) 10%, #171a24); }
+  .tier-C .tier-terms { background: color-mix(in srgb, var(--tier-c) 10%, #171a24); }
+
+  /* Empty-state lines only where emptiness means something: an unclaimed top
+     tier is an invitation, an empty tray is the unit's finish line. An empty
+     middle tier is just Tuesday, so it stays silent. */
+  .row-hint {
+    align-self: center;
+    color: #4a5060;
+    font-size: clamp(0.85rem, 2.2vh, 1.5rem);
+    font-weight: 600;
+    padding: 0 1vw;
+  }
+
+  .tier-terms {
+    flex: 1 1 auto;
+    display: flex;
+    flex-wrap: wrap;
+    align-content: flex-start;
+    gap: 0.7vw 0.7vw;
+    padding: 0.6vh 0.6vw;
+    border-radius: 0.9vh;
+    background: #171a24;
+    /* Clipped at rest so an over-full row can't bleed into its neighbours, but
+       opened up while a promotion is in flight — otherwise the travelling chip
+       is masked by the row it is flying out of and the ritual is invisible. */
+    overflow: hidden;
+  }
+  #board.animating .tier-terms { overflow: visible; }
+
+  .term-chip {
+    background: var(--chip-bg);
+    color: var(--chip-ink);
+    border: none;
+    border-radius: 0.8vh;
+    padding: 0.7vh 0.9vw 0.6vh;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5vh;
+    cursor: pointer;
+    font: inherit;
+    text-align: left;
+    min-width: calc(clamp(5rem, 8vw, 11rem) * var(--fit, 1));
+  }
+  .term-chip .text {
+    font-size: calc(clamp(1rem, 3.1vh, 2.3rem) * var(--fit, 1));
+    font-weight: 700;
+    line-height: 1.05;
+  }
+
+  /* Progress belongs to the term, not the row (spec §6) — this is what lets the
+     room see which words are about to bump. */
+  .term-chip .progress { display: flex; flex-direction: column; gap: 0.35vh; }
+  .term-chip .bar {
+    height: clamp(5px, 0.9vh, 10px);
+    border-radius: 999px;
+    background: #d3d7e2;
+    overflow: hidden;
+  }
+  .term-chip .bar span { display: block; height: 100%; background: #14161f; border-radius: 999px; }
+  .term-chip .count {
+    font-size: clamp(0.7rem, 1.7vh, 1.15rem);
+    font-weight: 600;
+    color: #4a505f;
+  }
+  .term-chip.at-top .count { color: #8a6a00; }
+  /* Goals are phrases, not single words, so their chips wrap at a set width
+     and take a step down in size rather than running the full row. */
+  .kind-goals .term-chip { max-width: calc(clamp(12rem, 24vw, 30rem) * var(--fit, 1)); }
+  .kind-goals .term-chip .text { font-size: calc(clamp(0.95rem, 2.6vh, 1.9rem) * var(--fit, 1)); line-height: 1.12; }
+  #definition.kind-goals .word { font-size: clamp(2rem, 8vh, 6.5rem); max-width: 18ch; }
+
+  /* Anticipation state: two or fewer students from bumping. The ring takes the
+     colour of the tier the chip is about to reach, so the room learns the
+     colour ladder by watching words approach it. */
+  .term-chip.almost { box-shadow: 0 0 0 0.45vh var(--ring); }
+  .term-chip.almost .count { color: var(--chip-ink); font-weight: 800; }
+  @media (prefers-reduced-motion: no-preference) {
+    .term-chip.almost { animation: almost-pulse 2.6s ease-in-out infinite; }
+  }
+  @keyframes almost-pulse {
+    0%, 100% { box-shadow: 0 0 0 0.45vh var(--ring); }
+    50%      { box-shadow: 0 0 0.9vh 0.55vh var(--ring); }
+  }
+
+  /* Promotion: the classroom ritual. The chip travels from its old row (FLIP,
+     set in JS) and then flashes so the room's eye lands on the word that moved. */
+  /* Lifted above the neighbouring rows so a chip mid-flight, and the glow on a
+     chip that just landed, both draw over the rows rather than under them. */
+  .term-chip.promoted, .term-chip.flying { position: relative; z-index: 5; }
+  .term-chip.promoted { animation: promoted 2.4s ease-out; }
+  @keyframes promoted {
+    0%   { box-shadow: 0 0 0 0 rgba(245, 179, 1, 0); transform: scale(1); }
+    12%  { box-shadow: 0 0 0 0.9vh rgba(245, 179, 1, 0.95); transform: scale(1.12); }
+    45%  { box-shadow: 0 0 0 0.6vh rgba(245, 179, 1, 0.6); transform: scale(1.03); }
+    100% { box-shadow: 0 0 0 0 rgba(245, 179, 1, 0); transform: scale(1); }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .term-chip.promoted { animation: none; outline: 0.5vh solid var(--tier-s); }
+  }
+
+  /* Tap a term to teach it: definition full screen, readable from the back row. */
+  #definition {
+    position: fixed;
+    inset: 0;
+    background: #0c0d12;
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 3vh;
+    padding: 4vh 6vw;
+    text-align: center;
+    z-index: 10;
+  }
+  #definition[data-open="true"] { display: flex; }
+  #definition .word { font-size: clamp(2.5rem, 13vh, 10rem); font-weight: 900; line-height: 1; }
+  #definition .meaning { font-size: clamp(1.2rem, 5.5vh, 4rem); line-height: 1.35; max-width: 22ch; color: #e7eaf2; }
+  #definition .hint { font-size: clamp(0.8rem, 2vh, 1.3rem); color: #8b93a5; }
+
+  /* The teaching moment is the one time the whole room reads one thing, so it
+     carries the ladder: where the word sits now, and what bumps it. */
+  #definition .where {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.8vw;
+    font-size: clamp(0.95rem, 2.6vh, 1.8rem);
+    font-weight: 700;
+    padding: 0.8vh 1.4vw;
+    border-radius: 999px;
+    background: var(--where-bg, #171a24);
+    color: var(--where-ink, #fff);
+  }
+  #definition .next {
+    font-size: clamp(1rem, 3vh, 2.1rem);
+    line-height: 1.4;
+    max-width: 34ch;
+    color: #aeb4c2;
+  }
+  #definition .next strong { color: #fff; }
+
+  footer {
+    flex: 0 0 auto;
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    color: #6f7688;
+    font-size: clamp(0.7rem, 1.6vh, 1rem);
+    padding: 0 0.4vw;
+  }
+  #sound { color: #f5b301; cursor: pointer; }
+  #sound[hidden] { display: none; }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Bump It Up Wall</h1>
+  <div id="tally"></div>
+  <div id="setName"></div>
+</header>
+
+<div id="board"></div>
+
+<footer>
+  <div id="status">Waiting for the teacher window&hellip;</div>
+  <div id="sound" hidden>Click anywhere to turn on the promotion sound</div>
+</footer>
+
+<div id="definition" data-open="false">
+  <div class="word"></div>
+  <div class="meaning"></div>
+  <div class="where"></div>
+  <div class="next"></div>
+  <div class="hint">Tap anywhere to go back</div>
+</div>
+
+<script type="module">
+  import { deriveTermTier, studentsNeededForNextTier } from "./src/core/tierDerivation.js";
+  import { LADDERS } from "./src/core/masteryLevels.js";
+  import { connectBoardToTeacher } from "./src/io/sync.js";
+
+  // The board is sent one list of one unit (boardView in classFile.js): the
+  // items, the marks against them, and the students as bare ids. It never
+  // holds a name. The ladder's row names and criteria come from LADDERS, so
+  // words and goals each read in their own language.
+  const TIER_KEYS = ["S", "A", "B", "C", "tray"];
+  const TIER_RANK = Object.fromEntries(TIER_KEYS.map((k, i) => [k, i]));
+  let ladder = LADDERS.words;
+  const tiers = () => TIER_KEYS.map((key) => ({ key, ...ladder.tiers[key] }));
+
+  const boardEl = document.getElementById("board");
+  const statusEl = document.getElementById("status");
+  const setNameEl = document.getElementById("setName");
+  const soundEl = document.getElementById("sound");
+  const definitionEl = document.getElementById("definition");
+
+  if (!window.opener) {
+    statusEl.textContent = "No teacher window found. Open the board from the teacher window.";
+  }
+
+  // Tier each term sat at on the previous render, so a promotion is detectable
+  // from state alone — the board never receives a "this got promoted" message,
+  // it derives that the same way it derives everything else.
+  let previousTiers = new Map();
+  let isFirstRender = true;
+
+  // --- promotion sting -----------------------------------------------------
+  // Synthesised rather than shipped as an audio file: one less asset to carry
+  // into every site. A rising fifth into the octave, which suits a Music room.
+  let audioCtx = null;
+
+  function unlockAudio() {
+    if (!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+    if (audioCtx.state === "suspended") audioCtx.resume();
+    soundEl.hidden = true;
+  }
+
+  function playSting() {
+    if (!audioCtx || audioCtx.state !== "running") return;
+    const now = audioCtx.currentTime;
+    [523.25, 783.99, 1046.5].forEach((freq, i) => {
+      const osc = audioCtx.createOscillator();
+      const gain = audioCtx.createGain();
+      osc.type = "triangle";
+      osc.frequency.value = freq;
+      const start = now + i * 0.11;
+      gain.gain.setValueAtTime(0, start);
+      gain.gain.linearRampToValueAtTime(0.22, start + 0.02);
+      gain.gain.exponentialRampToValueAtTime(0.001, start + 0.7);
+      osc.connect(gain).connect(audioCtx.destination);
+      osc.start(start);
+      osc.stop(start + 0.75);
+    });
+  }
+
+  // Chrome will not let a window that has never been clicked make noise, and the
+  // board is opened by a click in the *teacher* window, which does not count.
+  document.addEventListener("click", unlockAudio, { once: true });
+  soundEl.hidden = false;
+
+  // --- rendering -----------------------------------------------------------
+  const TIER_COLOURS = {
+    S: { bg: "var(--tier-s)", ink: "var(--tier-s-ink)" },
+    A: { bg: "var(--tier-a)", ink: "#fff" },
+    B: { bg: "var(--tier-b)", ink: "#fff" },
+    C: { bg: "var(--tier-c)", ink: "#fff" },
+    tray: { bg: "var(--tier-tray)", ink: "#fff" },
+  };
+
+  // "What do I do with this word next", in the room's collective voice. The
+  // count is always class-wide (spec §3): the board talks about "us", never
+  // about any one student.
+  function nextBumpLine(needed) {
+    if (!needed) return ladder.top;
+    const who = needed.remaining === 1 ? "One more of us" : `${needed.remaining} more of us`;
+    return `Next bump: ${who} ${ladder.asks[needed.nextTier]}.`;
+  }
+
+  function showDefinition({ term, tier, needed }) {
+    definitionEl.querySelector(".word").textContent = term.text;
+    definitionEl.querySelector(".meaning").textContent = term.definition || "";
+
+    const whereEl = definitionEl.querySelector(".where");
+    const tierInfo = ladder.tiers[tier];
+    whereEl.textContent =
+      tier === "tray" ? "Not on the wall yet" : `Sitting at ${tier} · ${tierInfo.name}`;
+    whereEl.style.setProperty("--where-bg", TIER_COLOURS[tier].bg);
+    whereEl.style.setProperty("--where-ink", TIER_COLOURS[tier].ink);
+
+    definitionEl.querySelector(".next").innerHTML = nextBumpLine(needed);
+    definitionEl.dataset.open = "true";
+  }
+
+  definitionEl.addEventListener("click", () => {
+    definitionEl.dataset.open = "false";
+  });
+  document.addEventListener("keydown", (event) => {
+    if (event.key === "Escape") definitionEl.dataset.open = "false";
+  });
+
+  function buildChip(term, tier, needed) {
+    const chip = document.createElement("button");
+    chip.className = "term-chip" + (needed ? "" : " at-top");
+    chip.dataset.termId = term.id;
+
+    // Two or fewer to go: the chip wears the colour of the tier it is chasing.
+    if (needed && needed.remaining <= 2 && needed.have > 0) {
+      chip.classList.add("almost");
+      chip.style.setProperty("--ring", TIER_COLOURS[needed.nextTier].bg);
+    }
+
+    const tierInfo = ladder.tiers[tier];
+    chip.setAttribute(
+      "aria-label",
+      needed
+        ? `${term.text}: ${tierInfo.name}. ${needed.remaining} more student${needed.remaining === 1 ? "" : "s"} to reach ${needed.nextTier}.`
+        : `${term.text}: top of the wall.`
+    );
+
+    const text = document.createElement("div");
+    text.className = "text";
+    text.textContent = term.text;
+    chip.appendChild(text);
+
+    const progress = document.createElement("div");
+    progress.className = "progress";
+
+    const bar = document.createElement("div");
+    bar.className = "bar";
+    const fill = document.createElement("span");
+    const count = document.createElement("div");
+    count.className = "count";
+
+    if (needed) {
+      // The bar shows how much of the next tier's requirement is already banked;
+      // the words carry the count, since spec §6 wants students not percentages.
+      const wanted = needed.have + needed.remaining;
+      fill.style.width = wanted === 0 ? "100%" : `${Math.round((needed.have / wanted) * 100)}%`;
+      count.textContent = `${needed.remaining} more → ${needed.nextTier}`;
+    } else {
+      fill.style.width = "100%";
+      count.textContent = "top tier";
+    }
+
+    bar.appendChild(fill);
+    progress.appendChild(bar);
+    progress.appendChild(count);
+    chip.appendChild(progress);
+
+    chip.addEventListener("click", () => showDefinition({ term, tier, needed }));
+    return chip;
+  }
+
+  // Shrink everything a step at a time until the rows fit the screen. A board
+  // that scrolls is a board with terms nobody can see, and the term count and
+  // word lengths vary per unit, so this can't be a fixed size chosen up front.
+  function fitToScreen() {
+    let fit = 1;
+    boardEl.style.setProperty("--fit", fit);
+    for (let step = 0; step < 8 && boardEl.scrollHeight > boardEl.clientHeight; step++) {
+      fit -= 0.08;
+      boardEl.style.setProperty("--fit", fit.toFixed(2));
+    }
+  }
+
+  let currentView = null;
+
+  function render(view) {
+    const { students, mastery, settings, items: terms, kind, unitName } = view;
+    const threshold = settings.thresholdProportion;
+
+    // A different unit or list is a new wall, not a change to this one: nothing
+    // on it was promoted, so the next render must not play the sting.
+    const viewKey = `${view.unitId}|${kind}`;
+    if (currentView !== viewKey) {
+      previousTiers = new Map();
+      isFirstRender = true;
+      boardEl.innerHTML = "";
+      currentView = viewKey;
+    }
+    ladder = LADDERS[kind] ?? LADDERS.words;
+    document.body.classList.toggle("kind-goals", kind === "goals");
+    definitionEl.classList.toggle("kind-goals", kind === "goals");
+    const TIERS = tiers();
+
+    // FLIP step 1: where every chip currently sits, measured before the DOM is
+    // replaced, so a promoted chip can visibly travel from its old row.
+    const oldRects = new Map();
+    for (const el of boardEl.querySelectorAll(".term-chip")) {
+      oldRects.set(el.dataset.termId, el.getBoundingClientRect());
+    }
+
+    const byTier = new Map(TIERS.map((t) => [t.key, []]));
+    const currentTiers = new Map();
+    const promoted = new Set();
+
+    for (const term of terms) {
+      const { tier } = deriveTermTier(term.id, students, mastery, threshold);
+      const needed = studentsNeededForNextTier(term.id, students, mastery, threshold);
+      if (needed) {
+        // Recovered rather than returned by the core module, which deliberately
+        // reports only what is left to do.
+        const wanted = Math.ceil(threshold * students.length);
+        needed.have = Math.max(0, wanted - needed.remaining);
+      }
+      byTier.get(tier).push({ term, tier, needed });
+      currentTiers.set(term.id, tier);
+
+      const before = previousTiers.get(term.id);
+      if (!isFirstRender && before !== undefined && TIER_RANK[tier] < TIER_RANK[before]) {
+        promoted.add(term.id);
+      }
+    }
+
+    boardEl.innerHTML = "";
+    for (const tier of TIERS) {
+      const row = document.createElement("div");
+      row.className = `tier-row tier-${tier.key}`;
+
+      const label = document.createElement("div");
+      label.className = "tier-label";
+      const letter = document.createElement("div");
+      letter.className = "letter";
+      letter.textContent = tier.key === "tray" ? "Tray" : tier.key;
+      const name = document.createElement("div");
+      name.className = "name";
+      name.textContent = tier.name;
+      label.appendChild(letter);
+      label.appendChild(name);
+      if (tier.criterion) {
+        const criterion = document.createElement("div");
+        criterion.className = "criterion";
+        criterion.textContent = tier.criterion;
+        label.appendChild(criterion);
+      }
+      row.appendChild(label);
+
+      const termsEl = document.createElement("div");
+      termsEl.className = "tier-terms";
+      const entries = byTier
+        .get(tier.key)
+        .sort((a, b) => a.term.text.localeCompare(b.term.text));
+      for (const entry of entries) {
+        termsEl.appendChild(buildChip(entry.term, entry.tier, entry.needed));
+      }
+      if (entries.length === 0 && tier.emptyHint) {
+        const hint = document.createElement("div");
+        hint.className = "row-hint";
+        hint.textContent = tier.emptyHint;
+        termsEl.appendChild(hint);
+      }
+      row.appendChild(termsEl);
+      boardEl.appendChild(row);
+    }
+
+    const owned = byTier.get("S").length;
+    document.getElementById("tally").innerHTML = terms.length > 0 ? ladder.tally(owned, terms.length) : "";
+    if (terms.length === 0) {
+      const hint = document.createElement("div");
+      hint.className = "row-hint";
+      hint.textContent = unitName ? `Nothing on this wall yet.` : "No unit chosen yet.";
+      boardEl.querySelector(".tier-tray .tier-terms").replaceChildren(hint);
+    }
+
+    // Must happen before the FLIP measures anything: shrinking the chips moves
+    // them, and measuring first would fly every chip to a stale position.
+    fitToScreen();
+
+    // FLIP step 2: put each chip back where it was, then let it transition to
+    // where it now belongs.
+    const FLIGHT_MS = 900;
+    let anyFlying = false;
+
+    const flying = [];
+    const wantsMotion = !window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    for (const el of wantsMotion ? boardEl.querySelectorAll(".term-chip") : []) {
+      const old = oldRects.get(el.dataset.termId);
+      if (!old) continue;
+      const next = el.getBoundingClientRect();
+      const dx = old.left - next.left;
+      const dy = old.top - next.top;
+      if (Math.abs(dx) < 1 && Math.abs(dy) < 1) continue;
+      el.classList.add("flying");
+      el.style.transform = `translate(${dx}px, ${dy}px)`;
+      flying.push(el);
+    }
+
+    if (flying.length > 0) {
+      anyFlying = true;
+      // One forced reflow to commit the starting transforms, rather than waiting
+      // on requestAnimationFrame: rAF is throttled when the board window isn't
+      // actively rendering, which left chips parked at their start offset and
+      // then snapping into place with no visible travel at all.
+      void boardEl.offsetWidth;
+      for (const el of flying) {
+        el.style.transition = `transform ${FLIGHT_MS}ms cubic-bezier(0.22, 1, 0.36, 1)`;
+        el.style.transform = "";
+      }
+    }
+
+    if (anyFlying) {
+      boardEl.classList.add("animating");
+      setTimeout(() => {
+        boardEl.classList.remove("animating");
+        for (const el of boardEl.querySelectorAll(".flying")) {
+          el.classList.remove("flying");
+          // Force the end state rather than trusting the transition to have run.
+          // If it never fires — a throttled or occluded board window — the chip
+          // would otherwise sit at its start offset permanently, overlapping its
+          // neighbours, and the board is wrong until the next state change.
+          el.style.transition = "";
+          el.style.transform = "";
+        }
+      }, FLIGHT_MS + 100);
+    }
+
+    // The flash has to wait for the flight to finish: a CSS animation on
+    // `transform` outranks the inline transform the FLIP is using, so applying
+    // both at once cancels the travel and the chip just pulses in place.
+    if (promoted.size > 0) {
+      const flash = () => {
+        for (const termId of promoted) {
+          const el = boardEl.querySelector(`.term-chip[data-term-id="${termId}"]`);
+          if (el) el.classList.add("promoted");
+        }
+        playSting();
+      };
+      if (anyFlying) setTimeout(flash, FLIGHT_MS);
+      else flash();
+    }
+
+    previousTiers = currentTiers;
+    isFirstRender = false;
+
+    setNameEl.textContent = unitName ? `${unitName} \u00b7 ${kind === "goals" ? "Goals" : "Words"}` : "";
+    statusEl.textContent = `Last synced ${new Date().toLocaleTimeString()}`;
+  }
+
+  // Plugging into the projector changes the resolution mid-lesson, so the fit
+  // has to be recomputed rather than being a one-shot on first render.
+  let resizeTimer = null;
+  window.addEventListener("resize", () => {
+    clearTimeout(resizeTimer);
+    resizeTimer = setTimeout(fitToScreen, 150);
+  });
+
+  connectBoardToTeacher(render);
+</script>
+</body>
+</html>

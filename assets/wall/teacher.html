@@ -1,0 +1,536 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="robots" content="noindex, nofollow" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Bump It Up Wall: teacher</title>
+<script src="year.js"></script>
+<link rel="stylesheet" href="wall.css" />
+<style>
+  body { font-family: var(--body); color: var(--ink); margin: 0 0 2rem; padding: 0; background: var(--ground); line-height: 1.45; }
+  button, input { font-family: inherit; }
+  /* The shell's title card: one solid block of the year accent. */
+  header { padding: 1rem 1rem 0; }
+  .header-inner { display: flex; align-items: center; gap: 0.9rem; flex-wrap: wrap;
+                  max-width: 900px; margin: 0 auto; padding: 1rem 1.25rem;
+                  background: var(--acc); color: #fff; border-radius: var(--r-lg); }
+  .header-text { flex: 1 1 auto; min-width: 12rem; }
+  h1 { font-family: var(--display); font-weight: 800; font-size: 1.5rem; margin: 0; line-height: 1.1; }
+  .kicker { font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.08em; font-weight: 700; opacity: 0.85; }
+  #fileStatus { font-size: 0.9rem; opacity: 0.9; }
+  main { max-width: 900px; margin: 1rem auto 0; padding: 0 1rem; }
+  /* Every section a white card, as on the course pages. */
+  main > section { margin-top: 1rem; background: var(--card); border: 1px solid var(--line); border-radius: var(--r-md); padding: 1rem 1.25rem; }
+  main > section.toolbar { background: none; border: none; padding: 0; }
+  h2 { font-family: var(--display); font-weight: 700; }
+  main button { padding: 0.5rem 0.9rem; border-radius: var(--r-sm); border: 1px solid var(--line); background: var(--card); color: var(--ink); cursor: pointer; font-size: 0.95rem; }
+  main button:hover:not(:disabled) { border-color: var(--acc); }
+  main button:disabled { opacity: 0.5; cursor: default; }
+  .toolbar #btnOpen { background: var(--acc); border-color: var(--acc); color: #fff; font-weight: 700; }
+  .term-list { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+  main .term-chip { display: inline-flex; align-items: center; gap: 0.45rem; padding: 0.4rem 0.8rem; }
+  main .term-chip.selected { background: var(--acc); color: #fff; border-color: var(--acc); }
+  .term-chip:focus-visible, .student-chip:focus-visible, button:focus-visible {
+    outline: 3px solid var(--acc); outline-offset: 2px;
+  }
+  /* Same colours as the board, so the teacher view teaches the same ladder.
+     This is also where a stalled term shows itself without clicking anything. */
+  .tier-badge { display: inline-flex; align-items: center; justify-content: center; min-width: 1.35em; height: 1.35em; border-radius: 4px; font-size: 0.75rem; font-weight: 800; color: #fff; }
+  .tier-badge.tier-S { background: #f5b301; color: #1a1400; }
+  .tier-badge.tier-A { background: #8b3ff0; }
+  .tier-badge.tier-B { background: #0ea371; }
+  .tier-badge.tier-C { background: #2563eb; }
+  .tier-badge.tier-tray { background: #565d6d; }
+  #definition { margin-top: 0.5rem; color: var(--soft); font-size: 0.95rem; }
+  #tierLine { margin-top: 0.3rem; font-weight: 700; }
+  .bulk-row { display: flex; gap: 0.5rem; flex-wrap: wrap; margin-top: 0.5rem; }
+  .student-grid { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.75rem; }
+  .student-chip { padding: 0.6rem 0.9rem; border: 1px solid var(--line); border-radius: var(--r-sm); cursor: pointer; min-width: 8em; text-align: center; user-select: none; }
+  .student-chip .level { display: block; font-size: 0.8rem; color: var(--soft); }
+  .lvl-not_introduced { background: #fff; }
+  .lvl-met_it { background: #fde68a; }
+  .lvl-hear_it { background: #93c5fd; }
+  .lvl-explain_it { background: #86efac; }
+  .lvl-own_it { background: #f9a8d4; }
+  #progress { margin-top: 0.75rem; font-size: 1.05rem; }
+  #manage { margin-top: 1.5rem; border-top: 1px solid var(--line); padding-top: 0.75rem; }
+  #manage summary { cursor: pointer; font-weight: 700; color: var(--soft); }
+  #manage h3 { font-size: 0.95rem; margin: 1rem 0 0.3rem; }
+  .manage-add { display: flex; gap: 0.5rem; margin-top: 0.4rem; }
+  .manage-add input { flex: 1; font-family: inherit; font-size: 0.95rem; padding: 0.4rem; }
+  .manage-list { list-style: none; margin: 0.5rem 0 0; padding: 0; }
+  .manage-list li { display: flex; justify-content: space-between; align-items: center; gap: 0.5rem; padding: 0.25rem 0; border-bottom: 1px solid #f0f0f0; font-size: 0.95rem; }
+  .manage-list .btn-remove { padding: 0.15rem 0.6rem; font-size: 0.85rem; color: #a00; background: #fff; border: 1px solid #ccc; border-radius: 4px; cursor: pointer; }
+  .manage-list .btn-remove:hover { background: #fee; border-color: #a00; }
+  .manage-hint { color: var(--soft); font-size: 0.85rem; margin: 0.2rem 0 0; }
+  .toolbar { display: flex; gap: 0.5rem; align-items: center; flex-wrap: wrap; }
+  .toolbar .setup-link { margin-left: auto; font-size: 0.9rem; color: var(--soft); }
+  #status { margin-top: 1rem; white-space: pre-wrap; background: var(--well); border: 1px solid var(--line); padding: 0.6rem 0.8rem; border-radius: var(--r-sm); font-size: 0.85rem; color: var(--soft); }
+  #status:empty { display: none; }
+  /* Unit picker and the words/goals switch: the two choices that decide what
+     the board shows, so they sit on their own card above everything else. */
+  #unitBar { display: flex; flex-wrap: wrap; align-items: center; gap: 0.75rem; }
+  #unitBar label { font-weight: 700; }
+  #unitSelect { font: inherit; font-size: 1rem; padding: 0.45rem 0.6rem; border-radius: var(--r-sm); border: 1px solid var(--line); background: var(--card); min-width: 14rem; }
+  .switch { display: inline-flex; border: 1px solid var(--line); border-radius: 999px; overflow: hidden; margin-left: auto; }
+  main .switch button { border: none; border-radius: 0; padding: 0.45rem 1.1rem; font-weight: 700; }
+  main .switch button[aria-pressed="true"] { background: var(--acc); color: #fff; }
+  .empty { color: var(--soft); font-style: italic; margin: 0.25rem 0 0; }
+  .lede { color: var(--soft); font-size: 0.85rem; margin: 0.2rem 0 0; }
+  h2.small { font-size: 1rem; margin: 0 0 0.3rem; }
+  h2.small.gap { margin-top: 1rem; }
+</style>
+</head>
+<body>
+<header>
+  <div class="header-inner">
+    <div class="header-text">
+      <div class="kicker" id="classLabel">Teacher window</div>
+      <h1>Bump It Up Wall</h1>
+    </div>
+    <div id="fileStatus">No class file open.</div>
+  </div>
+</header>
+
+<main>
+<section class="toolbar">
+  <button id="btnOpen">Open class file&hellip;</button>
+  <button id="btnOpenBoard" disabled>Open board window</button>
+  <button id="btnUndo" disabled>Undo</button>
+  <a class="setup-link" href="setup.html">New class file</a>
+</section>
+
+<section id="unitBar" hidden>
+  <label for="unitSelect">Unit</label>
+  <select id="unitSelect"></select>
+  <div class="switch" role="group" aria-label="What the board shows">
+    <button type="button" data-kind="words" aria-pressed="true">Words</button>
+    <button type="button" data-kind="goals" aria-pressed="false">Goals</button>
+  </div>
+</section>
+
+<section id="termSection" hidden>
+  <h2 class="small" id="itemHeading">Words</h2>
+  <div class="term-list" id="termList"></div>
+  <p class="empty" id="emptyList" hidden></p>
+  <div id="definition"></div>
+  <div id="tierLine"></div>
+
+  <div class="bulk-row" id="bulkRow"></div>
+
+  <h2 class="small gap">Class</h2>
+  <p class="lede">Tap a student to move them up one level. Shift-tap to step back.</p>
+  <div class="student-grid" id="studentGrid"></div>
+  <div id="progress"></div>
+
+  <details id="manage">
+    <summary>Manage students, units, words and goals</summary>
+
+    <h3 id="manageItemsHeading">This unit's words</h3>
+    <p class="manage-hint" id="manageItemsHint"></p>
+    <div class="manage-add">
+      <input type="text" id="newItemLine" />
+      <button id="btnAddItem">Add</button>
+    </div>
+    <ul class="manage-list" id="manageItems"></ul>
+
+    <h3>Units</h3>
+    <p class="manage-hint">This site's units come with their words and goals already written. Loading them again picks up any changes and keeps every mark.</p>
+    <div class="manage-add">
+      <button id="btnSiteUnits">Add this site's units</button>
+    </div>
+    <p class="manage-hint">Removing a unit deletes its words, its goals and every mark against them. Undo brings it back.</p>
+    <div class="manage-add">
+      <input type="text" id="newUnitName" placeholder="Unit name, e.g. Like a Version" />
+      <button id="btnAddUnit">Add unit</button>
+    </div>
+    <ul class="manage-list" id="manageUnits"></ul>
+
+    <h3>Students</h3>
+    <p class="manage-hint">Removing a student deletes their marks and recalculates every tier. Undo brings them back.</p>
+    <div class="manage-add">
+      <input type="text" id="newStudentName" placeholder="Student name" />
+      <button id="btnAddStudent">Add student</button>
+    </div>
+    <ul class="manage-list" id="manageStudents"></ul>
+  </details>
+</section>
+
+<div id="status"></div>
+</main>
+
+<script type="module">
+  import {
+    setMastery, addStudent, removeStudent, addUnit, removeUnit, addItem, removeItem,
+    findUnit, itemsOf, allIds, boardView, mergeSiteUnits,
+  } from "./src/core/classFile.js";
+  import { uniqueId } from "./src/core/slug.js";
+  import { parseTermList } from "./src/core/importParsing.js";
+  import { LEVELS, LADDERS } from "./src/core/masteryLevels.js";
+  import { deriveTermTier, studentsNeededForNextTier } from "./src/core/tierDerivation.js";
+  import {
+    isFileSystemAccessSupported,
+    openClassFile,
+    scheduleAutosave,
+    flushPendingSave,
+    hasOpenFile,
+    currentFileName,
+    onSaveError,
+  } from "./src/io/persistence.js";
+  import { openBoardWindow, connectTeacherToBoard } from "./src/io/sync.js";
+
+  const ITEM_PREFIX = { words: "w", goals: "g" };
+  const ADD_HINT = {
+    words: { hint: "One word per line: <code>Word | what it means, in student language | listening example (optional)</code>", placeholder: "Syncopation | Accents that land off the main beat" },
+    goals: { hint: "One goal per line: <code>Goal | what it looks like when you can do it</code>", placeholder: "Keep time with the backing track | You stay with the click all the way through" },
+  };
+
+  let classFile = null;
+  let unitId = null;
+  let kind = "words";
+  let selectedItemId = null;
+  let boardChannel = null;
+  const history = [];
+  const MAX_HISTORY = 50;
+
+  const $ = (id) => document.getElementById(id);
+  const statusEl = $("status");
+  const btnOpenBoard = $("btnOpenBoard");
+  const btnUndo = $("btnUndo");
+  const unitSelectEl = $("unitSelect");
+
+  onSaveError((err) => {
+    statusEl.textContent = `Not saving to disk: ${err.message} Your marks are still held in this window.`;
+  });
+
+  if (!isFileSystemAccessSupported()) {
+    statusEl.textContent = "This browser can't save to a class file. Open this page in Chrome or Edge.";
+  }
+
+  // The last unit and list each class was on, so reopening the file lands
+  // where the last lesson left off. A convenience only: losing it costs a click.
+  function viewKey() { return `bumpItUpWall:view:${classFile.id}`; }
+  function saveView() {
+    try { localStorage.setItem(viewKey(), JSON.stringify({ unitId, kind })); } catch { /* fine */ }
+  }
+  function loadView() {
+    try { return JSON.parse(localStorage.getItem(viewKey()) || "null"); } catch { return null; }
+  }
+
+  function ladder() { return LADDERS[kind]; }
+  function items() { return itemsOf(classFile, unitId, kind); }
+  function selectedItem() { return items().find((i) => i.id === selectedItemId) ?? null; }
+
+  function sendToBoard() {
+    if (classFile) boardChannel?.send(boardView(classFile, unitId, kind));
+  }
+
+  function pushHistory() {
+    history.push(classFile);
+    if (history.length > MAX_HISTORY) history.shift();
+    btnUndo.disabled = false;
+  }
+
+  function commit(next) {
+    classFile = next;
+    if (!findUnit(classFile, unitId)) unitId = classFile.units.at(-1)?.id ?? null;
+    if (!selectedItem()) selectedItemId = items()[0]?.id ?? null;
+    scheduleAutosave(classFile);
+    sendToBoard();
+    render();
+  }
+
+  function choose(nextUnitId, nextKind) {
+    unitId = nextUnitId;
+    kind = nextKind;
+    selectedItemId = items()[0]?.id ?? null;
+    saveView();
+    sendToBoard();
+    render();
+  }
+
+  function render() {
+    $("fileStatus").textContent = hasOpenFile() ? `Editing ${currentFileName()}` : "No class file open.";
+    $("classLabel").textContent = classFile?.className ? `Teacher window: ${classFile.className}` : "Teacher window";
+    $("unitBar").hidden = !classFile;
+    $("termSection").hidden = !classFile;
+    btnOpenBoard.disabled = !classFile;
+    if (!classFile) return;
+
+    unitSelectEl.innerHTML = "";
+    for (const unit of classFile.units) {
+      const opt = document.createElement("option");
+      opt.value = unit.id;
+      opt.textContent = unit.name;
+      opt.selected = unit.id === unitId;
+      unitSelectEl.appendChild(opt);
+    }
+    if (classFile.units.length === 0) {
+      const opt = document.createElement("option");
+      opt.textContent = "No units yet";
+      unitSelectEl.appendChild(opt);
+    }
+    unitSelectEl.disabled = classFile.units.length === 0;
+    for (const btn of document.querySelectorAll(".switch button")) {
+      btn.setAttribute("aria-pressed", String(btn.dataset.kind === kind));
+    }
+
+    const L = ladder();
+    const { thresholdProportion } = classFile.settings;
+    $("itemHeading").textContent = kind === "words" ? "Words" : "Goals";
+
+    const list = items();
+    const listEl = $("termList");
+    listEl.innerHTML = "";
+    for (const item of list) {
+      const chip = document.createElement("button");
+      chip.className = "term-chip" + (item.id === selectedItemId ? " selected" : "");
+      const { tier } = deriveTermTier(item.id, classFile.students, classFile.mastery, thresholdProportion);
+      const badge = document.createElement("span");
+      badge.className = `tier-badge tier-${tier}`;
+      badge.textContent = tier === "tray" ? "-" : tier;
+      chip.append(badge, document.createTextNode(item.text));
+      chip.addEventListener("click", () => { selectedItemId = item.id; render(); });
+      listEl.appendChild(chip);
+    }
+    const emptyEl = $("emptyList");
+    emptyEl.hidden = list.length > 0;
+    emptyEl.textContent = !unitId
+      ? "No units yet. Add this site's units under Manage below."
+      : `No ${kind} in this unit yet. Add them under Manage below.`;
+
+    renderManage();
+
+    const item = selectedItem();
+    if (!item) {
+      for (const id of ["definition", "tierLine", "progress"]) $(id).textContent = "";
+      $("bulkRow").innerHTML = "";
+      $("studentGrid").innerHTML = "";
+      return;
+    }
+
+    $("definition").textContent = item.definition || "";
+    const { tier } = deriveTermTier(item.id, classFile.students, classFile.mastery, thresholdProportion);
+    $("tierLine").textContent = `On the wall at: ${tier === "tray" ? "the tray" : tier}, ${L.tiers[tier].name.toLowerCase()}`;
+
+    const bulkEl = $("bulkRow");
+    bulkEl.innerHTML = "";
+    for (const level of LEVELS.slice(1)) {
+      const btn = document.createElement("button");
+      btn.textContent = `Whole class \u2192 ${L.levels[level]}`;
+      btn.addEventListener("click", () => {
+        pushHistory();
+        let next = classFile;
+        for (const student of classFile.students) next = setMastery(next, student.id, item.id, level);
+        commit(next);
+      });
+      bulkEl.appendChild(btn);
+    }
+
+    const gridEl = $("studentGrid");
+    gridEl.innerHTML = "";
+    for (const student of classFile.students) {
+      const level = classFile.mastery[student.id]?.[item.id] ?? "not_introduced";
+      const chip = document.createElement("div");
+      chip.className = `student-chip lvl-${level}`;
+      const levelEl = document.createElement("span");
+      levelEl.className = "level";
+      levelEl.textContent = L.levels[level];
+      chip.append(document.createTextNode(student.name), levelEl);
+      chip.addEventListener("click", (event) => {
+        pushHistory();
+        const idx = LEVELS.indexOf(level);
+        const nextLevel = event.shiftKey ? LEVELS[Math.max(idx - 1, 0)] : LEVELS[Math.min(idx + 1, LEVELS.length - 1)];
+        commit(setMastery(classFile, student.id, item.id, nextLevel));
+      });
+      gridEl.appendChild(chip);
+    }
+
+    const needed = studentsNeededForNextTier(item.id, classFile.students, classFile.mastery, thresholdProportion);
+    $("progress").textContent = needed
+      ? `${needed.remaining} more student${needed.remaining === 1 ? "" : "s"} needed to reach ${needed.nextTier}, ${L.tiers[needed.nextTier].name.toLowerCase()}`
+      : "Already at the top of the wall.";
+  }
+
+  // The manage lists re-render on every commit, but the add inputs live in
+  // static markup so typing survives a re-render.
+  function renderManage() {
+    const kindWord = kind === "words" ? "words" : "goals";
+    $("manageItemsHeading").textContent = `This unit's ${kindWord}`;
+    $("manageItemsHint").innerHTML = ADD_HINT[kind].hint;
+    $("newItemLine").placeholder = ADD_HINT[kind].placeholder;
+    $("newItemLine").disabled = !unitId;
+    $("btnAddItem").disabled = !unitId;
+
+    const itemsEl = $("manageItems");
+    itemsEl.innerHTML = "";
+    for (const item of items()) {
+      itemsEl.appendChild(manageRow(item.text, () => {
+        if (!confirm(`Remove "${item.text}" and every student's marks for it? Undo can bring it back.`)) return;
+        pushHistory();
+        commit(removeItem(classFile, item.id));
+        statusEl.textContent = `Removed "${item.text}".`;
+      }));
+    }
+
+    const unitsEl = $("manageUnits");
+    unitsEl.innerHTML = "";
+    for (const unit of classFile.units) {
+      unitsEl.appendChild(manageRow(`${unit.name} (${unit.words.length} word${unit.words.length === 1 ? "" : "s"}, ${unit.goals.length} goal${unit.goals.length === 1 ? "" : "s"})`, () => {
+        if (!confirm(`Remove the unit "${unit.name}", its words and goals, and every mark against them? Undo can bring it back.`)) return;
+        pushHistory();
+        commit(removeUnit(classFile, unit.id));
+        statusEl.textContent = `Removed the unit "${unit.name}".`;
+      }));
+    }
+
+    const studentsEl = $("manageStudents");
+    studentsEl.innerHTML = "";
+    for (const student of classFile.students) {
+      studentsEl.appendChild(manageRow(student.name, () => {
+        if (!confirm(`Remove ${student.name} and all their marks? Tiers will recalculate. Undo can bring them back.`)) return;
+        pushHistory();
+        commit(removeStudent(classFile, student.id));
+        statusEl.textContent = `Removed ${student.name}.`;
+      }));
+    }
+  }
+
+  function manageRow(label, onRemove) {
+    const li = document.createElement("li");
+    const span = document.createElement("span");
+    span.textContent = label;
+    const btn = document.createElement("button");
+    btn.className = "btn-remove";
+    btn.textContent = "Remove";
+    btn.addEventListener("click", onRemove);
+    li.append(span, btn);
+    return li;
+  }
+
+  function handleAddStudent() {
+    const name = $("newStudentName").value.trim();
+    if (!name) return;
+    pushHistory();
+    commit(addStudent(classFile, { id: uniqueId("stu", name, allIds(classFile)), name }));
+    $("newStudentName").value = "";
+    statusEl.textContent = `Added ${name}. They start at the bottom of every list, so tiers may drop until they catch up.`;
+  }
+
+  function handleAddItem() {
+    const line = $("newItemLine").value.trim();
+    if (!line || !unitId) return;
+    const [item] = parseTermList(line, { prefix: ITEM_PREFIX[kind], usedIds: allIds(classFile) });
+    if (!item) return;
+    pushHistory();
+    const next = addItem(classFile, unitId, kind, item);
+    selectedItemId ??= item.id;
+    commit(next);
+    $("newItemLine").value = "";
+    statusEl.textContent = `Added "${item.text}". It starts in the tray until enough of the class has a go at it.`;
+  }
+
+  function handleAddUnit() {
+    const name = $("newUnitName").value.trim();
+    if (!name) return;
+    pushHistory();
+    const id = uniqueId("unit", name, allIds(classFile));
+    const next = addUnit(classFile, { id, name });
+    unitId = id;
+    selectedItemId = null;
+    commit(next);
+    saveView();
+    $("newUnitName").value = "";
+    statusEl.textContent = `Added the unit "${name}". Add its words and goals above.`;
+  }
+
+  // The site's own unit lists, built from the course data into units.json
+  // beside this page. Ids are stable, so loading again never doubles up.
+  async function handleSiteUnits() {
+    let data;
+    try {
+      const res = await fetch("units.json", { cache: "no-store" });
+      if (!res.ok) throw new Error(String(res.status));
+      data = await res.json();
+    } catch {
+      statusEl.textContent = "Couldn't load this site's units. Open the wall from the course site, not a saved copy of the page.";
+      return;
+    }
+    if (!data.units?.length) {
+      statusEl.textContent = "This site has no words or goals written yet.";
+      return;
+    }
+    const { classFile: next, counts } = mergeSiteUnits(classFile, data.units);
+    if (next === classFile) {
+      statusEl.textContent = "Already up to date with this site's units.";
+      return;
+    }
+    pushHistory();
+    const firstNew = !unitId;
+    commit(next);
+    if (firstNew) saveView();
+    const n = (k, one, many) => (counts[k] ? `${counts[k]} ${counts[k] === 1 ? one : many}` : "");
+    const added = [n("units", "unit", "units"), n("words", "word", "words"), n("goals", "goal", "goals")].filter(Boolean);
+    const parts = [];
+    if (added.length) parts.push(`Added ${added.length > 1 ? added.slice(0, -1).join(", ") + " and " + added.at(-1) : added[0]}.`);
+    if (counts.updated) parts.push(`Updated the wording of ${n("updated", "item", "items")}.`);
+    statusEl.textContent = parts.join(" ");
+  }
+
+  const onEnter = (id, fn) => $(id).addEventListener("keydown", (e) => { if (e.key === "Enter") fn(); });
+  $("btnAddStudent").addEventListener("click", handleAddStudent);
+  onEnter("newStudentName", handleAddStudent);
+  $("btnAddItem").addEventListener("click", handleAddItem);
+  onEnter("newItemLine", handleAddItem);
+  $("btnAddUnit").addEventListener("click", handleAddUnit);
+  $("btnSiteUnits").addEventListener("click", handleSiteUnits);
+  onEnter("newUnitName", handleAddUnit);
+
+  unitSelectEl.addEventListener("change", () => choose(unitSelectEl.value, kind));
+  for (const btn of document.querySelectorAll(".switch button")) {
+    btn.addEventListener("click", () => choose(unitId, btn.dataset.kind));
+  }
+
+  $("btnOpen").addEventListener("click", async () => {
+    try {
+      classFile = await openClassFile();
+      const view = loadView();
+      const remembered = view && findUnit(classFile, view.unitId);
+      unitId = remembered ? view.unitId : classFile.units.at(-1)?.id ?? null;
+      kind = remembered && LADDERS[view.kind] ? view.kind : "words";
+      selectedItemId = items()[0]?.id ?? null;
+      history.length = 0;
+      btnUndo.disabled = true;
+      statusEl.textContent = `Opened ${currentFileName()}.`;
+      sendToBoard();
+      render();
+    } catch (err) {
+      if (err.name !== "AbortError") statusEl.textContent = `Error: ${err.message}`;
+    }
+  });
+
+  btnOpenBoard.addEventListener("click", () => {
+    const boardWindowRef = openBoardWindow("board.html");
+    boardChannel = connectTeacherToBoard(boardWindowRef, () => boardView(classFile, unitId, kind));
+    statusEl.textContent = "Board window opened. Drag it onto the classroom screen.";
+  });
+
+  btnUndo.addEventListener("click", () => {
+    if (history.length === 0) return;
+    classFile = history.pop();
+    btnUndo.disabled = history.length === 0;
+    if (!findUnit(classFile, unitId)) unitId = classFile.units.at(-1)?.id ?? null;
+    if (!selectedItem()) selectedItemId = items()[0]?.id ?? null;
+    scheduleAutosave(classFile);
+    sendToBoard();
+    render();
+    statusEl.textContent = "Undid the last change.";
+  });
+
+  window.addEventListener("beforeunload", () => {
+    if (classFile) flushPendingSave(classFile);
+  });
+</script>
+</body>
+</html>
