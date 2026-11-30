@@ -24,6 +24,178 @@
     "when": "Due Week 8",
     "detail": "A performance for your teacher: a right hand melody, a left hand accompaniment, both hands together, a C major scale, and a short piece you choose yourself."
   },
+  "wall": {
+    "draft": true,
+    "words": [
+      {
+        "element": "Duration",
+        "text": "Beat",
+        "definition": "The steady pulse of the music."
+      },
+      {
+        "element": "Duration",
+        "text": "Rhythm",
+        "definition": "The pattern of long and short sounds and silences."
+      },
+      {
+        "element": "Duration",
+        "text": "Crotchet",
+        "definition": "One beat."
+      },
+      {
+        "element": "Duration",
+        "text": "Quaver",
+        "definition": "Half a beat."
+      },
+      {
+        "element": "Duration",
+        "text": "Minim",
+        "definition": "Two beats."
+      },
+      {
+        "element": "Duration",
+        "text": "Semibreve",
+        "definition": "Four beats."
+      },
+      {
+        "element": "Duration",
+        "text": "Rest",
+        "definition": "Silence in music."
+      },
+      {
+        "element": "Duration",
+        "text": "Time signature",
+        "definition": "Tells how many beats per bar and what type of beat."
+      },
+      {
+        "element": "Pitch",
+        "text": "Pitch",
+        "definition": "The highness or lowness of a sound."
+      },
+      {
+        "element": "Pitch",
+        "text": "Step",
+        "definition": "Movement to the next note in the scale."
+      },
+      {
+        "element": "Pitch",
+        "text": "Leap",
+        "definition": "Movement skipping notes in between."
+      },
+      {
+        "element": "Pitch",
+        "text": "Repeat",
+        "definition": "Same pitch repeated."
+      },
+      {
+        "element": "Pitch",
+        "text": "Contour",
+        "definition": "The shape of a melody (ascending, descending, repeating)."
+      },
+      {
+        "element": "Pitch",
+        "text": "Melody",
+        "definition": "A sequence of pitches forming a tune."
+      },
+      {
+        "element": "Pitch",
+        "text": "Scale",
+        "definition": "A sequence of notes in order of pitch (e.g. C major scale)."
+      },
+      {
+        "element": "Pitch",
+        "text": "Pentatonic",
+        "definition": "A five-note scale; the black keys of the keyboard form one."
+      },
+      {
+        "element": "Texture",
+        "text": "Accompaniment",
+        "definition": "Supporting part (e.g. chords, drones, LH patterns)."
+      },
+      {
+        "element": "Dynamics and expression",
+        "text": "Dynamics",
+        "definition": "Louds and softs in music (piano, forte, crescendo, diminuendo)."
+      },
+      {
+        "element": "Dynamics and expression",
+        "text": "Expression",
+        "definition": "The detail that shapes style and mood."
+      },
+      {
+        "element": "Reading music",
+        "text": "Staff/stave",
+        "definition": "The five lines used for writing music."
+      },
+      {
+        "element": "Reading music",
+        "text": "Treble clef",
+        "definition": "Symbol for higher notes on the staff."
+      },
+      {
+        "element": "Reading music",
+        "text": "Bass clef",
+        "definition": "Symbol for lower notes on the staff."
+      },
+      {
+        "element": "Reading music",
+        "text": "Middle C",
+        "definition": "Note at the centre of the keyboard and staff system."
+      },
+      {
+        "element": "Reading music",
+        "text": "Leger lines",
+        "definition": "Small lines used to extend the staff above or below."
+      },
+      {
+        "element": "Reading music",
+        "text": "Bar line",
+        "definition": "Divides the music into equal groups of beats."
+      },
+      {
+        "element": "Playing the keyboard",
+        "text": "Technique",
+        "definition": "Correct posture, hand position, fingering."
+      },
+      {
+        "element": "Playing the keyboard",
+        "text": "Improvise",
+        "definition": "To make up music in the moment, while playing."
+      }
+    ],
+    "goals": [
+      {
+        "id": "right-hand-melody",
+        "text": "I can play a right-hand melody with the right notes and rhythm.",
+        "detail": "Pitch and rhythm stay accurate from start to finish."
+      },
+      {
+        "id": "left-hand-part",
+        "text": "I can play a left-hand part under the melody.",
+        "detail": "A drone, simple chords or an ostinato, then both hands together."
+      },
+      {
+        "id": "c-major-scale",
+        "text": "I can play a C major scale.",
+        "detail": "One octave, hands separate, with the right fingering."
+      },
+      {
+        "id": "step-leap-repeat",
+        "text": "I can hear whether a melody steps, leaps or repeats.",
+        "detail": "You name the pitch movement by ear."
+      },
+      {
+        "id": "rhythm-dictation",
+        "text": "I can write down a short rhythm I hear.",
+        "detail": "Crotchets, quavers and rests, written correctly."
+      },
+      {
+        "id": "four-bar-rhythm",
+        "text": "I can write my own four-bar rhythm.",
+        "detail": "Using the note values from this unit, and you can play it."
+      }
+    ]
+  },
   "sections": [
     {
       "letter": "A",
