@@ -1,4 +1,4 @@
-/* Copied from music-shell cff34be41f, body f679321ab1. Do not edit here: edit Sites/music-shell and run sync.py. */
+/* Copied from music-shell c594b806ab, body d17441ef8b. Do not edit here: edit Sites/music-shell and run sync.py. */
 /* The shared shell for the music sites. Direction B, Stage Card (19 October 2026).
    Warm grey ground, every section a white card with an icon-and-word label pill,
    one solid year-accent card for the title. Bricolage Grotesque for display,
@@ -388,3 +388,20 @@ a.clip-name:hover { text-decoration: underline; }
   body { background: #fff; }
   .blk { break-inside: avoid; }
 }
+
+/* ------------------------------------------------- words and goals (wall) */
+/* The unit's words and goals for students: the same lists the class wall
+   tracks, without the class's progress. Words sit under their element, in
+   two columns of groups on a laptop; goals follow. One column on a phone. */
+.wg > .grp + * { margin-top: .25rem; }
+.wg > * + .grp { margin-top: 1.75rem; }
+.wg-groups { display: grid; gap: 1.25rem; }
+@media (min-width: 820px) { .wg-groups { display: block; columns: 2; column-gap: 2.25rem; } .wg-group { break-inside: avoid; margin-bottom: 1.25rem; } }
+.wg-el { font-family: var(--display); font-weight: 800; font-size: 1.125rem; line-height: 1.2; color: var(--acc); margin-bottom: .5rem; }
+.wg-list { list-style: none; padding: 0; display: grid; gap: .375rem; }
+@media (min-width: 820px) { .wg-goals { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: .75rem; } }
+.wg-item { background: var(--well); border-radius: .75rem; padding: .7rem 1rem; line-height: 1.4; }
+.wg-item dt, .wg-t { font-weight: 700; display: block; }
+.wg-item dd, .wg-detail { display: block; margin-top: .2rem; font-size: .9375rem; }
+.wg-hear { color: var(--soft); }
+.wg-goal { border-left: 4px solid var(--acc); }

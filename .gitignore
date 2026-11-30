@@ -9,3 +9,7 @@
 # which takes precedence over this one anyway; the copy here points at a session
 # scratchpad path that stops existing when the session ends.
 .claude/
+
+# Bump It Up Wall class files hold real student names. Never commit one.
+# (assets/wall/units.json is built from course data and is fine.)
+*wall.json

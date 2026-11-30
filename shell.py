@@ -1,4 +1,4 @@
-# Copied from music-shell cff34be41f, body c54cb2fdec. Do not edit here: edit Sites/music-shell and run sync.py.
+# Copied from music-shell c594b806ab, body 8d68eda29b. Do not edit here: edit Sites/music-shell and run sync.py.
 """The shared page shell for the music sites (Years 8, 9, 10 and 11).
 
 One look, one accent per year group: direction B, Stage Card, chosen 19 October
@@ -18,7 +18,8 @@ What lives here:
 - the components     steps, listen, cues, learn, compare, form, book, task,
                      worked, check, reveal, rubric, help, further, exit_ticket,
                      keep
-- hub pieces         schedule, assessment, upto, card_grid, fold
+- hub pieces         schedule, assessment, upto, card_grid, fold, words_goals
+- the wall's data     wall_live, wall_unit, wall_json (assets/wall/units.json)
 - escape hatches     section() and side_card(), for a site's own furniture
 
 Rules the functions hold so the sites cannot break them:
@@ -33,7 +34,10 @@ Rules the functions hold so the sites cannot break them:
 """
 
 import html
+import json
+import os
 import re
+import unicodedata
 from datetime import date
 
 E = html.escape
@@ -629,6 +633,101 @@ def upto(title, *, base, href=None, kicker="", lead="", links=()):
     k = f'<span class="upto-k">{e(kicker)}</span>' if kicker else ""
     return section("upto", "Up to here", "now", None,
                    f'{k}<p class="upto-t">{t}</p>{l}<p class="btns">{go}{more}</p>')
+
+
+# ------------------------------------------------------ the Bump It Up Wall
+#
+# A unit's words and goals are written once, in a `wall` block on the term or
+# topic: {"words": [{text, definition, listen}], "goals": [{text, detail}]}.
+# The hub page shows them to students as a plain list (words_goals), and the
+# build writes them to assets/wall/units.json (wall_unit, wall_json) for the
+# teacher window to load into a class file. Neither ever sees a student.
+
+
+def _slug(text):
+    t = unicodedata.normalize("NFKD", str(text).lower())
+    t = "".join(c for c in t if not unicodedata.combining(c))
+    return re.sub(r"[^a-z0-9]+", "-", t).strip("-")
+
+
+def wall_live(wall):
+    """The wall block as it should be built. A block marked "draft": true holds
+    wording Matthew has not approved yet, so it is left off the site unless
+    WALL_DRAFTS=1 is set for a local preview. Approving a list is deleting
+    its draft flag."""
+    if wall and wall.get("draft") and os.environ.get("WALL_DRAFTS") != "1":
+        return None
+    return wall
+
+
+def wall_unit(uid, name, wall):
+    """One unit for units.json. uid is stable for the life of the site (the
+    site key and the term or topic id), and every item gets an id built from
+    it and the item's own words, so loading the file into a class file twice
+    matches what is already there instead of adding it again. An item can
+    carry its own id, which keeps its marks when its wording is changed."""
+    out = {"id": uid, "name": name, "words": [], "goals": []}
+    seen = set()
+    for kind, tag, extra in (("words", "w", ("element", "definition", "listen")), ("goals", "g", ("detail",))):
+        for it in (wall or {}).get(kind) or []:
+            text = (it.get("text") or "").strip()
+            if not text:
+                raise SystemExit(f"{uid}: a {kind[:-1]} in the wall block has no text.")
+            iid = f'{uid}.{tag}.{it.get("id") or _slug(text)}'
+            if iid in seen:
+                raise SystemExit(f"{uid}: two {kind} share the id {iid}. Give one its own \"id\".")
+            seen.add(iid)
+            row = {"id": iid, "text": text}
+            for k in extra:
+                row[k] = (it.get(k) or "").strip()
+            out[kind].append(row)
+    return out
+
+
+def wall_json(key, units):
+    """The whole of units.json. Only units with something in them are listed.
+    No build date, so the file changes only when a list does."""
+    units = [u for u in units if u["words"] or u["goals"]]
+    return json.dumps({"version": 1, "site": key, "units": units}, indent=1, ensure_ascii=False) + "\n"
+
+
+def words_goals(wall, *, title=None, label="Words and goals", brief=""):
+    """The unit's words and goals for students, as plain lists. The class's
+    progress is never here: that lives on the board in the room. Returns ""
+    when the unit has no wall block yet, so a hub can always call it.
+
+    A word may name its element ("Pitch", "Texture"); words are then grouped
+    under each element in the order the data first names them, which the
+    site sets to the syllabus order. Words with no element sit in one group
+    with no heading."""
+    words = (wall or {}).get("words") or []
+    goals = (wall or {}).get("goals") or []
+    if not words and not goals:
+        return ""
+    parts = []
+    if words:
+        groups, order = {}, []
+        for w in words:
+            el = w.get("element") or ""
+            if el not in groups:
+                groups[el] = []
+                order.append(el)
+            d = f'<dd>{rich(w["definition"])}</dd>' if w.get("definition") else ""
+            h = f'<dd class="wg-hear">Hear it: {rich(w["listen"])}</dd>' if w.get("listen") else ""
+            groups[el].append(f'<div class="wg-item"><dt>{rich(w["text"])}</dt>{d}{h}</div>')
+        blocks = []
+        for el in order:
+            eh = f'<h4 class="wg-el">{e(el)}</h4>' if el else ""
+            blocks.append(f'<div class="wg-group">{eh}<dl class="wg-list">{"".join(groups[el])}</dl></div>')
+        parts.append(f'<h3 class="grp">Words</h3><div class="wg-groups">{"".join(blocks)}</div>')
+    if goals:
+        rows = []
+        for g in goals:
+            d = f'<span class="wg-detail">{rich(g["detail"])}</span>' if g.get("detail") else ""
+            rows.append(f'<li class="wg-item wg-goal"><span class="wg-t">{rich(g["text"])}</span>{d}</li>')
+        parts.append(f'<h3 class="grp">Goals</h3><ul class="wg-list wg-goals">{"".join(rows)}</ul>')
+    b = f'<p class="brief">{rich(brief)}</p>' if brief else ""
+    return section("wall", label, "target", title, f'{b}<div class="wg">{"".join(parts)}</div>')
 
 
 def card_grid(cards, *, base):

@@ -485,7 +485,8 @@ def build_topic(site, sh, course, topic):
                      f'<dl class="facts"><div><dt>When</dt><dd>{S.rich(a["when"])}</dd></div></dl>'
                      f'{links}<p class="fine">The task notification and submission are in Canvas.</p>')
 
-    body = hd + about + task + runs_html(course, topic, base) + topic_schedule(course, topic, base)
+    wg = S.words_goals(S.wall_live(topic.get("wall")), brief="The wall in class tracks these all term.")
+    body = hd + about + wg + task + runs_html(course, topic, base) + topic_schedule(course, topic, base)
     return S.page(sh, title=topic["name"], body=body, description=topic["blurb"],
                   crumbs=[("Home", "/"), (topic["name"], None)], nav_current=topic["id"], site_js=True)
 
@@ -574,6 +575,11 @@ def main():
     pages += 1
 
     shutil.copytree(ASSETS, os.path.join(OUT, "assets"))
+    # The unit lists for the Bump It Up Wall's teacher window. Built even
+    # before the wall itself is on the site; it names no student.
+    key = sh["key"]
+    write(["assets", "wall", "units.json"],
+          S.wall_json(key, [S.wall_unit(f'{key}.{t["id"]}', t["name"], S.wall_live(t.get("wall"))) for t in topics]))
     open(os.path.join(OUT, ".nojekyll"), "w").close()
     print(f"built {pages} pages into docs/")
 
