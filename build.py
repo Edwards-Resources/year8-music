@@ -491,6 +491,17 @@ def build_topic(site, sh, course, topic):
                   crumbs=[("Home", "/"), (topic["name"], None)], nav_current=topic["id"], site_js=True)
 
 
+def wall_uid(sh, topic):
+    return f'{sh["key"]}.{topic["id"]}'
+
+
+def lesson_cues(sh, topic, lesson):
+    """The lesson's bump cues, checked against the topic's wall list (draft or
+    not). The build stops on a cue naming a word or goal the list lacks."""
+    return S.wall_cues(wall_uid(sh, topic), topic.get("wall"), lesson.get("wall"),
+                       where=f'lesson {lesson["number"]:02d}')
+
+
 def build_lesson(site, sh, course, topic, lesson, prev_l, next_l):
     """A numbered lesson, or one of the topic's extra pages (Quiz Revision), which
     sits outside the 25 lessons and so has no number and no plain prev/next; the
@@ -509,7 +520,10 @@ def build_lesson(site, sh, course, topic, lesson, prev_l, next_l):
         hd = S.head(lesson["title"], kicker=topic["name"], meta="Revision.")
 
     sections, end = lesson_sections(lesson["blocks"])
-    body = S.lesson(hd, S.intent(lesson["intention"], criteria=lesson["criteria"]), sections, end)
+    today = ""
+    if numbered and S.wall_cues_live(topic.get("wall")):
+        today = S.wall_today(lesson_cues(sh, topic, lesson))
+    body = S.lesson(hd, S.intent(lesson["intention"], criteria=lesson["criteria"]), sections, end, today=today)
     # The run order sits straight above the plain one, which it replaces once chosen.
     if topic.get("runs"):
         body += run_nav_html(course, topic, ref, base)
@@ -578,8 +592,15 @@ def main():
     # The unit lists for the Bump It Up Wall's teacher window. Built even
     # before the wall itself is on the site; it names no student.
     key = sh["key"]
-    write(["assets", "wall", "units.json"],
-          S.wall_json(key, [S.wall_unit(f'{key}.{t["id"]}', t["name"], S.wall_live(t.get("wall"))) for t in topics]))
+    # Every lesson's cues are checked here, gated or not, so a dead cue fails
+    # the build even while the cues are still drafts. There is no current
+    # lesson on this site, so no current= is passed.
+    units = []
+    for t in topics:
+        cued = [(l["number"], l["title"], lesson_cues(sh, t, l)) for l in flat_lessons(t)]
+        units.append(S.wall_unit(wall_uid(sh, t), t["name"], S.wall_live(t.get("wall")),
+                                 lessons=cued if S.wall_cues_live(t.get("wall")) else None))
+    write(["assets", "wall", "units.json"], S.wall_json(key, units))
     open(os.path.join(OUT, ".nojekyll"), "w").close()
     print(f"built {pages} pages into docs/")
 

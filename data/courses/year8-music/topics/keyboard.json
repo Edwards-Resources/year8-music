@@ -401,6 +401,24 @@
               "type": "exit",
               "text": "Play one step and one leap for the person next to you, and say which is which."
             }
+          ],
+          "wall": [
+            {
+              "item": "Pitch",
+              "to": "met_it"
+            },
+            {
+              "item": "Step",
+              "to": "met_it"
+            },
+            {
+              "item": "Leap",
+              "to": "met_it"
+            },
+            {
+              "item": "Repeat",
+              "to": "met_it"
+            }
           ]
         },
         {
@@ -502,6 +520,24 @@
             {
               "type": "exit",
               "text": "Name the four space notes of the treble clef, bottom to top."
+            }
+          ],
+          "wall": [
+            {
+              "item": "Staff/stave",
+              "to": "met_it"
+            },
+            {
+              "item": "Treble clef",
+              "to": "met_it"
+            },
+            {
+              "item": "Middle C",
+              "to": "met_it"
+            },
+            {
+              "item": "Leger lines",
+              "to": "met_it"
             }
           ]
         },
@@ -634,6 +670,20 @@
               "type": "exit",
               "text": "Describe one black-key idea you played, using at least one word from the word bank."
             }
+          ],
+          "wall": [
+            {
+              "item": "Scale",
+              "to": "met_it"
+            },
+            {
+              "item": "Pentatonic",
+              "to": "met_it"
+            },
+            {
+              "item": "Improvise",
+              "to": "met_it"
+            }
           ]
         },
         {
@@ -694,6 +744,20 @@
             {
               "type": "exit",
               "text": "Which finger plays E in Hot Cross Buns?"
+            }
+          ],
+          "wall": [
+            {
+              "item": "Melody",
+              "to": "met_it"
+            },
+            {
+              "item": "Technique",
+              "to": "met_it"
+            },
+            {
+              "item": "right-hand-melody",
+              "to": "met_it"
             }
           ]
         }
@@ -831,6 +895,24 @@
               "type": "exit",
               "text": "Which of today's three openings used a leap, and how big was it?"
             }
+          ],
+          "wall": [
+            {
+              "item": "Contour",
+              "to": "met_it"
+            },
+            {
+              "item": "Step",
+              "to": "hear_it"
+            },
+            {
+              "item": "Leap",
+              "to": "hear_it"
+            },
+            {
+              "item": "step-leap-repeat",
+              "to": "met_it"
+            }
           ]
         },
         {
@@ -908,6 +990,24 @@
             {
               "type": "exit",
               "text": "Beat or rhythm: which one never changes?"
+            }
+          ],
+          "wall": [
+            {
+              "item": "Beat",
+              "to": "met_it"
+            },
+            {
+              "item": "Rhythm",
+              "to": "met_it"
+            },
+            {
+              "item": "Crotchet",
+              "to": "met_it"
+            },
+            {
+              "item": "Quaver",
+              "to": "met_it"
             }
           ]
         },
@@ -1016,6 +1116,24 @@
               "type": "exit",
               "text": "How many crotchet beats are there in a bar of 4/4?"
             }
+          ],
+          "wall": [
+            {
+              "item": "Rest",
+              "to": "met_it"
+            },
+            {
+              "item": "Time signature",
+              "to": "met_it"
+            },
+            {
+              "item": "Bar line",
+              "to": "met_it"
+            },
+            {
+              "item": "rhythm-dictation",
+              "to": "met_it"
+            }
           ]
         },
         {
@@ -1085,6 +1203,20 @@
             {
               "type": "exit",
               "text": "Name one instrument that has a drone built into it."
+            }
+          ],
+          "wall": [
+            {
+              "item": "Accompaniment",
+              "to": "met_it"
+            },
+            {
+              "item": "Bass clef",
+              "to": "met_it"
+            },
+            {
+              "item": "left-hand-part",
+              "to": "met_it"
             }
           ]
         },
@@ -1177,6 +1309,20 @@
               "type": "exit",
               "text": "What is the first step of chunking?"
             }
+          ],
+          "wall": [
+            {
+              "item": "Accompaniment",
+              "to": "hear_it"
+            },
+            {
+              "item": "left-hand-part",
+              "to": "hear_it"
+            },
+            {
+              "item": "right-hand-melody",
+              "to": "hear_it"
+            }
           ]
         }
       ]
@@ -1266,6 +1412,16 @@
               "type": "exit",
               "text": "Name the one thing you improved today."
             }
+          ],
+          "wall": [
+            {
+              "item": "Technique",
+              "to": "hear_it"
+            },
+            {
+              "item": "rhythm-dictation",
+              "to": "hear_it"
+            }
           ]
         },
         {
@@ -1329,6 +1485,16 @@
             {
               "type": "exit",
               "text": "Does Ode to Joy move mostly by step or mostly by leap?"
+            }
+          ],
+          "wall": [
+            {
+              "item": "Dynamics",
+              "to": "met_it"
+            },
+            {
+              "item": "step-leap-repeat",
+              "to": "hear_it"
             }
           ]
         },
@@ -1421,6 +1587,16 @@
               "type": "exit",
               "text": "Which finger plays F in the right hand C major scale?"
             }
+          ],
+          "wall": [
+            {
+              "item": "c-major-scale",
+              "to": "met_it"
+            },
+            {
+              "item": "Scale",
+              "to": "explain_it"
+            }
           ]
         },
         {
@@ -1504,6 +1680,12 @@
               "type": "exit",
               "text": "Which finger does the left hand start the scale on?"
             }
+          ],
+          "wall": [
+            {
+              "item": "c-major-scale",
+              "to": "hear_it"
+            }
           ]
         },
         {
@@ -1556,6 +1738,12 @@
             {
               "type": "exit",
               "text": "At which note does the right hand thumb tuck under?"
+            }
+          ],
+          "wall": [
+            {
+              "item": "c-major-scale",
+              "to": "explain_it"
             }
           ]
         }
@@ -1681,6 +1869,24 @@
               "type": "exit",
               "text": "How many beats should each of your bars add up to?"
             }
+          ],
+          "wall": [
+            {
+              "item": "four-bar-rhythm",
+              "to": "met_it"
+            },
+            {
+              "item": "Crotchet",
+              "to": "explain_it"
+            },
+            {
+              "item": "Quaver",
+              "to": "explain_it"
+            },
+            {
+              "item": "Rest",
+              "to": "explain_it"
+            }
           ]
         },
         {
@@ -1787,6 +1993,16 @@
               "type": "exit",
               "text": "Which piece are you taking into the skills test, and why that one?"
             }
+          ],
+          "wall": [
+            {
+              "item": "Expression",
+              "to": "met_it"
+            },
+            {
+              "item": "Dynamics",
+              "to": "hear_it"
+            }
           ]
         },
         {
@@ -1871,6 +2087,16 @@
             {
               "type": "exit",
               "text": "What is the one thing you are going to fix before the test?"
+            }
+          ],
+          "wall": [
+            {
+              "item": "right-hand-melody",
+              "to": "explain_it"
+            },
+            {
+              "item": "left-hand-part",
+              "to": "explain_it"
             }
           ]
         },
@@ -1961,6 +2187,24 @@
               "type": "exit",
               "text": "Step, leap or repeat: which one has the flattest contour?"
             }
+          ],
+          "wall": [
+            {
+              "item": "step-leap-repeat",
+              "to": "explain_it"
+            },
+            {
+              "item": "rhythm-dictation",
+              "to": "explain_it"
+            },
+            {
+              "item": "Contour",
+              "to": "explain_it"
+            },
+            {
+              "item": "Rhythm",
+              "to": "explain_it"
+            }
           ]
         },
         {
@@ -2039,6 +2283,12 @@
               "type": "exit",
               "text": "Which bar would you most like another week on?"
             }
+          ],
+          "wall": [
+            {
+              "item": "Technique",
+              "to": "explain_it"
+            }
           ]
         }
       ]
@@ -2089,6 +2339,24 @@
               "title": "Going further",
               "text": "Present the scale hands together over two octaves, or carry dynamics and phrasing across the whole sequence rather than only in your own choice piece."
             }
+          ],
+          "wall": [
+            {
+              "item": "right-hand-melody",
+              "to": "own_it"
+            },
+            {
+              "item": "left-hand-part",
+              "to": "own_it"
+            },
+            {
+              "item": "c-major-scale",
+              "to": "own_it"
+            },
+            {
+              "item": "Technique",
+              "to": "own_it"
+            }
           ]
         },
         {
@@ -2130,6 +2398,20 @@
               "type": "prose",
               "title": "Going further",
               "text": "Justify your interpretation. Explain why you played a phrase the way you did, and what you wanted the audience to hear in it."
+            }
+          ],
+          "wall": [
+            {
+              "item": "Expression",
+              "to": "own_it"
+            },
+            {
+              "item": "step-leap-repeat",
+              "to": "own_it"
+            },
+            {
+              "item": "rhythm-dictation",
+              "to": "own_it"
             }
           ]
         },
@@ -2178,6 +2460,12 @@
             {
               "type": "exit",
               "text": "Which challenge did your team do best at?"
+            }
+          ],
+          "wall": [
+            {
+              "item": "Contour",
+              "to": "own_it"
             }
           ]
         },
@@ -2257,6 +2545,20 @@
             {
               "type": "exit",
               "text": "Could the class hum your jingle back? What made it stick, or not?"
+            }
+          ],
+          "wall": [
+            {
+              "item": "four-bar-rhythm",
+              "to": "own_it"
+            },
+            {
+              "item": "Accompaniment",
+              "to": "own_it"
+            },
+            {
+              "item": "Melody",
+              "to": "own_it"
             }
           ]
         },

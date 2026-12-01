@@ -227,6 +227,412 @@
      "text": "I can write my own four-bar rhythm.",
      "detail": "Using the note values from this unit, and you can play it."
     }
+   ],
+   "lessons": [
+    {
+     "n": 1,
+     "title": "High, Low and In Between",
+     "cues": [
+      {
+       "id": "y8.keyboard.w.pitch",
+       "to": "met_it"
+      },
+      {
+       "id": "y8.keyboard.w.step",
+       "to": "met_it"
+      },
+      {
+       "id": "y8.keyboard.w.leap",
+       "to": "met_it"
+      },
+      {
+       "id": "y8.keyboard.w.repeat",
+       "to": "met_it"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "title": "Reading the Treble Clef",
+     "cues": [
+      {
+       "id": "y8.keyboard.w.staff-stave",
+       "to": "met_it"
+      },
+      {
+       "id": "y8.keyboard.w.treble-clef",
+       "to": "met_it"
+      },
+      {
+       "id": "y8.keyboard.w.middle-c",
+       "to": "met_it"
+      },
+      {
+       "id": "y8.keyboard.w.leger-lines",
+       "to": "met_it"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "title": "The Map of the Keyboard",
+     "cues": []
+    },
+    {
+     "n": 4,
+     "title": "Black-Key Pentatonic Improvising",
+     "cues": [
+      {
+       "id": "y8.keyboard.w.scale",
+       "to": "met_it"
+      },
+      {
+       "id": "y8.keyboard.w.pentatonic",
+       "to": "met_it"
+      },
+      {
+       "id": "y8.keyboard.w.improvise",
+       "to": "met_it"
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "title": "Your First Melody",
+     "cues": [
+      {
+       "id": "y8.keyboard.w.melody",
+       "to": "met_it"
+      },
+      {
+       "id": "y8.keyboard.w.technique",
+       "to": "met_it"
+      },
+      {
+       "id": "y8.keyboard.g.right-hand-melody",
+       "to": "met_it"
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "title": "Step, Leap, Repeat",
+     "cues": [
+      {
+       "id": "y8.keyboard.w.contour",
+       "to": "met_it"
+      },
+      {
+       "id": "y8.keyboard.w.step",
+       "to": "hear_it"
+      },
+      {
+       "id": "y8.keyboard.w.leap",
+       "to": "hear_it"
+      },
+      {
+       "id": "y8.keyboard.g.step-leap-repeat",
+       "to": "met_it"
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "title": "Beat and Rhythm",
+     "cues": [
+      {
+       "id": "y8.keyboard.w.beat",
+       "to": "met_it"
+      },
+      {
+       "id": "y8.keyboard.w.rhythm",
+       "to": "met_it"
+      },
+      {
+       "id": "y8.keyboard.w.crotchet",
+       "to": "met_it"
+      },
+      {
+       "id": "y8.keyboard.w.quaver",
+       "to": "met_it"
+      }
+     ]
+    },
+    {
+     "n": 8,
+     "title": "Writing Rhythm Down",
+     "cues": [
+      {
+       "id": "y8.keyboard.w.rest",
+       "to": "met_it"
+      },
+      {
+       "id": "y8.keyboard.w.time-signature",
+       "to": "met_it"
+      },
+      {
+       "id": "y8.keyboard.w.bar-line",
+       "to": "met_it"
+      },
+      {
+       "id": "y8.keyboard.g.rhythm-dictation",
+       "to": "met_it"
+      }
+     ]
+    },
+    {
+     "n": 9,
+     "title": "The Left Hand Joins In",
+     "cues": [
+      {
+       "id": "y8.keyboard.w.accompaniment",
+       "to": "met_it"
+      },
+      {
+       "id": "y8.keyboard.w.bass-clef",
+       "to": "met_it"
+      },
+      {
+       "id": "y8.keyboard.g.left-hand-part",
+       "to": "met_it"
+      }
+     ]
+    },
+    {
+     "n": 10,
+     "title": "Melody and Accompaniment",
+     "cues": [
+      {
+       "id": "y8.keyboard.w.accompaniment",
+       "to": "hear_it"
+      },
+      {
+       "id": "y8.keyboard.g.left-hand-part",
+       "to": "hear_it"
+      },
+      {
+       "id": "y8.keyboard.g.right-hand-melody",
+       "to": "hear_it"
+      }
+     ]
+    },
+    {
+     "n": 11,
+     "title": "Practice Stations",
+     "cues": [
+      {
+       "id": "y8.keyboard.w.technique",
+       "to": "hear_it"
+      },
+      {
+       "id": "y8.keyboard.g.rhythm-dictation",
+       "to": "hear_it"
+      }
+     ]
+    },
+    {
+     "n": 12,
+     "title": "Ode to Joy",
+     "cues": [
+      {
+       "id": "y8.keyboard.w.dynamics",
+       "to": "met_it"
+      },
+      {
+       "id": "y8.keyboard.g.step-leap-repeat",
+       "to": "hear_it"
+      }
+     ]
+    },
+    {
+     "n": 13,
+     "title": "The C Major Scale, Right Hand",
+     "cues": [
+      {
+       "id": "y8.keyboard.g.c-major-scale",
+       "to": "met_it"
+      },
+      {
+       "id": "y8.keyboard.w.scale",
+       "to": "explain_it"
+      }
+     ]
+    },
+    {
+     "n": 14,
+     "title": "The C Major Scale, Left Hand",
+     "cues": [
+      {
+       "id": "y8.keyboard.g.c-major-scale",
+       "to": "hear_it"
+      }
+     ]
+    },
+    {
+     "n": 15,
+     "title": "Hands Together",
+     "cues": [
+      {
+       "id": "y8.keyboard.g.c-major-scale",
+       "to": "explain_it"
+      }
+     ]
+    },
+    {
+     "n": 16,
+     "title": "Write a Four Bar Rhythm",
+     "cues": [
+      {
+       "id": "y8.keyboard.g.four-bar-rhythm",
+       "to": "met_it"
+      },
+      {
+       "id": "y8.keyboard.w.crotchet",
+       "to": "explain_it"
+      },
+      {
+       "id": "y8.keyboard.w.quaver",
+       "to": "explain_it"
+      },
+      {
+       "id": "y8.keyboard.w.rest",
+       "to": "explain_it"
+      }
+     ]
+    },
+    {
+     "n": 17,
+     "title": "Morning Mood",
+     "cues": [
+      {
+       "id": "y8.keyboard.w.expression",
+       "to": "met_it"
+      },
+      {
+       "id": "y8.keyboard.w.dynamics",
+       "to": "hear_it"
+      }
+     ]
+    },
+    {
+     "n": 18,
+     "title": "Trial Run",
+     "cues": [
+      {
+       "id": "y8.keyboard.g.right-hand-melody",
+       "to": "explain_it"
+      },
+      {
+       "id": "y8.keyboard.g.left-hand-part",
+       "to": "explain_it"
+      }
+     ]
+    },
+    {
+     "n": 19,
+     "title": "Listening and Notation Revision",
+     "cues": [
+      {
+       "id": "y8.keyboard.g.step-leap-repeat",
+       "to": "explain_it"
+      },
+      {
+       "id": "y8.keyboard.g.rhythm-dictation",
+       "to": "explain_it"
+      },
+      {
+       "id": "y8.keyboard.w.contour",
+       "to": "explain_it"
+      },
+      {
+       "id": "y8.keyboard.w.rhythm",
+       "to": "explain_it"
+      }
+     ]
+    },
+    {
+     "n": 20,
+     "title": "Dress Rehearsal",
+     "cues": [
+      {
+       "id": "y8.keyboard.w.technique",
+       "to": "explain_it"
+      }
+     ]
+    },
+    {
+     "n": 21,
+     "title": "Keyboard Skills Test",
+     "cues": [
+      {
+       "id": "y8.keyboard.g.right-hand-melody",
+       "to": "own_it"
+      },
+      {
+       "id": "y8.keyboard.g.left-hand-part",
+       "to": "own_it"
+      },
+      {
+       "id": "y8.keyboard.g.c-major-scale",
+       "to": "own_it"
+      },
+      {
+       "id": "y8.keyboard.w.technique",
+       "to": "own_it"
+      }
+     ]
+    },
+    {
+     "n": 22,
+     "title": "Own Choice Piece and Listening Quiz",
+     "cues": [
+      {
+       "id": "y8.keyboard.w.expression",
+       "to": "own_it"
+      },
+      {
+       "id": "y8.keyboard.g.step-leap-repeat",
+       "to": "own_it"
+      },
+      {
+       "id": "y8.keyboard.g.rhythm-dictation",
+       "to": "own_it"
+      }
+     ]
+    },
+    {
+     "n": 23,
+     "title": "Keyboard Challenges",
+     "cues": [
+      {
+       "id": "y8.keyboard.w.contour",
+       "to": "own_it"
+      }
+     ]
+    },
+    {
+     "n": 24,
+     "title": "The Group Jingle",
+     "cues": [
+      {
+       "id": "y8.keyboard.g.four-bar-rhythm",
+       "to": "own_it"
+      },
+      {
+       "id": "y8.keyboard.w.accompaniment",
+       "to": "own_it"
+      },
+      {
+       "id": "y8.keyboard.w.melody",
+       "to": "own_it"
+      }
+     ]
+    },
+    {
+     "n": 25,
+     "title": "Wrap-Up and Reflection",
+     "cues": []
+    }
    ]
   }
  ]
