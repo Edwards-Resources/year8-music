@@ -21,8 +21,8 @@
   ],
   "assessment": {
     "name": "Film Soundtrack",
-    "when": "Weeks 3 and 6",
-    "detail": "The task has two parts. In Part A, your small group re-scores a muted film scene with dialogue, foley and original underscoring. Part B is a listening quiz on film and game music. Which part comes first depends on your class's run."
+    "when": "Week 6, by the start of your first Music lesson of the week",
+    "detail": "Your group re-scores a muted film scene with dialogue, foley, sound effects and music you've composed. It's marked out of 10 and worth 20%. Everyone in the group uploads the finished video to Canvas."
   },
   "sections": [
     {
@@ -1041,7 +1041,7 @@
             {
               "type": "prose",
               "title": "This lesson launches your assessment task.",
-              "text": "In groups of three or four, you will re-score a muted film scene with original dialogue, foley and music. It's worth 20% of your Year 8 Music mark, split between composing and listening. Today you watch the scene and plan."
+              "text": "In groups of three or four, you will re-score a muted film scene with original dialogue, foley and music. It's marked out of 10 and worth 20% of your Year 8 Music mark. Today you watch the scene and plan."
             },
             {
               "type": "list",
@@ -1057,21 +1057,25 @@
             {
               "type": "table",
               "headers": [
-                "Component",
-                "Weighting"
+                "What is marked",
+                "Marks"
               ],
               "rows": [
                 [
-                  "Composing - your original music",
-                  "10%"
+                  "Synchronisation - every sound lands on its moment",
+                  "3"
                 ],
                 [
-                  "Listening - your understanding of film and game sound",
-                  "10%"
+                  "Dialogue, foley and sound effects",
+                  "3"
+                ],
+                [
+                  "Underscoring and use of the elements of music",
+                  "4"
                 ],
                 [
                   "Total",
-                  "20%"
+                  "10"
                 ]
               ]
             },
@@ -1361,7 +1365,7 @@
             {
               "type": "prose",
               "title": "This lesson is assessed.",
-              "text": "Your group finalises edits and exports your re-scored scene. It's marked against the rubric for composing and listening."
+              "text": "Your group finalises edits and exports your re-scored scene. It's marked out of 10 on synchronisation, your dialogue, foley and effects, and your underscoring."
             },
             {
               "type": "prose",
@@ -2025,10 +2029,10 @@
     {
       "id": "ipads-first",
       "name": "iPads first",
-      "blurb": "Build the soundtrack on the iPads first, then the listening lessons, then the quiz.",
+      "blurb": "Build the soundtrack on the iPads first, then the film and game music lessons.",
       "blocks": [
         {
-          "name": "Build Part A on the iPads",
+          "name": "Build it on the iPads",
           "weeks": "Weeks 1 to 3",
           "items": [
             {
@@ -2077,13 +2081,13 @@
               "pages": [
                 17
               ],
-              "note": "Upload your scene to Canvas by the end of Week 3.",
-              "flag": "Part A due"
+              "note": "Upload your scene to Canvas. It has to be in by the start of your first Music lesson of Week 6.",
+              "flag": "Due Week 6"
             }
           ]
         },
         {
-          "name": "Listening for Part B",
+          "name": "Film and game music",
           "weeks": "Weeks 4 and 5",
           "items": [
             {
@@ -2111,26 +2115,6 @@
               "pages": [
                 10
               ]
-            },
-            {
-              "title": "Practice quiz",
-              "pages": [
-                "quiz-revision"
-              ],
-              "note": "Practise on Canvas, then revise what you need"
-            }
-          ]
-        },
-        {
-          "name": "The quiz",
-          "weeks": "Week 6",
-          "items": [
-            {
-              "title": "Listening quiz",
-              "pages": [],
-              "note": "On Canvas, in the computer lab.",
-              "flag": "Part B",
-              "link": "quiz-revision"
             }
           ]
         },
@@ -2166,10 +2150,10 @@
     {
       "id": "listening-first",
       "name": "Listening first",
-      "blurb": "The listening lessons and the quiz first, then build the soundtrack on the iPads.",
+      "blurb": "The film and game music lessons first, then build the soundtrack on the iPads.",
       "blocks": [
         {
-          "name": "Listening for Part B",
+          "name": "Film and game music",
           "weeks": "Weeks 1 to 3",
           "items": [
             {
@@ -2207,23 +2191,15 @@
               ]
             },
             {
-              "title": "When Music Reacts to You, and a practice quiz",
+              "title": "When Music Reacts to You",
               "pages": [
-                10,
-                "quiz-revision"
+                10
               ]
-            },
-            {
-              "title": "Listening quiz",
-              "pages": [],
-              "note": "On Canvas, in the computer lab. Then start your spotting sheet.",
-              "flag": "Part B",
-              "link": "quiz-revision"
             }
           ]
         },
         {
-          "name": "Build Part A on the iPads",
+          "name": "Build it on the iPads",
           "weeks": "Weeks 4 and 5",
           "items": [
             {
@@ -2272,7 +2248,7 @@
                 4
               ],
               "note": "Your scene is on Canvas by the start of your first Music lesson of Week 6.",
-              "flag": "Part A due"
+              "flag": "Due"
             }
           ]
         },
@@ -2296,166 +2272,6 @@
               "note": "Showcase, reflection and the rest of the term."
             }
           ]
-        }
-      ]
-    }
-  ],
-  "pages": [
-    {
-      "slug": "quiz-revision",
-      "title": "Quiz Revision",
-      "intention": "We are learning to get ready for the film and game music listening quiz.",
-      "criteria": [
-        "I can sort a sound as diegetic, non-diegetic or foley and say why.",
-        "I can describe music using tempo, dynamics, timbre and texture.",
-        "I can explain one way game music is different from film music."
-      ],
-      "blocks": [
-        {
-          "type": "prose",
-          "title": "What the quiz is.",
-          "text": "Part B of your assessment task is a listening quiz on Canvas, worth 10 marks. It is done in the computer lab under test conditions, and your teacher plays every excerpt twice. Every excerpt is music you have already heard in class, and every question uses words from this unit."
-        },
-        {
-          "type": "table",
-          "heading": "Three sections",
-          "headers": [
-            "Section",
-            "Marks",
-            "What you do",
-            "Lessons to revisit"
-          ],
-          "rows": [
-            [
-              "1. Sounds in film",
-              "3",
-              "Sort sounds from a film clip as diegetic, non-diegetic or foley, then explain one of your choices.",
-              "Lesson 1"
-            ],
-            [
-              "2. Music and mood",
-              "4",
-              "Say what the tempo, dynamics, timbre and texture are doing, then explain how two of them create the mood.",
-              "Lessons 2 and 11"
-            ],
-            [
-              "3. Film and game music",
-              "3",
-              "Match excerpts to their style and period, then explain one way game music is different from film music.",
-              "Lessons 6 to 10"
-            ]
-          ]
-        },
-        {
-          "type": "activity",
-          "title": "Your task - Practise on a new clip",
-          "text": "Play the Stranger Things title sequence in Lesson 8. Fill in the table: what are the tempo, dynamics, timbre and texture doing, and what mood do they create together? Then write one sentence on why a director might choose a synthesiser for this show.",
-          "items": []
-        },
-        {
-          "type": "table",
-          "headers": [
-            "Element",
-            "What it is doing",
-            "How it adds to the mood"
-          ],
-          "rows": [
-            [
-              "Tempo",
-              "",
-              ""
-            ],
-            [
-              "Dynamics",
-              "",
-              ""
-            ],
-            [
-              "Timbre",
-              "",
-              ""
-            ],
-            [
-              "Texture",
-              "",
-              ""
-            ]
-          ]
-        },
-        {
-          "type": "list",
-          "title": "Answering the written questions",
-          "items": [
-            "Name the music word first, then say what it is doing. \"The tempo gets faster\" earns more than \"it gets intense\".",
-            "Give a reason. Say how the music makes you feel that way, or why the sound belongs in that group.",
-            "Give an example from a film or game you heard in class when the question asks for one.",
-            "One or two clear sentences is enough. Every written answer is marked out of 1, 1.5 or 2."
-          ],
-          "text": ""
-        },
-        {
-          "type": "table",
-          "heading": "Words to use",
-          "headers": [
-            "Word",
-            "What it means"
-          ],
-          "rows": [
-            [
-              "Diegetic",
-              "A sound the characters in the story can hear"
-            ],
-            [
-              "Non-diegetic",
-              "Music or sound added for the audience only"
-            ],
-            [
-              "Foley",
-              "Everyday sound effects recreated and added afterwards"
-            ],
-            [
-              "Tempo",
-              "How fast or slow the music is"
-            ],
-            [
-              "Dynamics",
-              "How loud or soft the music is"
-            ],
-            [
-              "Timbre",
-              "The sound of the instruments and how they are played"
-            ],
-            [
-              "Texture",
-              "How many layers of sound are playing at once"
-            ],
-            [
-              "Leitmotif",
-              "A recurring musical theme that represents a character, place, idea or emotion"
-            ],
-            [
-              "Synthesiser",
-              "An electronic instrument that creates sound from electrical signals"
-            ],
-            [
-              "Loop",
-              "A short section of music that repeats over and over"
-            ],
-            [
-              "Adaptive music",
-              "Video game music that changes depending on what the player does, rather than playing the same way every time"
-            ]
-          ]
-        },
-        {
-          "type": "support",
-          "title": "Need a hand? Sentence starters",
-          "text": "Sounds: \"___ is ___ because ___.\" Mood: \"The music feels ___ because the ___ makes it sound that way.\" Film and games: \"In a film the music ___, but in a video game the music ___. For example, ___.\"",
-          "items": []
-        },
-        {
-          "type": "exit",
-          "text": "Which of the three sections do you feel least ready for, and which lesson will you revisit?"
         }
       ]
     }

@@ -22,7 +22,7 @@
   "assessment": {
     "name": "Battle of the Bands",
     "when": "Due Week 8",
-    "detail": "A performance, solo or in a small group, and a GarageBand composition."
+    "detail": "Two parts, worth 30% together. You perform an Australian popular song, solo or in a small group, and you record an original track in GarageBand. The track goes on Canvas as an MP3 or M4A."
   },
   "sections": [
     {
@@ -1947,8 +1947,8 @@
           "blocks": [
             {
               "type": "prose",
-              "title": "Submit two files.",
-              "text": "You need an audio export (so it can be played) and the .band project file (so your work on the layers can be seen). If either one is missing, your submission is incomplete."
+              "title": "Submit one file.",
+              "text": "Export your track from GarageBand as an MP3 or M4A and upload it to Canvas. Don't submit the .band project file."
             },
             {
               "type": "prose",
@@ -1994,12 +1994,7 @@
                   "Lesson 18"
                 ],
                 [
-                  "Audio export uploaded",
-                  "",
-                  "Today"
-                ],
-                [
-                  ".band project file uploaded",
+                  "MP3 or M4A uploaded",
                   "",
                   "Today"
                 ]

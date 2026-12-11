@@ -503,7 +503,7 @@ def lesson_cues(sh, topic, lesson):
 
 
 def build_lesson(site, sh, course, topic, lesson, prev_l, next_l):
-    """A numbered lesson, or one of the topic's extra pages (Quiz Revision), which
+    """A numbered lesson, or one of the topic's extra pages, which
     sits outside the 25 lessons and so has no number and no plain prev/next; the
     runs are the only way through it."""
     base = site["base"]
@@ -546,7 +546,7 @@ def build_home(site, sh, course, topics):
                                     "If you miss a lesson, you can see what the class did.")
     cards = [{"title": t["name"], "href": topic_path(course, t), "kicker": t["term"],
               "text": t["subtitle"], "meta": f"{len(flat_lessons(t))} lessons",
-              "open": i == len(topics) - 1} for i, t in enumerate(topics)]
+              "open": i == 0} for i, t in enumerate(topics)]
     return S.page(sh, title=site["title"], body=hd + S.card_grid(cards, base=site["base"]),
                   description="Year 8 Music class material, lesson by lesson.", nav_current="home")
 

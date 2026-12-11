@@ -67,9 +67,9 @@ optional `flag`. The build asserts that every run visits all 25 lessons.
 A run is a sequence, not a position: no dates, no class names, no teacher names, and
 the build still has no idea which lesson is now. Keep it that way.
 
-A topic can also carry extra `pages` (the quiz revision page) with a `slug` instead of
-a number. They sit outside the 25 lessons, are linked from the assessment card and the
-runs, and have no plain previous and next.
+A topic can also carry extra `pages` with a `slug` instead of a number. They sit outside
+the 25 lessons, are linked from the assessment card and the runs, and have no plain
+previous and next. No topic has one at the moment.
 
 ## What must never go on this site
 

@@ -1,6 +1,6 @@
 # Design: Year 8 Music
 
-**This site is on the shared music shell**, since 19 November 2026. Every page (the 100 lessons, Quiz Revision, the four term pages and home) is built by `shell.py` and styled by `assets/shell.css`. The look belongs to the shell, not to this repo, and is the same across the music sites apart from one accent per year group. Year 8's is orange (`#C2410C`), set by `data-year="8"`.
+**This site is on the shared music shell**, since 19 November 2026. Every page (the 100 lessons, the four term pages and home) is built by `shell.py` and styled by `assets/shell.css`. The look belongs to the shell, not to this repo, and is the same across the music sites apart from one accent per year group. Year 8's is orange (`#C2410C`), set by `data-year="8"`.
 
 The screenprint tour-shirt look it replaced (black print fields, bone stock, one spot ink per leg, Archivo Black) is in git history up to `7f48c54`.
 

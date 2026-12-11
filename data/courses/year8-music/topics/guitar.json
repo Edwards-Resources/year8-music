@@ -22,7 +22,7 @@
   "assessment": {
     "name": "Guitar Performance and Listening",
     "when": "Due Week 7",
-    "detail": "A guitar performance for your teacher - a riff, a chord progression or a short song excerpt - followed by a written listening quiz identifying orchestral and world instruments by their timbre."
+    "detail": "Two parts, worth 30% together. You play for your teacher one skill at a time as you get them ready: the set riffs, chords and strumming, a piece you've prepared from the booklet, one scale, and naming the strings and parts of the guitar. In Week 7 there's also a listening quiz in class on orchestral and world instruments and their tone colour."
   },
   "sections": [
     {
@@ -1676,7 +1676,7 @@
             {
               "type": "prose",
               "title": "This lesson is assessed.",
-              "text": "You perform your chosen riff, chord progression or short song excerpt individually for your teacher and the class, marked against the rubric you have been using since Lesson 17."
+              "text": "You play your prepared piece for your teacher and the class: a riff, a chord progression or a short song excerpt from the booklet. Anything else you haven't done yet has to be finished by the end of Week 7. It's marked against the rubric you have been using since Lesson 17."
             },
             {
               "type": "list",

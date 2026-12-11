@@ -22,7 +22,7 @@
   "assessment": {
     "name": "Keyboard Skills",
     "when": "Due Week 8",
-    "detail": "A performance for your teacher: a right hand melody, a left hand accompaniment, both hands together, a C major scale, and a short piece you choose yourself."
+    "detail": "Two parts, worth 20% together. You play your keyboard skills for your teacher one at a time as you get them ready: the set melodies, a left hand accompaniment, both hands together, a C major scale and a piece you choose. In Week 8 there's also a listening and notation quiz in class: step, leap and repeat, treble clef notes, and writing down rhythms that use semibreves, minims, crotchets, quavers and rests."
   },
   "wall": {
     "words": [
@@ -2311,7 +2311,7 @@
             {
               "type": "prose",
               "title": "This lesson is assessed.",
-              "text": "You perform the skills sequence individually for your teacher, marked against the rubric you have been using since Lesson 17."
+              "text": "Play any skill you haven't done for your teacher yet, or have another go at one. Your latest mark counts, and everything has to be done by the end of Week 8. It's marked against the rubric you have been using since Lesson 17."
             },
             {
               "type": "list",
@@ -2380,7 +2380,8 @@
               "items": [
                 "Own choice piece - accuracy, fluency and expression",
                 "Listening - identifying step, leap and repeat",
-                "Notation - writing down short rhythms accurately"
+                "Note reading - naming treble clef notes, including middle C",
+                "Notation - writing down rhythms with semibreves, minims, crotchets, quavers and rests"
               ],
               "text": ""
             },
