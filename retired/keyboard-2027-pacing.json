@@ -1,0 +1,275 @@
+{
+  "note": "Taken out of the run-up on 11 December 2026 so the test lands in its due week. Old numbers.",
+  "lessons": [
+    {
+      "number": 11,
+      "title": "Practice Stations",
+      "assessed": false,
+      "intention": "We are learning to consolidate our skills through practice.",
+      "criteria": [
+        "I can identify one specific keyboard skill I need to work on, and improve it."
+      ],
+      "blocks": [
+        {
+          "type": "prose",
+          "title": "How to practise.",
+          "text": "Playing a piece from start to finish over and over is close to the least useful thing you can do. Good practice finds the two bars that keep going wrong and works only on those."
+        },
+        {
+          "type": "list",
+          "title": "The three stations",
+          "items": [
+            "Melody station: right hand only, accuracy and fingering.",
+            "Rhythm station: clapping and reading, crotchets, quavers and rests.",
+            "Left hand station: drones and repeated patterns, in time."
+          ],
+          "text": ""
+        },
+        {
+          "type": "activity",
+          "title": "Your task",
+          "text": "Ten minutes at each station. Before you start, write down the one thing you most need to fix. At the end, write down whether you fixed it.",
+          "items": []
+        },
+        {
+          "type": "table",
+          "heading": "Key words so far",
+          "headers": [
+            "Key word",
+            "What it means"
+          ],
+          "rows": [
+            [
+              "Beat",
+              ""
+            ],
+            [
+              "Rhythm",
+              ""
+            ],
+            [
+              "Crotchet",
+              ""
+            ],
+            [
+              "Quaver",
+              ""
+            ],
+            [
+              "Drone",
+              ""
+            ],
+            [
+              "Accompaniment",
+              ""
+            ]
+          ]
+        },
+        {
+          "type": "support",
+          "title": "Need a hand? Pick the smallest thing",
+          "text": "Do not write down get better at keyboard. Write down bar three, left hand, keeps coming in late. You can fix a problem that small in ten minutes.",
+          "items": []
+        },
+        {
+          "type": "extension",
+          "text": "Design a fourth station for the class. What skill would it work on, what would students actually do, and how would they know they had improved?",
+          "items": []
+        },
+        {
+          "type": "exit",
+          "text": "Name the one thing you improved today."
+        }
+      ],
+      "wall": [
+        {
+          "item": "Technique",
+          "to": "hear_it"
+        },
+        {
+          "item": "rhythm-dictation",
+          "to": "hear_it"
+        }
+      ]
+    },
+    {
+      "number": 18,
+      "title": "Trial Run",
+      "assessed": false,
+      "intention": "We are learning to prepare for our skills test.",
+      "criteria": [
+        "I can perform the assessment skills sequence under practice conditions."
+      ],
+      "blocks": [
+        {
+          "type": "prose",
+          "title": "Practice run.",
+          "text": "Today you do the whole sequence in order, in front of one other person, marked against the same rubric your teacher will use. It doesn't count. The point is to find out now what falls apart."
+        },
+        {
+          "type": "list",
+          "title": "The sequence, in order",
+          "items": [
+            "Right hand melody.",
+            "Left hand accompaniment.",
+            "Melody and accompaniment together.",
+            "C major scale, one octave, hands separately or together.",
+            "Your own choice piece."
+          ],
+          "text": ""
+        },
+        {
+          "type": "activity",
+          "title": "Your task",
+          "text": "In pairs. One performs the full sequence, the other marks it against the rubric and writes down one specific thing to fix. Then swap. Specific means bar and hand, not it was good.",
+          "items": []
+        },
+        {
+          "type": "table",
+          "heading": "Peer feedback",
+          "headers": [
+            "Skill",
+            "What went well",
+            "One thing to fix"
+          ],
+          "rows": [
+            [
+              "Right hand melody",
+              "",
+              ""
+            ],
+            [
+              "Left hand accompaniment",
+              "",
+              ""
+            ],
+            [
+              "Hands together",
+              "",
+              ""
+            ],
+            [
+              "C major scale",
+              "",
+              ""
+            ],
+            [
+              "Own choice piece",
+              "",
+              ""
+            ]
+          ]
+        },
+        {
+          "type": "support",
+          "title": "Need a hand? Perform to one person",
+          "text": "If the audience is the hard part rather than the playing, ask to perform to your teacher alone, or to face away from the room. Do the run through either way. Skipping it does not make the test easier.",
+          "items": []
+        },
+        {
+          "type": "extension",
+          "text": "Perform your sequence to a small group rather than one partner, and take three pieces of feedback rather than one.",
+          "items": []
+        },
+        {
+          "type": "exit",
+          "text": "What is the one thing you are going to fix before the test?"
+        }
+      ],
+      "wall": [
+        {
+          "item": "right-hand-melody",
+          "to": "explain_it"
+        },
+        {
+          "item": "left-hand-part",
+          "to": "explain_it"
+        }
+      ]
+    },
+    {
+      "number": 20,
+      "title": "Dress Rehearsal",
+      "assessed": false,
+      "intention": "We are learning to demonstrate readiness for the assessment.",
+      "criteria": [
+        "I can perform all of the assessment skills in sequence."
+      ],
+      "blocks": [
+        {
+          "type": "prose",
+          "title": "Full run, no stopping.",
+          "text": "Today you play everything in order without going back to fix anything. In the test you get one go at each skill, so today you practise carrying on after a mistake."
+        },
+        {
+          "type": "list",
+          "title": "What your teacher is checking",
+          "items": [
+            "That you know the order of the sequence without being prompted.",
+            "That your own choice piece is chosen, approved and learned.",
+            "That your scale has a fingering you can repeat, not one you invent each time.",
+            "That a wrong note does not stop the performance."
+          ],
+          "text": ""
+        },
+        {
+          "type": "activity",
+          "title": "Your task",
+          "text": "Perform the full sequence under timed conditions. If something goes wrong, keep going. Afterwards, write down the one bar you would most like another week on.",
+          "items": []
+        },
+        {
+          "type": "table",
+          "heading": "Key words so far",
+          "headers": [
+            "Key word",
+            "What it means"
+          ],
+          "rows": [
+            [
+              "Ostinato",
+              ""
+            ],
+            [
+              "Expression",
+              ""
+            ],
+            [
+              "Technique",
+              ""
+            ],
+            [
+              "Bass clef",
+              ""
+            ],
+            [
+              "Dictation",
+              ""
+            ]
+          ]
+        },
+        {
+          "type": "support",
+          "title": "Need a hand? Shorten the run",
+          "text": "A shortened sequence is a valid submission. Talk to your teacher before the test about which skills you're presenting and in what form, so it's agreed before the day.",
+          "items": []
+        },
+        {
+          "type": "extension",
+          "text": "Perform your sequence for another class group, or record it and mark your own recording against the rubric as if it belonged to someone else.",
+          "items": []
+        },
+        {
+          "type": "exit",
+          "text": "Which bar would you most like another week on?"
+        }
+      ],
+      "wall": [
+        {
+          "item": "Technique",
+          "to": "explain_it"
+        }
+      ]
+    }
+  ]
+}

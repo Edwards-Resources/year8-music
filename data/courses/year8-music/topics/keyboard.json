@@ -1331,101 +1331,10 @@
       "letter": "C",
       "name": "Scales and Hands Together",
       "from": 11,
-      "to": 15,
+      "to": 14,
       "lessons": [
         {
           "number": 11,
-          "title": "Practice Stations",
-          "assessed": false,
-          "intention": "We are learning to consolidate our skills through practice.",
-          "criteria": [
-            "I can identify one specific keyboard skill I need to work on, and improve it."
-          ],
-          "blocks": [
-            {
-              "type": "prose",
-              "title": "How to practise.",
-              "text": "Playing a piece from start to finish over and over is close to the least useful thing you can do. Good practice finds the two bars that keep going wrong and works only on those."
-            },
-            {
-              "type": "list",
-              "title": "The three stations",
-              "items": [
-                "Melody station: right hand only, accuracy and fingering.",
-                "Rhythm station: clapping and reading, crotchets, quavers and rests.",
-                "Left hand station: drones and repeated patterns, in time."
-              ],
-              "text": ""
-            },
-            {
-              "type": "activity",
-              "title": "Your task",
-              "text": "Ten minutes at each station. Before you start, write down the one thing you most need to fix. At the end, write down whether you fixed it.",
-              "items": []
-            },
-            {
-              "type": "table",
-              "heading": "Key words so far",
-              "headers": [
-                "Key word",
-                "What it means"
-              ],
-              "rows": [
-                [
-                  "Beat",
-                  ""
-                ],
-                [
-                  "Rhythm",
-                  ""
-                ],
-                [
-                  "Crotchet",
-                  ""
-                ],
-                [
-                  "Quaver",
-                  ""
-                ],
-                [
-                  "Drone",
-                  ""
-                ],
-                [
-                  "Accompaniment",
-                  ""
-                ]
-              ]
-            },
-            {
-              "type": "support",
-              "title": "Need a hand? Pick the smallest thing",
-              "text": "Do not write down get better at keyboard. Write down bar three, left hand, keeps coming in late. You can fix a problem that small in ten minutes.",
-              "items": []
-            },
-            {
-              "type": "extension",
-              "text": "Design a fourth station for the class. What skill would it work on, what would students actually do, and how would they know they had improved?",
-              "items": []
-            },
-            {
-              "type": "exit",
-              "text": "Name the one thing you improved today."
-            }
-          ],
-          "wall": [
-            {
-              "item": "Technique",
-              "to": "hear_it"
-            },
-            {
-              "item": "rhythm-dictation",
-              "to": "hear_it"
-            }
-          ]
-        },
-        {
-          "number": 12,
           "title": "Ode to Joy",
           "assessed": false,
           "intention": "We are learning to coordinate melody and accompaniment in a new piece.",
@@ -1495,11 +1404,19 @@
             {
               "item": "step-leap-repeat",
               "to": "hear_it"
+            },
+            {
+              "item": "Technique",
+              "to": "hear_it"
+            },
+            {
+              "item": "rhythm-dictation",
+              "to": "hear_it"
             }
           ]
         },
         {
-          "number": 13,
+          "number": 12,
           "title": "The C Major Scale, Right Hand",
           "assessed": false,
           "intention": "We are learning to perform a C major scale with correct fingering.",
@@ -1600,7 +1517,7 @@
           ]
         },
         {
-          "number": 14,
+          "number": 13,
           "title": "The C Major Scale, Left Hand",
           "assessed": false,
           "intention": "We are learning to perform a C major scale with our left hand.",
@@ -1689,7 +1606,7 @@
           ]
         },
         {
-          "number": 15,
+          "number": 14,
           "title": "Hands Together",
           "assessed": false,
           "intention": "We are learning to perform a C major scale hands together.",
@@ -1752,11 +1669,371 @@
     {
       "letter": "D",
       "name": "Refine and Rehearse",
-      "from": 16,
-      "to": 20,
+      "from": 15,
+      "to": 16,
       "lessons": [
         {
+          "number": 15,
+          "title": "Morning Mood",
+          "assessed": false,
+          "intention": "We are learning to refine our skills and choose our repertoire.",
+          "criteria": [
+            "I can identify my strengths and weaknesses in keyboard skills."
+          ],
+          "blocks": [
+            {
+              "type": "listen",
+              "heading": "The piece, as Grieg wrote it",
+              "tracks": [
+                {
+                  "title": "Grieg, Morning Mood from Peer Gynt - Seattle Symphony",
+                  "embed": "aMs0rNtBZJk"
+                }
+              ]
+            },
+            {
+              "type": "prose",
+              "title": "Say it out loud.",
+              "text": "How does it feel? Which elements make it feel like that? Answer as a class before you move on. The feel chart on the wall has words if you need them."
+            },
+            {
+              "type": "media",
+              "embed": "LNVBi1DN-mw",
+              "brief": "This is the keyboard version. It's the same tune, but slower and simpler."
+            },
+            {
+              "type": "prose",
+              "title": "The other option.",
+              "text": "Morning Mood is the second piece available in the skills test. It is more of a stretch than Ode to Joy and it rewards expression more, because the tune is one idea repeated at different heights rather than a new idea each bar."
+            },
+            {
+              "type": "activity",
+              "title": "Your task",
+              "text": "Practise in your own order and spend the most time on your weakest skill. Then decide which piece you are taking into the skills test, and tell your teacher.",
+              "items": []
+            },
+            {
+              "type": "definition",
+              "terms": [
+                "Expression"
+              ],
+              "text": "The detail that shapes mood and style: how loud, how smooth, how much you shape a phrase, rather than only playing the right notes."
+            },
+            {
+              "type": "table",
+              "heading": "Where you are up to",
+              "headers": [
+                "Skill",
+                "Confident",
+                "Getting there",
+                "Needs work"
+              ],
+              "rows": [
+                [
+                  "Right hand melody",
+                  "",
+                  "",
+                  ""
+                ],
+                [
+                  "Left hand accompaniment",
+                  "",
+                  "",
+                  ""
+                ],
+                [
+                  "Hands together",
+                  "",
+                  "",
+                  ""
+                ],
+                [
+                  "C major scale",
+                  "",
+                  "",
+                  ""
+                ],
+                [
+                  "Own choice piece",
+                  "",
+                  "",
+                  ""
+                ]
+              ]
+            },
+            {
+              "type": "support",
+              "title": "Need a hand? Be honest in the table",
+              "text": "The table is only useful if you tell the truth in it. Marking everything confident means you get no help, and the skills test will find out anyway.",
+              "items": []
+            },
+            {
+              "type": "extension",
+              "text": "Listen to two different orchestras play Morning Mood and describe what each one does differently with dynamics and tempo.",
+              "items": []
+            },
+            {
+              "type": "exit",
+              "text": "Which piece are you taking into the skills test, and why that one?"
+            }
+          ],
+          "wall": [
+            {
+              "item": "Expression",
+              "to": "met_it"
+            },
+            {
+              "item": "Dynamics",
+              "to": "hear_it"
+            },
+            {
+              "item": "Technique",
+              "to": "explain_it"
+            }
+          ]
+        },
+        {
           "number": 16,
+          "title": "Listening and Notation Revision",
+          "assessed": false,
+          "intention": "We are learning to prepare for the listening and notation quiz.",
+          "criteria": [
+            "I can identify pitch movement and accurately notate short rhythms."
+          ],
+          "blocks": [
+            {
+              "type": "prose",
+              "title": "What the quiz asks you to do.",
+              "text": "There are two parts, and you've done both all term. You hear a melody and say whether it moves by step, leap or repeat. You hear a rhythm and write it down. There's nothing new in it."
+            },
+            {
+              "type": "list",
+              "title": "Contour in one listen",
+              "items": [
+                "Is the last note higher or lower than the first?",
+                "Does it move in small moves or big jumps?",
+                "Does anything come back?",
+                "Draw the line before you write the word."
+              ],
+              "text": ""
+            },
+            {
+              "type": "activity",
+              "title": "Your task",
+              "text": "Six contour examples and four rhythm dictations, run as a practice quiz. Mark your own, then work out which of the two halves needs your revision time.",
+              "items": []
+            },
+            {
+              "type": "table",
+              "heading": "Contour practice",
+              "headers": [
+                "Example",
+                "Step, leap or repeat?"
+              ],
+              "rows": [
+                [
+                  "1",
+                  ""
+                ],
+                [
+                  "2",
+                  ""
+                ],
+                [
+                  "3",
+                  ""
+                ],
+                [
+                  "4",
+                  ""
+                ],
+                [
+                  "5",
+                  ""
+                ],
+                [
+                  "6",
+                  ""
+                ]
+              ]
+            },
+            {
+              "type": "definition",
+              "terms": [
+                "Dictation"
+              ],
+              "text": "Writing down music you hear rather than music you read. Rhythmic dictation is the version you are doing: hear it, count it, notate it."
+            },
+            {
+              "type": "support",
+              "title": "Need a hand? Answer out loud",
+              "text": "You can answer the contour questions by pointing up, down or flat, and the rhythm questions by clapping them back before you write anything. Ask your teacher if you would rather work that way.",
+              "items": []
+            },
+            {
+              "type": "extension",
+              "text": "Take down a dictation that includes both pitch and rhythm, not just rhythm, written on the treble staff.",
+              "items": []
+            },
+            {
+              "type": "exit",
+              "text": "Step, leap or repeat: which one has the flattest contour?"
+            }
+          ],
+          "wall": [
+            {
+              "item": "step-leap-repeat",
+              "to": "explain_it"
+            },
+            {
+              "item": "rhythm-dictation",
+              "to": "explain_it"
+            },
+            {
+              "item": "Contour",
+              "to": "explain_it"
+            },
+            {
+              "item": "Rhythm",
+              "to": "explain_it"
+            },
+            {
+              "item": "right-hand-melody",
+              "to": "explain_it"
+            },
+            {
+              "item": "left-hand-part",
+              "to": "explain_it"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "E",
+      "name": "Test and Beyond",
+      "from": 17,
+      "to": 22,
+      "lessons": [
+        {
+          "number": 17,
+          "title": "Keyboard Skills Test",
+          "assessed": true,
+          "intention": "We are learning to demonstrate our keyboard skills.",
+          "criteria": [
+            "I can perform a right hand melody, a left hand accompaniment, both hands together, and a C major scale."
+          ],
+          "blocks": [
+            {
+              "type": "prose",
+              "title": "This lesson is assessed.",
+              "text": "Play any skill you haven't done for your teacher yet, or have another go at one. Your latest mark counts, and everything has to be done by the end of Week 8. It's marked against the rubric on your task notification."
+            },
+            {
+              "type": "list",
+              "title": "What you are marked on",
+              "items": [
+                "Accuracy - right notes, right rhythm, steady tempo",
+                "Technique - hand position, posture and consistent fingering",
+                "Fluency - the performance keeps going rather than restarting",
+                "Coordination - the two hands hold together"
+              ],
+              "text": ""
+            },
+            {
+              "type": "prose",
+              "title": "Audience.",
+              "text": "Respectful listening is part of the lesson. No talking, no phones, and applaud everyone."
+            },
+            {
+              "type": "prose",
+              "title": "Adjustments available",
+              "text": "A shortened sequence, hands separately rather than together, or a smaller range on the scale are all valid submissions. Speak to your teacher before the lesson rather than on the day."
+            },
+            {
+              "type": "prose",
+              "title": "Going further",
+              "text": "Present the scale hands together over two octaves, or carry dynamics and phrasing across the whole sequence rather than only in your own choice piece."
+            }
+          ],
+          "wall": [
+            {
+              "item": "right-hand-melody",
+              "to": "own_it"
+            },
+            {
+              "item": "left-hand-part",
+              "to": "own_it"
+            },
+            {
+              "item": "c-major-scale",
+              "to": "own_it"
+            },
+            {
+              "item": "Technique",
+              "to": "own_it"
+            }
+          ]
+        },
+        {
+          "number": 18,
+          "title": "Own Choice Piece and Listening Quiz",
+          "assessed": true,
+          "intention": "We are learning to demonstrate our individual skills and understanding.",
+          "criteria": [
+            "I can perform my own choice piece.",
+            "I can identify pitch movement and notate short rhythms in a quiz."
+          ],
+          "blocks": [
+            {
+              "type": "prose",
+              "title": "This lesson is assessed.",
+              "text": "Two parts. You perform the piece you chose, then you complete the listening and notation quiz. Both are marked."
+            },
+            {
+              "type": "list",
+              "title": "What you are marked on",
+              "items": [
+                "Own choice piece - accuracy, fluency and expression",
+                "Listening - identifying step, leap and repeat",
+                "Note reading - naming treble clef notes, including middle C",
+                "Notation - writing down rhythms with semibreves, minims, crotchets, quavers and rests"
+              ],
+              "text": ""
+            },
+            {
+              "type": "prose",
+              "title": "Audience.",
+              "text": "Respectful listening is part of the lesson. No talking, no phones, and applaud everyone."
+            },
+            {
+              "type": "prose",
+              "title": "Adjustments available",
+              "text": "An excerpt rather than a full piece, oral answers instead of written ones, and a simplified dictation are all available. Arrange it with your teacher beforehand."
+            },
+            {
+              "type": "prose",
+              "title": "Going further",
+              "text": "Justify your interpretation. Explain why you played a phrase the way you did, and what you wanted the audience to hear in it."
+            }
+          ],
+          "wall": [
+            {
+              "item": "Expression",
+              "to": "own_it"
+            },
+            {
+              "item": "step-leap-repeat",
+              "to": "own_it"
+            },
+            {
+              "item": "rhythm-dictation",
+              "to": "own_it"
+            }
+          ]
+        },
+        {
+          "number": 19,
           "title": "Write a Four Bar Rhythm",
           "assessed": false,
           "intention": "We are learning to compose and perform short rhythmic patterns.",
@@ -1890,534 +2167,7 @@
           ]
         },
         {
-          "number": 17,
-          "title": "Morning Mood",
-          "assessed": false,
-          "intention": "We are learning to refine our skills and choose our repertoire.",
-          "criteria": [
-            "I can identify my strengths and weaknesses in keyboard skills."
-          ],
-          "blocks": [
-            {
-              "type": "listen",
-              "heading": "The piece, as Grieg wrote it",
-              "tracks": [
-                {
-                  "title": "Grieg, Morning Mood from Peer Gynt - Seattle Symphony",
-                  "embed": "aMs0rNtBZJk"
-                }
-              ]
-            },
-            {
-              "type": "prose",
-              "title": "Say it out loud.",
-              "text": "How does it feel? Which elements make it feel like that? Answer as a class before you move on. The feel chart on the wall has words if you need them."
-            },
-            {
-              "type": "media",
-              "embed": "LNVBi1DN-mw",
-              "brief": "This is the keyboard version. It's the same tune, but slower and simpler."
-            },
-            {
-              "type": "prose",
-              "title": "The other option.",
-              "text": "Morning Mood is the second piece available in the skills test. It is more of a stretch than Ode to Joy and it rewards expression more, because the tune is one idea repeated at different heights rather than a new idea each bar."
-            },
-            {
-              "type": "activity",
-              "title": "Your task",
-              "text": "Work the stations again, but this time choose your own order and spend the most time on your weakest skill. Then decide which piece you are taking into the skills test, and tell your teacher.",
-              "items": []
-            },
-            {
-              "type": "definition",
-              "terms": [
-                "Expression"
-              ],
-              "text": "The detail that shapes mood and style: how loud, how smooth, how much you shape a phrase, rather than only playing the right notes."
-            },
-            {
-              "type": "table",
-              "heading": "Where you are up to",
-              "headers": [
-                "Skill",
-                "Confident",
-                "Getting there",
-                "Needs work"
-              ],
-              "rows": [
-                [
-                  "Right hand melody",
-                  "",
-                  "",
-                  ""
-                ],
-                [
-                  "Left hand accompaniment",
-                  "",
-                  "",
-                  ""
-                ],
-                [
-                  "Hands together",
-                  "",
-                  "",
-                  ""
-                ],
-                [
-                  "C major scale",
-                  "",
-                  "",
-                  ""
-                ],
-                [
-                  "Own choice piece",
-                  "",
-                  "",
-                  ""
-                ]
-              ]
-            },
-            {
-              "type": "support",
-              "title": "Need a hand? Be honest in the table",
-              "text": "The table is only useful if you tell the truth in it. Marking everything confident means you get no help, and the skills test will find out anyway.",
-              "items": []
-            },
-            {
-              "type": "extension",
-              "text": "Listen to two different orchestras play Morning Mood and describe what each one does differently with dynamics and tempo.",
-              "items": []
-            },
-            {
-              "type": "exit",
-              "text": "Which piece are you taking into the skills test, and why that one?"
-            }
-          ],
-          "wall": [
-            {
-              "item": "Expression",
-              "to": "met_it"
-            },
-            {
-              "item": "Dynamics",
-              "to": "hear_it"
-            }
-          ]
-        },
-        {
-          "number": 18,
-          "title": "Trial Run",
-          "assessed": false,
-          "intention": "We are learning to prepare for our skills test.",
-          "criteria": [
-            "I can perform the assessment skills sequence under practice conditions."
-          ],
-          "blocks": [
-            {
-              "type": "prose",
-              "title": "Practice run.",
-              "text": "Today you do the whole sequence in order, in front of one other person, marked against the same rubric your teacher will use. It doesn't count. The point is to find out now what falls apart."
-            },
-            {
-              "type": "list",
-              "title": "The sequence, in order",
-              "items": [
-                "Right hand melody.",
-                "Left hand accompaniment.",
-                "Melody and accompaniment together.",
-                "C major scale, one octave, hands separately or together.",
-                "Your own choice piece."
-              ],
-              "text": ""
-            },
-            {
-              "type": "activity",
-              "title": "Your task",
-              "text": "In pairs. One performs the full sequence, the other marks it against the rubric and writes down one specific thing to fix. Then swap. Specific means bar and hand, not it was good.",
-              "items": []
-            },
-            {
-              "type": "table",
-              "heading": "Peer feedback",
-              "headers": [
-                "Skill",
-                "What went well",
-                "One thing to fix"
-              ],
-              "rows": [
-                [
-                  "Right hand melody",
-                  "",
-                  ""
-                ],
-                [
-                  "Left hand accompaniment",
-                  "",
-                  ""
-                ],
-                [
-                  "Hands together",
-                  "",
-                  ""
-                ],
-                [
-                  "C major scale",
-                  "",
-                  ""
-                ],
-                [
-                  "Own choice piece",
-                  "",
-                  ""
-                ]
-              ]
-            },
-            {
-              "type": "support",
-              "title": "Need a hand? Perform to one person",
-              "text": "If the audience is the hard part rather than the playing, ask to perform to your teacher alone, or to face away from the room. Do the run through either way. Skipping it does not make the test easier.",
-              "items": []
-            },
-            {
-              "type": "extension",
-              "text": "Perform your sequence to a small group rather than one partner, and take three pieces of feedback rather than one.",
-              "items": []
-            },
-            {
-              "type": "exit",
-              "text": "What is the one thing you are going to fix before the test?"
-            }
-          ],
-          "wall": [
-            {
-              "item": "right-hand-melody",
-              "to": "explain_it"
-            },
-            {
-              "item": "left-hand-part",
-              "to": "explain_it"
-            }
-          ]
-        },
-        {
-          "number": 19,
-          "title": "Listening and Notation Revision",
-          "assessed": false,
-          "intention": "We are learning to prepare for the listening and notation quiz.",
-          "criteria": [
-            "I can identify pitch movement and accurately notate short rhythms."
-          ],
-          "blocks": [
-            {
-              "type": "prose",
-              "title": "What the quiz asks you to do.",
-              "text": "There are two parts, and you've done both all term. You hear a melody and say whether it moves by step, leap or repeat. You hear a rhythm and write it down. There's nothing new in it."
-            },
-            {
-              "type": "list",
-              "title": "Contour in one listen",
-              "items": [
-                "Is the last note higher or lower than the first?",
-                "Does it move in small moves or big jumps?",
-                "Does anything come back?",
-                "Draw the line before you write the word."
-              ],
-              "text": ""
-            },
-            {
-              "type": "activity",
-              "title": "Your task",
-              "text": "Six contour examples and four rhythm dictations, run as a practice quiz. Mark your own, then work out which of the two halves needs your revision time.",
-              "items": []
-            },
-            {
-              "type": "table",
-              "heading": "Contour practice",
-              "headers": [
-                "Example",
-                "Step, leap or repeat?"
-              ],
-              "rows": [
-                [
-                  "1",
-                  ""
-                ],
-                [
-                  "2",
-                  ""
-                ],
-                [
-                  "3",
-                  ""
-                ],
-                [
-                  "4",
-                  ""
-                ],
-                [
-                  "5",
-                  ""
-                ],
-                [
-                  "6",
-                  ""
-                ]
-              ]
-            },
-            {
-              "type": "definition",
-              "terms": [
-                "Dictation"
-              ],
-              "text": "Writing down music you hear rather than music you read. Rhythmic dictation is the version you are doing: hear it, count it, notate it."
-            },
-            {
-              "type": "support",
-              "title": "Need a hand? Answer out loud",
-              "text": "You can answer the contour questions by pointing up, down or flat, and the rhythm questions by clapping them back before you write anything. Ask your teacher if you would rather work that way.",
-              "items": []
-            },
-            {
-              "type": "extension",
-              "text": "Take down a dictation that includes both pitch and rhythm, not just rhythm, written on the treble staff.",
-              "items": []
-            },
-            {
-              "type": "exit",
-              "text": "Step, leap or repeat: which one has the flattest contour?"
-            }
-          ],
-          "wall": [
-            {
-              "item": "step-leap-repeat",
-              "to": "explain_it"
-            },
-            {
-              "item": "rhythm-dictation",
-              "to": "explain_it"
-            },
-            {
-              "item": "Contour",
-              "to": "explain_it"
-            },
-            {
-              "item": "Rhythm",
-              "to": "explain_it"
-            }
-          ]
-        },
-        {
           "number": 20,
-          "title": "Dress Rehearsal",
-          "assessed": false,
-          "intention": "We are learning to demonstrate readiness for the assessment.",
-          "criteria": [
-            "I can perform all of the assessment skills in sequence."
-          ],
-          "blocks": [
-            {
-              "type": "prose",
-              "title": "Full run, no stopping.",
-              "text": "Today you play everything in order without going back to fix anything. In the test you get one go at each skill, so today you practise carrying on after a mistake."
-            },
-            {
-              "type": "list",
-              "title": "What your teacher is checking",
-              "items": [
-                "That you know the order of the sequence without being prompted.",
-                "That your own choice piece is chosen, approved and learned.",
-                "That your scale has a fingering you can repeat, not one you invent each time.",
-                "That a wrong note does not stop the performance."
-              ],
-              "text": ""
-            },
-            {
-              "type": "activity",
-              "title": "Your task",
-              "text": "Perform the full sequence under timed conditions. If something goes wrong, keep going. Afterwards, write down the one bar you would most like another week on.",
-              "items": []
-            },
-            {
-              "type": "table",
-              "heading": "Key words so far",
-              "headers": [
-                "Key word",
-                "What it means"
-              ],
-              "rows": [
-                [
-                  "Ostinato",
-                  ""
-                ],
-                [
-                  "Expression",
-                  ""
-                ],
-                [
-                  "Technique",
-                  ""
-                ],
-                [
-                  "Bass clef",
-                  ""
-                ],
-                [
-                  "Dictation",
-                  ""
-                ]
-              ]
-            },
-            {
-              "type": "support",
-              "title": "Need a hand? Shorten the run",
-              "text": "A shortened sequence is a valid submission. Talk to your teacher before the test about which skills you're presenting and in what form, so it's agreed before the day.",
-              "items": []
-            },
-            {
-              "type": "extension",
-              "text": "Perform your sequence for another class group, or record it and mark your own recording against the rubric as if it belonged to someone else.",
-              "items": []
-            },
-            {
-              "type": "exit",
-              "text": "Which bar would you most like another week on?"
-            }
-          ],
-          "wall": [
-            {
-              "item": "Technique",
-              "to": "explain_it"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "letter": "E",
-      "name": "Test and Beyond",
-      "from": 21,
-      "to": 25,
-      "lessons": [
-        {
-          "number": 21,
-          "title": "Keyboard Skills Test",
-          "assessed": true,
-          "intention": "We are learning to demonstrate our keyboard skills.",
-          "criteria": [
-            "I can perform a right hand melody, a left hand accompaniment, both hands together, and a C major scale."
-          ],
-          "blocks": [
-            {
-              "type": "prose",
-              "title": "This lesson is assessed.",
-              "text": "Play any skill you haven't done for your teacher yet, or have another go at one. Your latest mark counts, and everything has to be done by the end of Week 8. It's marked against the rubric you have been using since Lesson 17."
-            },
-            {
-              "type": "list",
-              "title": "What you are marked on",
-              "items": [
-                "Accuracy - right notes, right rhythm, steady tempo",
-                "Technique - hand position, posture and consistent fingering",
-                "Fluency - the performance keeps going rather than restarting",
-                "Coordination - the two hands hold together"
-              ],
-              "text": ""
-            },
-            {
-              "type": "prose",
-              "title": "Audience.",
-              "text": "Respectful listening is part of the lesson. No talking, no phones, and applaud everyone."
-            },
-            {
-              "type": "prose",
-              "title": "Adjustments available",
-              "text": "A shortened sequence, hands separately rather than together, or a smaller range on the scale are all valid submissions. Speak to your teacher before the lesson rather than on the day."
-            },
-            {
-              "type": "prose",
-              "title": "Going further",
-              "text": "Present the scale hands together over two octaves, or carry dynamics and phrasing across the whole sequence rather than only in your own choice piece."
-            }
-          ],
-          "wall": [
-            {
-              "item": "right-hand-melody",
-              "to": "own_it"
-            },
-            {
-              "item": "left-hand-part",
-              "to": "own_it"
-            },
-            {
-              "item": "c-major-scale",
-              "to": "own_it"
-            },
-            {
-              "item": "Technique",
-              "to": "own_it"
-            }
-          ]
-        },
-        {
-          "number": 22,
-          "title": "Own Choice Piece and Listening Quiz",
-          "assessed": true,
-          "intention": "We are learning to demonstrate our individual skills and understanding.",
-          "criteria": [
-            "I can perform my own choice piece.",
-            "I can identify pitch movement and notate short rhythms in a quiz."
-          ],
-          "blocks": [
-            {
-              "type": "prose",
-              "title": "This lesson is assessed.",
-              "text": "Two parts. You perform the piece you chose, then you complete the listening and notation quiz. Both are marked."
-            },
-            {
-              "type": "list",
-              "title": "What you are marked on",
-              "items": [
-                "Own choice piece - accuracy, fluency and expression",
-                "Listening - identifying step, leap and repeat",
-                "Note reading - naming treble clef notes, including middle C",
-                "Notation - writing down rhythms with semibreves, minims, crotchets, quavers and rests"
-              ],
-              "text": ""
-            },
-            {
-              "type": "prose",
-              "title": "Audience.",
-              "text": "Respectful listening is part of the lesson. No talking, no phones, and applaud everyone."
-            },
-            {
-              "type": "prose",
-              "title": "Adjustments available",
-              "text": "An excerpt rather than a full piece, oral answers instead of written ones, and a simplified dictation are all available. Arrange it with your teacher beforehand."
-            },
-            {
-              "type": "prose",
-              "title": "Going further",
-              "text": "Justify your interpretation. Explain why you played a phrase the way you did, and what you wanted the audience to hear in it."
-            }
-          ],
-          "wall": [
-            {
-              "item": "Expression",
-              "to": "own_it"
-            },
-            {
-              "item": "step-leap-repeat",
-              "to": "own_it"
-            },
-            {
-              "item": "rhythm-dictation",
-              "to": "own_it"
-            }
-          ]
-        },
-        {
-          "number": 23,
           "title": "Keyboard Challenges",
           "assessed": false,
           "intention": "We are learning to celebrate our skills through challenges.",
@@ -2471,7 +2221,7 @@
           ]
         },
         {
-          "number": 24,
+          "number": 21,
           "title": "The Group Jingle",
           "assessed": false,
           "intention": "We are learning to compose collaboratively.",
@@ -2564,7 +2314,7 @@
           ]
         },
         {
-          "number": 25,
+          "number": 22,
           "title": "Wrap-Up and Reflection",
           "assessed": false,
           "intention": "We are learning to reflect on our progress and set a goal for next term.",
@@ -2575,7 +2325,7 @@
             {
               "type": "prose",
               "title": "Ten weeks ago.",
-              "text": "In Lesson 1 you were working out which sounds were high and which were low. By Lesson 21 you performed a melody, an accompaniment, both hands together and a scale, for a mark."
+              "text": "In Lesson 1 you were working out which sounds were high and which were low. By Lesson 17 you performed a melody, an accompaniment, both hands together and a scale, for a mark."
             },
             {
               "type": "table",

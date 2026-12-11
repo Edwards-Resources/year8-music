@@ -418,8 +418,16 @@
     },
     {
      "n": 11,
-     "title": "Practice Stations",
+     "title": "Ode to Joy",
      "cues": [
+      {
+       "id": "y8.keyboard.w.dynamics",
+       "to": "met_it"
+      },
+      {
+       "id": "y8.keyboard.g.step-leap-repeat",
+       "to": "hear_it"
+      },
       {
        "id": "y8.keyboard.w.technique",
        "to": "hear_it"
@@ -432,20 +440,6 @@
     },
     {
      "n": 12,
-     "title": "Ode to Joy",
-     "cues": [
-      {
-       "id": "y8.keyboard.w.dynamics",
-       "to": "met_it"
-      },
-      {
-       "id": "y8.keyboard.g.step-leap-repeat",
-       "to": "hear_it"
-      }
-     ]
-    },
-    {
-     "n": 13,
      "title": "The C Major Scale, Right Hand",
      "cues": [
       {
@@ -459,7 +453,7 @@
      ]
     },
     {
-     "n": 14,
+     "n": 13,
      "title": "The C Major Scale, Left Hand",
      "cues": [
       {
@@ -469,7 +463,7 @@
      ]
     },
     {
-     "n": 15,
+     "n": 14,
      "title": "Hands Together",
      "cues": [
       {
@@ -479,29 +473,7 @@
      ]
     },
     {
-     "n": 16,
-     "title": "Write a Four Bar Rhythm",
-     "cues": [
-      {
-       "id": "y8.keyboard.g.four-bar-rhythm",
-       "to": "met_it"
-      },
-      {
-       "id": "y8.keyboard.w.crotchet",
-       "to": "explain_it"
-      },
-      {
-       "id": "y8.keyboard.w.quaver",
-       "to": "explain_it"
-      },
-      {
-       "id": "y8.keyboard.w.rest",
-       "to": "explain_it"
-      }
-     ]
-    },
-    {
-     "n": 17,
+     "n": 15,
      "title": "Morning Mood",
      "cues": [
       {
@@ -511,25 +483,15 @@
       {
        "id": "y8.keyboard.w.dynamics",
        "to": "hear_it"
-      }
-     ]
-    },
-    {
-     "n": 18,
-     "title": "Trial Run",
-     "cues": [
-      {
-       "id": "y8.keyboard.g.right-hand-melody",
-       "to": "explain_it"
       },
       {
-       "id": "y8.keyboard.g.left-hand-part",
+       "id": "y8.keyboard.w.technique",
        "to": "explain_it"
       }
      ]
     },
     {
-     "n": 19,
+     "n": 16,
      "title": "Listening and Notation Revision",
      "cues": [
       {
@@ -547,21 +509,19 @@
       {
        "id": "y8.keyboard.w.rhythm",
        "to": "explain_it"
-      }
-     ]
-    },
-    {
-     "n": 20,
-     "title": "Dress Rehearsal",
-     "cues": [
+      },
       {
-       "id": "y8.keyboard.w.technique",
+       "id": "y8.keyboard.g.right-hand-melody",
+       "to": "explain_it"
+      },
+      {
+       "id": "y8.keyboard.g.left-hand-part",
        "to": "explain_it"
       }
      ]
     },
     {
-     "n": 21,
+     "n": 17,
      "title": "Keyboard Skills Test",
      "cues": [
       {
@@ -583,7 +543,7 @@
      ]
     },
     {
-     "n": 22,
+     "n": 18,
      "title": "Own Choice Piece and Listening Quiz",
      "cues": [
       {
@@ -601,7 +561,29 @@
      ]
     },
     {
-     "n": 23,
+     "n": 19,
+     "title": "Write a Four Bar Rhythm",
+     "cues": [
+      {
+       "id": "y8.keyboard.g.four-bar-rhythm",
+       "to": "met_it"
+      },
+      {
+       "id": "y8.keyboard.w.crotchet",
+       "to": "explain_it"
+      },
+      {
+       "id": "y8.keyboard.w.quaver",
+       "to": "explain_it"
+      },
+      {
+       "id": "y8.keyboard.w.rest",
+       "to": "explain_it"
+      }
+     ]
+    },
+    {
+     "n": 20,
      "title": "Keyboard Challenges",
      "cues": [
       {
@@ -611,7 +593,7 @@
      ]
     },
     {
-     "n": 24,
+     "n": 21,
      "title": "The Group Jingle",
      "cues": [
       {
@@ -629,7 +611,7 @@
      ]
     },
     {
-     "n": 25,
+     "n": 22,
      "title": "Wrap-Up and Reflection",
      "cues": []
     }

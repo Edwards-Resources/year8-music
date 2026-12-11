@@ -461,7 +461,7 @@
       "letter": "B",
       "name": "Fluency and Orchestral Colour",
       "from": 6,
-      "to": 10,
+      "to": 9,
       "lessons": [
         {
           "number": 6,
@@ -774,125 +774,17 @@
               "text": "Which playing position gave you the brightest timbre?"
             }
           ]
-        },
-        {
-          "number": 10,
-          "title": "Mock Listening Quiz",
-          "assessed": false,
-          "intention": "We are learning to prepare for the listening assessment.",
-          "criteria": [
-            "I can identify at least four instruments correctly.",
-            "I can apply accurate timbre vocabulary to what I hear."
-          ],
-          "blocks": [
-            {
-              "type": "prose",
-              "title": "Practice quiz",
-              "text": "Today's quiz works the same way as the one in Week 7. You hear short excerpts with no visuals, name the instrument and describe its timbre. It doesn't count towards your mark, so use it to find out what you know."
-            },
-            {
-              "type": "table",
-              "headers": [
-                "Excerpt",
-                "Instrument",
-                "Timbre word"
-              ],
-              "rows": [
-                [
-                  "1",
-                  "",
-                  ""
-                ],
-                [
-                  "2",
-                  "",
-                  ""
-                ],
-                [
-                  "3",
-                  "",
-                  ""
-                ],
-                [
-                  "4",
-                  "",
-                  ""
-                ],
-                [
-                  "5",
-                  "",
-                  ""
-                ]
-              ],
-              "heading": "Your quiz answers"
-            },
-            {
-              "type": "activity",
-              "title": "Your task",
-              "text": "Complete the mock quiz individually, then mark your own against your teacher's answers. Circle any instrument you got wrong and note what tricked you.",
-              "items": []
-            },
-            {
-              "type": "table",
-              "headers": [
-                "Key word",
-                "What it means"
-              ],
-              "rows": [
-                [
-                  "Fret",
-                  ""
-                ],
-                [
-                  "Riff",
-                  ""
-                ],
-                [
-                  "String Family",
-                  ""
-                ],
-                [
-                  "Brass Family",
-                  ""
-                ],
-                [
-                  "Percussion Family",
-                  ""
-                ],
-                [
-                  "Picking",
-                  ""
-                ]
-              ],
-              "heading": "Key words so far"
-            },
-            {
-              "type": "support",
-              "title": "Need a hand? Rule two out first",
-              "text": "If you're not sure, rule out the family first: is it strings, woodwind, brass or percussion? Naming the exact instrument is much easier once you've narrowed the family down.",
-              "items": []
-            },
-            {
-              "type": "extension",
-              "text": "For the instrument you found hardest to identify, research one feature of how it's played that explains its particular timbre.",
-              "items": []
-            },
-            {
-              "type": "exit",
-              "text": "How many did you get right, and which family gave you the most trouble?"
-            }
-          ]
         }
       ]
     },
     {
       "letter": "C",
       "name": "Chords and World Instruments",
-      "from": 11,
-      "to": 15,
+      "from": 10,
+      "to": 14,
       "lessons": [
         {
-          "number": 11,
+          "number": 10,
           "title": "Your First Open Chords",
           "assessed": false,
           "intention": "We are learning to play E minor and A minor open chords.",
@@ -960,7 +852,7 @@
           ]
         },
         {
-          "number": 12,
+          "number": 11,
           "title": "Strumming in 4/4",
           "assessed": false,
           "intention": "We are learning to strum a steady pattern in 4/4 time.",
@@ -1021,7 +913,7 @@
           ]
         },
         {
-          "number": 13,
+          "number": 12,
           "title": "G and C, and Your First Progression",
           "assessed": false,
           "intention": "We are learning to play G and C chords and move between them fluently.",
@@ -1097,7 +989,7 @@
           ]
         },
         {
-          "number": 14,
+          "number": 13,
           "title": "Instruments of the World",
           "assessed": false,
           "intention": "We are learning to identify world instruments and describe their timbre.",
@@ -1199,7 +1091,7 @@
           ]
         },
         {
-          "number": 15,
+          "number": 14,
           "title": "Progressions and Global Listening",
           "assessed": false,
           "intention": "We are learning to connect performance skills with global listening knowledge.",
@@ -1216,7 +1108,7 @@
             {
               "type": "activity",
               "title": "Your task",
-              "text": "Rehearse your progression in role pairs, then listen to a short excerpt of world music and describe its timbre using vocabulary from Lesson 14. Discuss with your group: does guitar timbre imitate or contrast with what you heard?",
+              "text": "Rehearse your progression in role pairs, then listen to a short excerpt of world music and describe its timbre using vocabulary from Lesson 13. Discuss with your group: does guitar timbre imitate or contrast with what you heard?",
               "items": []
             },
             {
@@ -1293,228 +1185,11 @@
     {
       "letter": "D",
       "name": "Rehearse and Refine",
-      "from": 16,
-      "to": 20,
+      "from": 15,
+      "to": 15,
       "lessons": [
         {
-          "number": 16,
-          "title": "Bringing It Together",
-          "assessed": false,
-          "intention": "We are learning to strengthen our performance skills across riffs and chords.",
-          "criteria": [
-            "I can demonstrate fluency with either a riff or a chord progression.",
-            "I can identify what still needs rehearsal before the assessment."
-          ],
-          "blocks": [
-            {
-              "type": "prose",
-              "title": "Choosing what to perform",
-              "text": "From Week 7 you can perform a riff, a chord progression, or a short song excerpt for your assessment. Today you practise whichever one you're leaning towards and keep a rehearsal log of what's improving."
-            },
-            {
-              "type": "list",
-              "title": "A useful warm-up",
-              "items": [
-                "Run a single-string riff, slow to fast.",
-                "Rotate through your chord progressions in pairs.",
-                "Note in your log what you practised and what still needs work.",
-                "Play along with a backing track to check your tempo."
-              ],
-              "text": ""
-            },
-            {
-              "type": "activity",
-              "title": "Your task",
-              "text": "Choose a riff or a chord progression to focus on today. Warm up, rehearse it against a backing track, and fill in your rehearsal log honestly.",
-              "items": []
-            },
-            {
-              "type": "table",
-              "headers": [
-                "What I practised",
-                "What needs refining"
-              ],
-              "rows": [
-                [
-                  "",
-                  ""
-                ],
-                [
-                  "",
-                  ""
-                ],
-                [
-                  "",
-                  ""
-                ]
-              ],
-              "heading": "Your rehearsal log"
-            },
-            {
-              "type": "support",
-              "title": "Need a hand? Pick one thing",
-              "text": "Don't try to fix everything today. Pick the single weakest bar or chord change and spend the whole lesson only on that.",
-              "items": []
-            },
-            {
-              "type": "extension",
-              "text": "Add dynamics or tone variation to your riff or progression, changing volume or picking position as you play through it.",
-              "items": []
-            },
-            {
-              "type": "exit",
-              "text": "What is the one thing your rehearsal log says still needs work?"
-            }
-          ]
-        },
-        {
-          "number": 17,
-          "title": "Performance Skills",
-          "assessed": false,
-          "intention": "We are learning to prepare for performance through rehearsal and feedback.",
-          "criteria": [
-            "I can demonstrate correct tuning, posture and confident presentation.",
-            "I can give specific feedback on a peer's performance."
-          ],
-          "blocks": [
-            {
-              "type": "prose",
-              "title": "Presenting your performance",
-              "text": "Walking to the front, tuning up, counting yourself in and acknowledging the audience are all part of a performance. Today you rehearse all of that as well as the notes."
-            },
-            {
-              "type": "list",
-              "title": "What a confident performance looks like",
-              "items": [
-                "Check your tuning before you start.",
-                "Count yourself in out loud, so the audience knows the tempo before you play.",
-                "Keep going if something goes wrong, rather than stopping to restart.",
-                "Acknowledge the audience at the end."
-              ],
-              "text": ""
-            },
-            {
-              "type": "activity",
-              "title": "Your task",
-              "text": "Perform for a partner or small group, then give and receive feedback using the scaffold below. Specific feedback names a bar or a chord, not just 'good' or 'needs work'.",
-              "items": []
-            },
-            {
-              "type": "table",
-              "headers": [
-                "What went well",
-                "One thing to fix"
-              ],
-              "rows": [
-                [
-                  "",
-                  ""
-                ],
-                [
-                  "",
-                  ""
-                ]
-              ],
-              "heading": "Peer feedback"
-            },
-            {
-              "type": "support",
-              "title": "Need a hand? Perform to one person",
-              "text": "If playing in front of people is the hard part, ask to perform to your teacher first. Do the run-through either way, because skipping it won't make the real thing any easier.",
-              "items": []
-            },
-            {
-              "type": "extension",
-              "text": "Perform to a slightly larger group than usual, and take three pieces of feedback rather than one.",
-              "items": []
-            },
-            {
-              "type": "exit",
-              "text": "What is one piece of feedback you received today?"
-            }
-          ]
-        },
-        {
-          "number": 18,
-          "title": "Timbre Review",
-          "assessed": false,
-          "intention": "We are learning to refine our listening skills for the assessment.",
-          "criteria": [
-            "I can correctly identify instruments from a mixed set.",
-            "I can apply at least two timbre descriptors accurately."
-          ],
-          "blocks": [
-            {
-              "type": "prose",
-              "title": "Orchestral and world instruments together",
-              "text": "The real listening quiz won't separate orchestral instruments from world instruments, so today's mock doesn't either. Expect the excerpts to arrive in any order."
-            },
-            {
-              "type": "table",
-              "headers": [
-                "Excerpt",
-                "Instrument",
-                "Timbre word"
-              ],
-              "rows": [
-                [
-                  "1",
-                  "",
-                  ""
-                ],
-                [
-                  "2",
-                  "",
-                  ""
-                ],
-                [
-                  "3",
-                  "",
-                  ""
-                ],
-                [
-                  "4",
-                  "",
-                  ""
-                ],
-                [
-                  "5",
-                  "",
-                  ""
-                ],
-                [
-                  "6",
-                  "",
-                  ""
-                ]
-              ],
-              "heading": "Mock listening quiz"
-            },
-            {
-              "type": "activity",
-              "title": "Your task",
-              "text": "Complete the mock quiz, mixing orchestral and world instruments from the last two weeks. Mark your own, then discuss any you got wrong as a class and add missing vocabulary to the wall.",
-              "items": []
-            },
-            {
-              "type": "support",
-              "title": "Need a hand? Family first, then instrument",
-              "text": "Start every excerpt by naming the family: string, woodwind, brass, percussion or none of the above. Narrowing it down that way makes the exact instrument far easier to name.",
-              "items": []
-            },
-            {
-              "type": "extension",
-              "text": "For one orchestral and one world instrument that share a family, explain what makes their timbres different from each other.",
-              "items": []
-            },
-            {
-              "type": "exit",
-              "text": "Which excerpt today took you the longest to identify?"
-            }
-          ]
-        },
-        {
-          "number": 19,
+          "number": 15,
           "title": "Rehearse and Quiz Under Time",
           "assessed": false,
           "intention": "We are learning to prepare for both the performance and listening components of the assessment.",
@@ -1572,100 +1247,17 @@
               "text": "What is one strength and one thing to improve from today?"
             }
           ]
-        },
-        {
-          "number": 20,
-          "title": "Final Preparation",
-          "assessed": false,
-          "intention": "We are learning to consolidate our learning before the Week 7 assessment.",
-          "criteria": [
-            "I can demonstrate readiness to perform a polished piece.",
-            "I can confidently identify instruments by timbre."
-          ],
-          "blocks": [
-            {
-              "type": "prose",
-              "title": "One more week.",
-              "text": "There's no new content today, just a structured run-through. Perform what you've prepared, then run a speed round of instrument identification to finish your listening revision."
-            },
-            {
-              "type": "list",
-              "title": "What your teacher is checking",
-              "items": [
-                "That your riff, progression or song excerpt is chosen, rehearsed and ready.",
-                "That your strumming or picking stays steady even after a mistake.",
-                "That you can name an instrument's family before you name the instrument.",
-                "That your timbre vocabulary is specific, not just 'nice' or 'good'."
-              ],
-              "text": ""
-            },
-            {
-              "type": "activity",
-              "title": "Your task",
-              "text": "Run through your performance piece once without stopping, then complete a speed round of instrument identification with a partner testing you.",
-              "items": []
-            },
-            {
-              "type": "table",
-              "headers": [
-                "Key word",
-                "What it means"
-              ],
-              "rows": [
-                [
-                  "Open Chord",
-                  ""
-                ],
-                [
-                  "Strumming",
-                  ""
-                ],
-                [
-                  "Bright",
-                  ""
-                ],
-                [
-                  "Mellow",
-                  ""
-                ],
-                [
-                  "Resonant",
-                  ""
-                ],
-                [
-                  "Gamelan",
-                  ""
-                ]
-              ],
-              "heading": "Key words so far"
-            },
-            {
-              "type": "support",
-              "title": "Need a hand? Talk to your teacher first",
-              "text": "You can do a shorter performance or a simpler version of the quiz. Arrange it with your teacher before the assessment lesson instead of on the day.",
-              "items": []
-            },
-            {
-              "type": "extension",
-              "text": "Perform your piece for a different class group, or record it and mark your own recording against the rubric as if it belonged to someone else.",
-              "items": []
-            },
-            {
-              "type": "exit",
-              "text": "What is the one thing you most want to get right next lesson?"
-            }
-          ]
         }
       ]
     },
     {
       "letter": "E",
       "name": "Assessment and the Band Project",
-      "from": 21,
-      "to": 25,
+      "from": 16,
+      "to": 20,
       "lessons": [
         {
-          "number": 21,
+          "number": 16,
           "title": "Guitar Performance",
           "assessed": true,
           "intention": "We are learning to demonstrate our guitar performance skills.",
@@ -1676,7 +1268,7 @@
             {
               "type": "prose",
               "title": "This lesson is assessed.",
-              "text": "You play your prepared piece for your teacher and the class: a riff, a chord progression or a short song excerpt from the booklet. Anything else you haven't done yet has to be finished by the end of Week 7. It's marked against the rubric you have been using since Lesson 17."
+              "text": "You play your prepared piece for your teacher and the class: a riff, a chord progression or a short song excerpt from the booklet. Anything else you haven't done yet has to be finished by the end of Week 7. It's marked against the rubric on your task notification."
             },
             {
               "type": "list",
@@ -1707,7 +1299,7 @@
           ]
         },
         {
-          "number": 22,
+          "number": 17,
           "title": "Listening Assessment",
           "assessed": true,
           "intention": "We are learning to demonstrate our listening skills and timbre vocabulary.",
@@ -1749,7 +1341,7 @@
           ]
         },
         {
-          "number": 23,
+          "number": 18,
           "title": "Starting the Band Project",
           "assessed": false,
           "intention": "We are learning to begin collaborative rehearsal in small ensembles.",
@@ -1829,7 +1421,7 @@
           ]
         },
         {
-          "number": 24,
+          "number": 19,
           "title": "Ensemble Rehearsal",
           "assessed": false,
           "intention": "We are learning to rehearse collaboratively and explore timbre in an ensemble.",
@@ -1900,7 +1492,7 @@
           ]
         },
         {
-          "number": 25,
+          "number": 20,
           "title": "Wrap-Up and Showcase",
           "assessed": false,
           "intention": "We are learning to share our ensemble learning and reflect on the term.",

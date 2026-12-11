@@ -1,3 +1,5 @@
+> **11 December 2026: Terms 1 and 2 re-paced for 2027.** At five lessons a fortnight the keyboard and guitar tests (lessons 21 and 22) fell after the due weeks (Term 1 Week 8, Term 2 Week 7, with the school counting the Term 1 staff days as Week 1). Keyboard is now 22 lessons, test at 17 and 18; guitar is 20 lessons, test at 16 and 17. Eight rehearsal lessons were taken out and kept in `retired/`; Write a Four Bar Rhythm moved after the keyboard test. The site is now 97 pages. The Canvas lesson package was rebuilt; the eight old pages must be deleted by hand in the Year 8 blueprint after re-import.
+
 > **19 November 2026: the site is on the shared music shell.** Every page is now
 > drawn by `shell.py`; the screenprint look is in history up to `7f48c54`. Read
 > `DESIGN.md` for the mapping. Notes below about the loud ink field, `Liner notes`,
