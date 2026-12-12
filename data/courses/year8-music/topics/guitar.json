@@ -1194,20 +1194,50 @@
           "assessed": false,
           "intention": "We are learning to prepare for both the performance and listening components of the assessment.",
           "criteria": [
-            "I can perform confidently under rehearsal conditions.",
+            "I can check my tuning and present my piece with confidence.",
+            "I can give a partner specific feedback on their performance.",
             "I can score at least two out of three on a practice quiz."
           ],
           "blocks": [
             {
               "type": "prose",
               "title": "Rehearsal and a practice quiz",
-              "text": "Half of today is rehearsal, with your teacher checking in on run-throughs. The other half is a short timed practice quiz with three questions, set out the same way as the real listening assessment."
+              "text": "Half of today is rehearsal in pairs or small groups, with your teacher checking in. You play your piece for each other and give feedback on the tuning and the way you present it, as well as the notes. The other half is a short timed practice quiz with three questions, set out the same way as the real listening assessment."
+            },
+            {
+              "type": "list",
+              "title": "What your partner watches for",
+              "text": "",
+              "items": [
+                "You check your tuning before you start.",
+                "You count yourself in out loud.",
+                "You keep going if something goes wrong, rather than stopping to restart.",
+                "You acknowledge the audience at the end."
+              ]
             },
             {
               "type": "activity",
               "title": "Your task",
-              "text": "Rehearse your chosen piece with teacher check-ins for the first half of the lesson, then complete the three-question timed quiz. Reflect on one strength and one area to improve from each half.",
+              "text": "Play your piece for your partner or group, then swap. Your partner fills in the feedback table, naming a bar or a chord rather than writing 'good'. Play it again with the fix. Then do the three-question timed quiz.",
               "items": []
+            },
+            {
+              "type": "table",
+              "heading": "Partner feedback",
+              "headers": [
+                "What went well",
+                "One thing to fix"
+              ],
+              "rows": [
+                [
+                  "",
+                  ""
+                ],
+                [
+                  "",
+                  ""
+                ]
+              ]
             },
             {
               "type": "table",
@@ -1239,7 +1269,7 @@
             },
             {
               "type": "extension",
-              "text": "Rehearse your performance in front of peers and refine it based on their feedback before the final prep lesson.",
+              "text": "Play your piece to a bigger group than usual and take three pieces of feedback rather than one.",
               "items": []
             },
             {

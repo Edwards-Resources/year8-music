@@ -1676,9 +1676,10 @@
           "number": 15,
           "title": "Morning Mood",
           "assessed": false,
-          "intention": "We are learning to refine our skills and choose our repertoire.",
+          "intention": "We are learning to refine our skills with a partner's feedback and choose our repertoire.",
           "criteria": [
-            "I can identify my strengths and weaknesses in keyboard skills."
+            "I can identify my strengths and weaknesses in keyboard skills.",
+            "I can play a skill for a partner and use their feedback before I play it for marking."
           ],
           "blocks": [
             {
@@ -1709,7 +1710,7 @@
             {
               "type": "activity",
               "title": "Your task",
-              "text": "Practise in your own order and spend the most time on your weakest skill. Then decide which piece you are taking into the skills test, and tell your teacher.",
+              "text": "Practise in your own order and spend the most time on your weakest skill. Decide which piece you are taking into the skills test and tell your teacher. Then pair up and play each skill you have ready for your partner. They check it against the task's criteria and write one thing to fix, naming the bar and the hand. Swap, then fix it before you play that skill for your teacher.",
               "items": []
             },
             {
@@ -1721,41 +1722,35 @@
             },
             {
               "type": "table",
-              "heading": "Where you are up to",
+              "heading": "Partner feedback",
               "headers": [
                 "Skill",
-                "Confident",
-                "Getting there",
-                "Needs work"
+                "What went well",
+                "One thing to fix"
               ],
               "rows": [
                 [
                   "Right hand melody",
-                  "",
                   "",
                   ""
                 ],
                 [
                   "Left hand accompaniment",
                   "",
-                  "",
                   ""
                 ],
                 [
                   "Hands together",
-                  "",
                   "",
                   ""
                 ],
                 [
                   "C major scale",
                   "",
-                  "",
                   ""
                 ],
                 [
                   "Own choice piece",
-                  "",
                   "",
                   ""
                 ]
@@ -1763,8 +1758,8 @@
             },
             {
               "type": "support",
-              "title": "Need a hand? Be honest in the table",
-              "text": "The table is only useful if you tell the truth in it. Marking everything confident means you get no help, and the skills test will find out anyway.",
+              "title": "Need a hand? Play to one person",
+              "text": "If the audience is the hard part, play to your partner facing away from the room, or to your teacher alone. Do the run-through either way.",
               "items": []
             },
             {
