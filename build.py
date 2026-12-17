@@ -289,11 +289,26 @@ def sounds(block, side=""):
     body += f'<ul class="snds">{lis}</ul>'
     if block.get("rows"):
         body += S.table(block["headers"], block["rows"], form=True)
-        body += '<p class="fine">Type straight into the boxes. Your answers stay on this device.</p>'
+        body += KEEP_IN_BOOK
     return S.section("sounds", "Listen", "listen", block.get("heading"), body, side=side)
 
 
 # ------------------------------------------------------------------- blocks
+
+
+# Where students write. Typed answers stay on one device, so the book is the record.
+TYPED_FINE = '<p class="fine">Type straight into the boxes. Your answers stay on this device.</p>'
+KEEP_IN_BOOK = ('<p class="fine">Write your answers in your exercise book. You can type them here too, '
+                'but they only stay on this device.</p>')
+BOOK = "Everything you write goes in your exercise book: answers, tables, key words and exit questions."
+WRITE_WHERE = {
+    "keyboard": BOOK + " Your Keyboard Workbook has its own pages for rhythm, dictation, listening and your "
+                       "practice log, so use those when the lesson covers them.",
+    "guitar": BOOK + " Your Guitar Workbook has its own pages for the skills checklist, the parts of the guitar, "
+                     "tab, your own riff and tone colour, so use those when the lesson covers them.",
+    "popular-music": BOOK,
+    "film-soundtrack": BOOK,
+}
 
 
 def keyword_pairs(block):
@@ -381,7 +396,8 @@ def block_section(b, idx, side=""):
             return S.compare(b["headers"], rows, title=b.get("heading"), label="Table", side=side)
         markup = S.compare(b["headers"], rows, title=b.get("heading"), label="Fill in",
                            form=True, side=side)
-        return tag_fields(markup, fill_keys(idx, rows))
+        assert TYPED_FINE in markup, "the shell's line under a fill-in table has changed"
+        return tag_fields(markup.replace(TYPED_FINE, KEEP_IN_BOOK), fill_keys(idx, rows))
 
     if t == "activity":
         title = strip_prefix(b.get("title"), "Your task")
@@ -486,7 +502,8 @@ def build_topic(site, sh, course, topic):
                      f'{links}<p class="fine">The task notification and submission are in Canvas.</p>')
 
     wg = S.words_goals(S.wall_live(topic.get("wall")), brief="The wall in class tracks these all term.")
-    body = hd + about + wg + task + runs_html(course, topic, base) + topic_schedule(course, topic, base)
+    where = S.section("where", "Where you write", "book", None, f"<p>{S.rich(WRITE_WHERE[topic['id']])}</p>")
+    body = hd + about + where + wg + task + runs_html(course, topic, base) + topic_schedule(course, topic, base)
     return S.page(sh, title=topic["name"], body=body, description=topic["blurb"],
                   crumbs=[("Home", "/"), (topic["name"], None)], nav_current=topic["id"], site_js=True)
 

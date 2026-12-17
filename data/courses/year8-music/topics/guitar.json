@@ -539,7 +539,8 @@
           "intention": "We are learning to strengthen accuracy and control in our riff playing.",
           "criteria": [
             "I can play my riff smoothly at a steady tempo.",
-            "I can identify what still needs work in my own playing."
+            "I can identify what still needs work in my own playing.",
+            "I can play the G major scale going up and down at a steady beat."
           ],
           "blocks": [
             {
@@ -589,6 +590,53 @@
                 ]
               ],
               "heading": "Your fluency log"
+            },
+            {
+              "type": "prose",
+              "title": "A scale to warm up with",
+              "text": "A scale is a set of notes played in order, going up or down. Today you learn G major, one octave. One scale is part of your performance task, so use it as your warm-up for the rest of the term and play it for your teacher when it's ready."
+            },
+            {
+              "type": "table",
+              "heading": "G major scale, going up",
+              "headers": [
+                "String",
+                "Notes",
+                "Frets"
+              ],
+              "rows": [
+                [
+                  "6th string",
+                  "G",
+                  "3"
+                ],
+                [
+                  "5th string",
+                  "A, B, C",
+                  "Open, 2, 3"
+                ],
+                [
+                  "4th string",
+                  "D, E, F sharp",
+                  "Open, 2, 4"
+                ],
+                [
+                  "3rd string",
+                  "G",
+                  "Open"
+                ]
+              ]
+            },
+            {
+              "type": "list",
+              "title": "How to practise it",
+              "text": "",
+              "items": [
+                "Start with your 3rd finger on the 3rd fret of the 6th string. Use one finger for each fret: 2nd finger for fret 2, 3rd finger for fret 3 and 4th finger for fret 4.",
+                "Play it going up, one note to a beat, and say the note names.",
+                "Play it coming back down.",
+                "When it's steady both ways, play it for your teacher. C major, in the booklet, is the other scale you can choose."
+              ]
             },
             {
               "type": "support",
@@ -816,14 +864,14 @@
                 ],
                 [
                   "A minor",
-                  "1st finger on the 4th string, 2nd finger on the 3rd string, 3rd finger on the 2nd string, all at the 2nd fret"
+                  "1st finger on the 2nd string at the 1st fret. 2nd finger on the 4th string and 3rd finger on the 3rd string, both at the 2nd fret. Leave out the 6th string"
                 ]
               ]
             },
             {
               "type": "activity",
               "title": "Your task",
-              "text": "Set up E minor, strum all six strings and listen for any buzzing or muted notes. Fix your finger placement until it rings clean, then do the same for A minor. Finish by changing between the two chords, slowly.",
+              "text": "Set up E minor, strum all six strings and listen for any buzzing or muted notes. Fix your finger placement until it rings clean, then do the same for A minor, strumming from the 5th string down. Finish by changing between the two chords, slowly.",
               "items": []
             },
             {
@@ -1218,7 +1266,7 @@
             {
               "type": "activity",
               "title": "Your task",
-              "text": "Play your piece for your partner or group, then swap. Your partner fills in the feedback table, naming a bar or a chord rather than writing 'good'. Play it again with the fix. Then do the three-question timed quiz.",
+              "text": "Warm up with your scale, going up and down. If your teacher hasn't heard it yet, play it for them today. Play your piece for your partner or group, then swap. Your partner fills in the feedback table, naming a bar or a chord rather than writing 'good'. Play it again with the fix. Then do the three-question timed quiz.",
               "items": []
             },
             {
