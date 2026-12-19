@@ -1798,13 +1798,14 @@
           "assessed": false,
           "intention": "We are learning to prepare for the listening and notation quiz.",
           "criteria": [
-            "I can identify pitch movement and accurately notate short rhythms."
+            "I can identify pitch movement and accurately notate short rhythms.",
+            "I can name treble clef notes, including middle C."
           ],
           "blocks": [
             {
               "type": "prose",
               "title": "What the quiz asks you to do.",
-              "text": "There are two parts, and you've done both all term. You hear a melody and say whether it moves by step, leap or repeat. You hear a rhythm and write it down. There's nothing new in it."
+              "text": "There are three parts, and you've done all of them this term. You hear two notes or a short tune and say whether it moves by step, leap or repeat, and which way it goes. You hear a rhythm and write it down. Then you name treble clef notes on your own, middle C included. There's nothing new in it."
             },
             {
               "type": "list",
@@ -1820,7 +1821,7 @@
             {
               "type": "activity",
               "title": "Your task",
-              "text": "Six contour examples and four rhythm dictations, run as a practice quiz. Mark your own, then work out which of the two halves needs your revision time.",
+              "text": "Six contour examples and four rhythm dictations, run as a practice quiz. Then name the notes on booklet page 4 without looking at the lines and spaces. Mark your own, then work out which of the three parts needs your revision time.",
               "items": []
             },
             {
