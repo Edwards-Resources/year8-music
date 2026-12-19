@@ -1704,13 +1704,13 @@
             },
             {
               "type": "prose",
-              "title": "The other option.",
-              "text": "Morning Mood is the second piece available in the skills test. It is more of a stretch than Ode to Joy and it rewards expression more, because the tune is one idea repeated at different heights rather than a new idea each bar."
+              "title": "The second set melody.",
+              "text": "Morning Mood is the second set melody, and you play both for the skills test. It is more of a stretch than Ode to Joy and it rewards expression more, because the tune is one idea repeated at different heights rather than a new idea each bar."
             },
             {
               "type": "activity",
               "title": "Your task",
-              "text": "Practise in your own order and spend the most time on your weakest skill. Decide which piece you are taking into the skills test and tell your teacher. Then pair up and play each skill you have ready for your partner. They check it against the task's criteria and write one thing to fix, naming the bar and the hand. Swap, then fix it before you play that skill for your teacher.",
+              "text": "Practise in your own order and spend the most time on your weakest skill. Tell your teacher which own choice piece you are bringing, so it can be approved. Then pair up and play each skill you have ready for your partner. They check it against the task's criteria and write one thing to fix, naming the bar and the hand. Swap, then fix it before you play that skill for your teacher.",
               "items": []
             },
             {
@@ -1730,7 +1730,12 @@
               ],
               "rows": [
                 [
-                  "Right hand melody",
+                  "Ode to Joy (right hand)",
+                  "",
+                  ""
+                ],
+                [
+                  "Morning Mood (right hand)",
                   "",
                   ""
                 ],
@@ -1769,7 +1774,7 @@
             },
             {
               "type": "exit",
-              "text": "Which piece are you taking into the skills test, and why that one?"
+              "text": "Which of the two set melodies needs more work before you play it for marking, and why?"
             }
           ],
           "wall": [
@@ -1912,26 +1917,38 @@
       "lessons": [
         {
           "number": 17,
-          "title": "Keyboard Skills Test",
+          "title": "Keyboard Skills Test and Listening Quiz",
           "assessed": true,
-          "intention": "We are learning to demonstrate our keyboard skills.",
+          "intention": "We are learning to demonstrate our keyboard skills and our listening and notation.",
           "criteria": [
-            "I can perform a right hand melody, a left hand accompaniment, both hands together, and a C major scale."
+            "I can perform both set melodies, a left hand accompaniment, both hands together, a C major scale and my own choice piece.",
+            "I can identify pitch movement, name treble clef notes and notate short rhythms in a quiz."
           ],
           "blocks": [
             {
               "type": "prose",
               "title": "This lesson is assessed.",
-              "text": "Play any skill you haven't done for your teacher yet, or have another go at one. Your latest mark counts, and everything has to be done by the end of Week 8. It's marked against the rubric on your task notification."
+              "text": "Two parts today. First you sit the listening and notation quiz, which takes about 20 minutes. Then play any skill you haven't done for your teacher yet, your own choice piece included, or have another go at one. Your latest mark counts, and everything has to be done by the end of Week 8. It's all marked against the rubric on your task notification."
             },
             {
               "type": "list",
-              "title": "What you are marked on",
+              "title": "What the quiz asks",
+              "items": [
+                "Listening - identifying step, leap and repeat",
+                "Note reading - naming treble clef notes, including middle C",
+                "Notation - writing down rhythms with semibreves, minims, crotchets, quavers and rests"
+              ],
+              "text": ""
+            },
+            {
+              "type": "list",
+              "title": "What your playing is marked on",
               "items": [
                 "Accuracy - right notes, right rhythm, steady tempo",
                 "Technique - hand position, posture and consistent fingering",
                 "Fluency - the performance keeps going rather than restarting",
-                "Coordination - the two hands hold together"
+                "Coordination - the two hands hold together",
+                "Own choice piece - accuracy, fluency and expression"
               ],
               "text": ""
             },
@@ -1943,7 +1960,7 @@
             {
               "type": "prose",
               "title": "Adjustments available",
-              "text": "A shortened sequence, hands separately rather than together, or a smaller range on the scale are all valid submissions. Speak to your teacher before the lesson rather than on the day."
+              "text": "For the playing: a shortened sequence, hands separately rather than together, or a smaller range on the scale. For the quiz: oral answers instead of written ones, or a simplified dictation. Speak to your teacher before the lesson rather than on the day."
             },
             {
               "type": "prose",
@@ -1967,52 +1984,7 @@
             {
               "item": "Technique",
               "to": "own_it"
-            }
-          ]
-        },
-        {
-          "number": 18,
-          "title": "Own Choice Piece and Listening Quiz",
-          "assessed": true,
-          "intention": "We are learning to demonstrate our individual skills and understanding.",
-          "criteria": [
-            "I can perform my own choice piece.",
-            "I can identify pitch movement and notate short rhythms in a quiz."
-          ],
-          "blocks": [
-            {
-              "type": "prose",
-              "title": "This lesson is assessed.",
-              "text": "Two parts. You perform the piece you chose, then you complete the listening and notation quiz. Both are marked."
             },
-            {
-              "type": "list",
-              "title": "What you are marked on",
-              "items": [
-                "Own choice piece - accuracy, fluency and expression",
-                "Listening - identifying step, leap and repeat",
-                "Note reading - naming treble clef notes, including middle C",
-                "Notation - writing down rhythms with semibreves, minims, crotchets, quavers and rests"
-              ],
-              "text": ""
-            },
-            {
-              "type": "prose",
-              "title": "Audience.",
-              "text": "Respectful listening is part of the lesson. No talking, no phones, and applaud everyone."
-            },
-            {
-              "type": "prose",
-              "title": "Adjustments available",
-              "text": "An excerpt rather than a full piece, oral answers instead of written ones, and a simplified dictation are all available. Arrange it with your teacher beforehand."
-            },
-            {
-              "type": "prose",
-              "title": "Going further",
-              "text": "Justify your interpretation. Explain why you played a phrase the way you did, and what you wanted the audience to hear in it."
-            }
-          ],
-          "wall": [
             {
               "item": "Expression",
               "to": "own_it"
@@ -2024,6 +1996,49 @@
             {
               "item": "rhythm-dictation",
               "to": "own_it"
+            }
+          ]
+        },
+        {
+          "number": 18,
+          "title": "Catch-Up and Feedback",
+          "assessed": false,
+          "intention": "We are learning to use feedback on our marks to plan what to practise next.",
+          "criteria": [
+            "I can say what I do well and what I need to work on next.",
+            "I can play my own choice piece to the class with expression."
+          ],
+          "blocks": [
+            {
+              "type": "prose",
+              "title": "After the test.",
+              "text": "The skills test and the quiz close at the end of Week 8. If it's still Week 8, you can play any skill you haven't done yet. If you missed the test or the quiz because you were away, your teacher tells you what happens next under the school's illness and misadventure rules."
+            },
+            {
+              "type": "activity",
+              "title": "Your task",
+              "text": "If your marks and feedback are back, read them and write two dot points in your book: one thing you do well, and one thing to practise next. If they aren't back yet, write the same two dot points from how the test went. Then play your own choice piece to the class. It isn't marked this time, so play it for the audience.",
+              "items": []
+            },
+            {
+              "type": "prose",
+              "title": "Audience.",
+              "text": "Respectful listening is part of the lesson. No talking, no phones, and applaud everyone."
+            },
+            {
+              "type": "support",
+              "title": "Need a hand? Play to a small group",
+              "text": "If the whole class is too much, play to your group or your teacher. Playing it again matters more than who hears it.",
+              "items": []
+            },
+            {
+              "type": "extension",
+              "text": "Justify your interpretation. Explain why you played a phrase the way you did, and what you wanted the audience to hear in it.",
+              "items": []
+            },
+            {
+              "type": "exit",
+              "text": "What is the one thing you will practise next, and how will you know it has improved?"
             }
           ]
         },

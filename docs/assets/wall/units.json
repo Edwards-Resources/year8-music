@@ -522,7 +522,7 @@
     },
     {
      "n": 17,
-     "title": "Keyboard Skills Test",
+     "title": "Keyboard Skills Test and Listening Quiz",
      "cues": [
       {
        "id": "y8.keyboard.g.right-hand-melody",
@@ -539,13 +539,7 @@
       {
        "id": "y8.keyboard.w.technique",
        "to": "own_it"
-      }
-     ]
-    },
-    {
-     "n": 18,
-     "title": "Own Choice Piece and Listening Quiz",
-     "cues": [
+      },
       {
        "id": "y8.keyboard.w.expression",
        "to": "own_it"
@@ -559,6 +553,11 @@
        "to": "own_it"
       }
      ]
+    },
+    {
+     "n": 18,
+     "title": "Catch-Up and Feedback",
+     "cues": []
     },
     {
      "n": 19,
